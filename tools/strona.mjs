@@ -21,7 +21,8 @@
 //    node tools/strona.mjs dane-zaszyfruj   – plik .js z danymi → *.enc, plik .js usuwany
 //    node tools/strona.mjs sprawdz          – kontrola: czy w repo nie ma niezaszyfrowanej strony
 //
-//  Wyjątek: brief.html i brief-data.js są jawne celowo (publiczna wersja briefu).
+//  Wyjątek: dobowy-brief.html, brief.html i brief-data.js są jawne celowo
+//  (Dobowy brief OSINT jest dostępny bez hasła). Nie edytuj ich przez zrodla/.
 // =====================================================================
 import fs from "node:fs";
 import path from "node:path";
@@ -38,7 +39,7 @@ const ZNACZNIK = "bw-brama-witryny";
 const DANE = ["dobowy-brief-data.js", "materialy.js"];
 // Strony i dane świadomie jawne: publiczna wersja briefu, dostępna bez hasła.
 // Nie są szyfrowane, nie trafiają do zrodla/ i nie są zgłaszane przez "sprawdz".
-const JAWNE = new Set(["brief.html", "brief-data.js"]);
+const JAWNE = new Set(["dobowy-brief.html", "brief.html", "brief-data.js"]);
 const POMIN_KATALOGI = new Set([".git", "node_modules", "zrodla", "tests", "tools", ".github", "test-results", "playwright-report"]);
 
 function klucz() {

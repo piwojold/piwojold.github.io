@@ -1,8 +1,9 @@
 name: Dobowy brief OSINT
 
 # Codziennie buduje nowe wydanie briefu z kanałów RSS i zapisuje je w repozytorium:
-#  - brief-data.js          → wersja publiczna (brief.html, bez hasła)
-#  - dobowy-brief-data.enc  → wersja za hasłem (dobowy-brief.html), tylko gdy jest sekret BW_KLUCZ
+#  - brief-data.js → dane strony dobowy-brief.html (jawna, bez hasła)
+# Gdy jest sekret BW_KLUCZ, dokłada też wydania z zaszyfrowanego archiwum
+# dobowy-brief-data.enc (14.11–9.12), którego inaczej nie da się odczytać.
 # Uruchamianie ręczne: zakładka Actions → Dobowy brief OSINT → Run workflow.
 on:
   schedule:
@@ -43,26 +44,26 @@ jobs:
           set -euo pipefail
           node tools/brief.mjs add "$RUNNER_TEMP/wydanie.json" --plik brief-data.js | tee -a "$RUNNER_TEMP/log.txt"
 
-      - name: Dodaj wydanie do wersji za hasłem
+      - name: Dołącz zaszyfrowane archiwum, jeśli jest klucz
         shell: bash
         env:
           BW_KLUCZ: ${{ secrets.BW_KLUCZ }}
         run: |
           set -euo pipefail
           if [ -z "${BW_KLUCZ:-}" ]; then
-            echo "Brak sekretu BW_KLUCZ: wersja za hasłem bez zmian, publiczna zaktualizowana. Klucz dodaje się w Settings → Secrets and variables → Actions." | tee -a "$RUNNER_TEMP/log.txt"
+            echo "Brak sekretu BW_KLUCZ: wydania z 14.11–9.12 zostają w dobowy-brief-data.enc i nie trafiają na stronę. Klucz dodaje się w Settings → Secrets and variables → Actions." | tee -a "$RUNNER_TEMP/log.txt"
             exit 0
           fi
           node tools/strona.mjs dane-odszyfruj
-          node tools/brief.mjs add "$RUNNER_TEMP/wydanie.json" | tee -a "$RUNNER_TEMP/log.txt"
-          node tools/strona.mjs dane-zaszyfruj
+          node tools/brief.mjs scal dobowy-brief-data.js --plik brief-data.js | tee -a "$RUNNER_TEMP/log.txt"
+          rm -f dobowy-brief-data.js
 
       - name: Opublikuj zmiany
         shell: bash
         run: |
           set -euo pipefail
           node tools/strona.mjs sprawdz
-          git add -- brief-data.js dobowy-brief-data.enc
+          git add -- brief-data.js
           if git diff --cached --quiet; then
             echo "Dane bez zmian, nic nie publikuję." | tee -a "$RUNNER_TEMP/log.txt"
             exit 0

@@ -3,6 +3,7 @@
 //   node tools/brief.mjs validate            – sprawdza dobowy-brief-data.js
 //   node tools/brief.mjs add wydanie.json    – waliduje i dodaje wydanie (zastępuje wydanie z tą samą datą)
 //   --plik brief-data.js                     – działa na innym pliku danych (domyślnie dobowy-brief-data.js)
+//   node tools/brief.mjs scal inne-dane.js   – dokłada z innego pliku wydania, których jeszcze nie ma
 import fs from "node:fs";
 const ARGV = process.argv.slice(2);
 const PLIK = (ARGV.includes("--plik") && ARGV[ARGV.indexOf("--plik") + 1]) || "dobowy-brief-data.js";
@@ -60,7 +61,14 @@ if (cmd === "add") {
     process.exit(0);
   }
   if (!errs.length) { eds = [ed, ...eds.filter(x => x.date !== ed.date)].sort((a, b) => b.date.localeCompare(a.date)).slice(0, KEEP); save(eds); }
-} else if (cmd !== "validate") { console.error("użycie: validate | add plik.json"); process.exit(2); }
+} else if (cmd === "scal") {
+  const zrodlo = JSON.parse(fs.readFileSync(arg, "utf8").trim().replace(PRE, "").replace(/;$/, ""));
+  const mam = new Set(eds.map(e => e.date));
+  const nowe = zrodlo.filter(e => !mam.has(e.date));
+  errs = nowe.flatMap(check);
+  if (!errs.length && nowe.length) { eds = [...eds, ...nowe].sort((a, b) => b.date.localeCompare(a.date)).slice(0, KEEP); save(eds); }
+  console.log(nowe.length ? `Dołączono ${nowe.length} wydań: ${nowe.map(e => e.date).join(", ")}` : "Brak nowych wydań do dołączenia.");
+} else if (cmd !== "validate") { console.error("użycie: validate | add plik.json [--plik dane.js] | scal dane.js [--plik dane.js]"); process.exit(2); }
 errs = errs.concat(eds.flatMap(check));
 if (errs.length) { console.error(errs.join("\n")); process.exit(1); }
 console.log(`OK: ${eds.length} wydań, najnowsze ${eds[0].date} (${eds[0].events.length} wątków)`);
