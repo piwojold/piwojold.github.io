@@ -1,6 +1,8 @@
 name: Dobowy brief OSINT
 
-# Codziennie buduje nowe wydanie briefu z kanałów RSS i zapisuje je w repozytorium.
+# Codziennie buduje nowe wydanie briefu z kanałów RSS i zapisuje je w repozytorium:
+#  - brief-data.js          → wersja publiczna (brief.html, bez hasła)
+#  - dobowy-brief-data.enc  → wersja za hasłem (dobowy-brief.html), tylko gdy jest sekret BW_KLUCZ
 # Uruchamianie ręczne: zakładka Actions → Dobowy brief OSINT → Run workflow.
 on:
   schedule:
@@ -29,45 +31,44 @@ jobs:
         with:
           node-version: "20"
 
-      - name: Odszyfruj dane briefu
+      - name: Zbierz kanały RSS
+        shell: bash
+        run: |
+          set -euo pipefail
+          node tools/agreguj.mjs --godziny "${{ inputs.godziny || '24' }}" --dane brief-data.js --out "$RUNNER_TEMP/wydanie.json" | tee "$RUNNER_TEMP/log.txt"
+
+      - name: Dodaj wydanie do wersji publicznej
+        shell: bash
+        run: |
+          set -euo pipefail
+          node tools/brief.mjs add "$RUNNER_TEMP/wydanie.json" --plik brief-data.js | tee -a "$RUNNER_TEMP/log.txt"
+
+      - name: Dodaj wydanie do wersji za hasłem
         shell: bash
         env:
           BW_KLUCZ: ${{ secrets.BW_KLUCZ }}
         run: |
           set -euo pipefail
           if [ -z "${BW_KLUCZ:-}" ]; then
-            echo "Brak sekretu BW_KLUCZ (Settings → Secrets and variables → Actions). Witryna jest zaszyfrowana, bez klucza nie da się dodać wydania." | tee "$RUNNER_TEMP/log.txt"
-            exit 1
+            echo "Brak sekretu BW_KLUCZ: wersja za hasłem bez zmian, publiczna zaktualizowana. Klucz dodaje się w Settings → Secrets and variables → Actions." | tee -a "$RUNNER_TEMP/log.txt"
+            exit 0
           fi
           node tools/strona.mjs dane-odszyfruj
-
-      - name: Zbierz kanały RSS
-        shell: bash
-        run: |
-          set -euo pipefail
-          node tools/agreguj.mjs --godziny "${{ inputs.godziny || '24' }}" --out "$RUNNER_TEMP/wydanie.json" | tee "$RUNNER_TEMP/log.txt"
-
-      - name: Sprawdź dane i dodaj wydanie
-        shell: bash
-        run: |
-          set -euo pipefail
           node tools/brief.mjs add "$RUNNER_TEMP/wydanie.json" | tee -a "$RUNNER_TEMP/log.txt"
+          node tools/strona.mjs dane-zaszyfruj
 
-      - name: Zaszyfruj i opublikuj zmiany
+      - name: Opublikuj zmiany
         shell: bash
-        env:
-          BW_KLUCZ: ${{ secrets.BW_KLUCZ }}
         run: |
           set -euo pipefail
-          node tools/strona.mjs dane-zaszyfruj
           node tools/strona.mjs sprawdz
-          if git diff --quiet -- dobowy-brief-data.enc; then
+          git add -- brief-data.js dobowy-brief-data.enc
+          if git diff --cached --quiet; then
             echo "Dane bez zmian, nic nie publikuję." | tee -a "$RUNNER_TEMP/log.txt"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add dobowy-brief-data.enc
           git commit -m "Brief dobowy $(TZ=Europe/Warsaw date +%F) (agregacja RSS)"
           git push
 

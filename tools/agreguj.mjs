@@ -273,7 +273,7 @@ events.slice(0, 5).forEach((e, i) => {
 
 // oznacz kontynuacje wobec poprzedniego wydania
 try {
-  const dane = fs.readFileSync(path.join(KATALOG, "..", "dobowy-brief-data.js"), "utf8").trim().replace("window.BRIEF_EDITIONS = ", "").replace(/;$/, "");
+  const dane = fs.readFileSync(path.join(KATALOG, "..", arg("dane", "dobowy-brief-data.js")), "utf8").trim().replace("window.BRIEF_EDITIONS = ", "").replace(/;$/, "");
   const poprzednie = JSON.parse(dane).filter((w) => w.date !== DATA_WYD)[0];
   if (poprzednie) for (const e of events) {
     const r = rdzenie(e.title);

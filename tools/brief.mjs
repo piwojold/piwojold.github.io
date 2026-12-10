@@ -2,8 +2,11 @@
 // Narzędzie do danych Dobowego briefu OSINT.
 //   node tools/brief.mjs validate            – sprawdza dobowy-brief-data.js
 //   node tools/brief.mjs add wydanie.json    – waliduje i dodaje wydanie (zastępuje wydanie z tą samą datą)
+//   --plik brief-data.js                     – działa na innym pliku danych (domyślnie dobowy-brief-data.js)
 import fs from "node:fs";
-const FILE = new URL("../dobowy-brief-data.js", import.meta.url);
+const ARGV = process.argv.slice(2);
+const PLIK = (ARGV.includes("--plik") && ARGV[ARGV.indexOf("--plik") + 1]) || "dobowy-brief-data.js";
+const FILE = new URL("../" + PLIK, import.meta.url);
 const PRE = "window.BRIEF_EDITIONS = ";
 const KEEP = 90;
 const DIMS = ["P","M","E","S","I","X"];
@@ -45,7 +48,7 @@ function check(ed) {
   if (tops.slice().sort().join() !== "1,2,3,4,5") bad("top: dokładnie pięć wątków z numerami 1–5");
   return err;
 }
-const [cmd, arg] = process.argv.slice(2);
+const [cmd, arg] = ARGV;
 let eds = load(), errs = [];
 if (cmd === "add") {
   const ed = JSON.parse(fs.readFileSync(arg, "utf8"));

@@ -20,6 +20,8 @@
 //    node tools/strona.mjs dane-odszyfruj   – *.enc z danymi → plik .js obok (dla automatów)
 //    node tools/strona.mjs dane-zaszyfruj   – plik .js z danymi → *.enc, plik .js usuwany
 //    node tools/strona.mjs sprawdz          – kontrola: czy w repo nie ma niezaszyfrowanej strony
+//
+//  Wyjątek: brief.html i brief-data.js są jawne celowo (publiczna wersja briefu).
 // =====================================================================
 import fs from "node:fs";
 import path from "node:path";
@@ -34,6 +36,9 @@ const ZNACZNIK = "bw-brama-witryny";
 // Pliki z danymi ładowane przez <script src>: w repo leżą jako .enc,
 // a bramka wstawia je do strony po odszyfrowaniu.
 const DANE = ["dobowy-brief-data.js", "materialy.js"];
+// Strony i dane świadomie jawne: publiczna wersja briefu, dostępna bez hasła.
+// Nie są szyfrowane, nie trafiają do zrodla/ i nie są zgłaszane przez "sprawdz".
+const JAWNE = new Set(["brief.html", "brief-data.js"]);
 const POMIN_KATALOGI = new Set([".git", "node_modules", "zrodla", "tests", "tools", ".github", "test-results", "playwright-report"]);
 
 function klucz() {
@@ -58,7 +63,7 @@ function strony(dir = ROOT, rel = "") {
   const out = [];
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.isDirectory()) { if (!POMIN_KATALOGI.has(e.name) && !rel.includes("/")) out.push(...strony(path.join(dir, e.name), path.join(rel, e.name))); }
-    else if (e.name.endsWith(".html")) out.push(path.join(rel, e.name));
+    else if (e.name.endsWith(".html") && !JAWNE.has(path.join(rel, e.name))) out.push(path.join(rel, e.name));
   }
   return out;
 }
