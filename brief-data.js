@@ -1,5 +1,865 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-10",
+  "win": "9.12.2026 22:32 – 10.12.2026 22:32 CET",
+  "stop": "10 grudnia 2026, 22:32 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 29, i zebrał 394 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 270 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: polityka: 6, wojsko i bezpieczeństwo: 6, gospodarka: 6, społeczeństwo: 3, informacja i cyber: 2, infrastruktura: 2. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie."
+  ],
+  "events": [
+   {
+    "id": "rzecznik-prezydenta-grupa-uzurpatorow",
+    "dim": "P",
+    "sec": [],
+    "title": "Rzecznik prezydenta: Grupa uzurpatorów siedzi w TK. Nawrocki chce „uzdrowić” Trybunał",
+    "summary": "Temat zgłoszony przez 6 kanałów między 08:53 a 21:40. Inne nagłówki: „Dziewięć ustaw na biurku Karola Nawrockiego. Rzecznik prezydenta zapowiada” (Onet Wiadomości); „Będzie mniej wet Karola Nawrockiego? Rzecznik prezydenta podał warunek” (Polsat News); „Polacy ocenili Karola Nawrockiego. Topnieje przewaga pozytywnych opinii” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 8 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/ustawy-o-wsparciu-artystow-i-nocnej-sprzedazy-alkoholu-jest-glos-z-palacu/le4j0cr",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-10/bedzie-mniej-wet-karola-nawrockiego-rzecznik-prezydenta-wskazal-warunek/",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45621461-rzecznik-prezydenta-grupa-uzurpatorow-siedzi-w-tk-nawrocki-chce-uzdrowic-trybunal",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-tusk-pyta-nawrockiego-o-bandyte-w-panskich-ustach-to-chyba-k,nId,23586176",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, Polsat News, Rzeczpospolita, Interia Fakty."
+   },
+   {
+    "id": "ue-chce-uniezaleznic-sie",
+    "dim": "M",
+    "sec": [],
+    "title": "UE chce uniezależnić się od amerykańskich systemów płatniczych. Cyfrowe euro coraz bliżej",
+    "summary": "Temat zgłoszony przez 6 kanałów między 05:30 a 20:21. Inne nagłówki: „Dług publiczny rośnie. Resort podał nowe dane” (TVN24); „Dług publiczny coraz bliżej konstytucyjnej granicy. Ministerstwo ujawniło dane” (Business Insider Polska); „Cyfrowe euro coraz bliżej. Jak ma działać nowy pieniądz?” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/pieniadze/dlug-publiczny-w-trzecim-kwartale-2026-roku-nowe-dane-ministerstwa-finansow-st9382095?source=rss",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/polski-dlug-publiczny-blisko-konstytucyjnej-granicy-mf-ujawnia-szczegoly/wes7cm4",
+      "PL"
+     ],
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/polityka-i-prawo/unia-europejska/cyfrowe-euro-coraz-blizej-jak-ma-dzialac-nowy-pieniadz",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/cyfrowe-euro-porozumienie",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "podkarpackie"
+    ],
+    "pts": [
+     [
+      49.78,
+      22.77,
+      "Przemyśl"
+     ]
+    ],
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Business Insider Polska, CyberDefence24, OKO.press."
+   },
+   {
+    "id": "koniec-ery-netanjahu-eisenkot",
+    "dim": "P",
+    "sec": [],
+    "title": "Koniec ery Netanjahu. Eisenkot przejmuje władzę i zapowiada zmianę kursu Izraela",
+    "summary": "Temat zgłoszony przez 6 kanałów między 21:18 a 21:30. Inne nagłówki: „Izrael ma nowego premiera. Binjamin Netanjahu traci władzę” (Business Insider Polska); „Koniec Netanjahu. Czy nowy premier Gadi Eizenkot zmieni Izrael?” (OKO.press); „Historyczna zmiana w Izraelu. Koniec rządów Netanjahu” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/nowy-premier-izraela-kim-jest-gadi-eisenkot-zastapi-binjamina-netanjahu/h1wnbdt",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/netanjahu-upada-po-raz-trzeci-czy-nowy-premier-gadi-eizenkot-zmieni-izrael",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-historyczna-zmiana-w-izraelu-koniec-rzadow-netanjahu,nIdn,1029833",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/izrael-ma-nowy-rzad-jest-decyzja-knesetu-st9382308?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Business Insider Polska, OKO.press, RMF24, TVN24."
+   },
+   {
+    "id": "duzy-pozar-na-mazurach",
+    "dim": "S",
+    "sec": [],
+    "title": "Duży pożar na Mazurach. Ogień pojawił się w stoczni jachtowej",
+    "summary": "Temat zgłoszony przez 4 kanały między 07:49 a 20:25. Inne nagłówki: „Ogromny pożar na Mazurach. Strażacy apelują do mieszkańców” (Polsat News); „Płoną hale stoczni jachtowej w Olecku. Trwa akcja gaśnicza” (TVN24); „Radni apelują do mieszkańców w sprawie fajerwerków” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/olsztyn/duzy-pozar-na-mazurach-ogien-pojawil-sie-w-stoczni-jachtowej/xczsrsz",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-10/kolejne-szczatki-drona-na-polskiej-plazy-trwa-akcja-sluzb/",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-radni-apeluja-o-nieuzywanie-fajerwerkow-przyjeli-stanowisko-st9382093?source=rss",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/szczatki-drona-na-plazy-w-krynicy-morskiej-nowe-informacje",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "warmińsko-mazurskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "warmińsko-mazurskie"
+    ],
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, Polsat News, TVN24, Defence24."
+   },
+   {
+    "id": "wyciek-danych-medycznych-ponad",
+    "dim": "I",
+    "sec": [],
+    "title": "Wyciek danych medycznych ponad 200 tys. Polaków. Rekordowa kara dla ALAB laboratoria",
+    "summary": "Temat zgłoszony przez 4 kanały między 07:32 a 12:42. Inne nagłówki: „30 mln zł kary dla ALAB Laboratoria. Spółka zapowiada walkę w sądzie” (CyberDefence24); „30 mln zł kary dla ALAB za potężny wyciek danych” (OKO.press); „Głośny wyciek danych medycznych Polaków. Blisko 30 mln zł kary dla ALAB Laboratoria” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-klientow-sklepu-jysk",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-wyciek-danych-medycznych-ponad-200-tys-polakow-rekordowa-kar,nIdn,1029732",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/30-mln-zl-kary-dla-alab-za-potezny-wyciek-danych",
+      "PL"
+     ],
+     [
+      "Sekurak",
+      "https://sekurak.pl/29-994-426-zl-kary-z-rodo-dla-alab-laboratoria/",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: CyberDefence24, RMF24 Polska, OKO.press, Sekurak."
+   },
+   {
+    "id": "budzet-kancelarii-nawrockiego-do",
+    "dim": "E",
+    "sec": [],
+    "title": "Budżet kancelarii Nawrockiego do obcięcia? Oto co przegłosowała senacka komisja",
+    "summary": "Temat zgłoszony przez 4 kanały między 15:54 a 21:38. Inne nagłówki: „Senacka komisja poparła cięcia. Chodzi o budżet Kancelarii Prezydenta” (Onet Wiadomości); „Co z budżetem kancelarii prezydenta? Jest decyzja senackiej komisji” (TVN24); „Prezydent USA ogłosił decyzję w sprawie Chin. \"Obiecały kupić więcej\"” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/pieniadze-dla-kancelarii-prezydenta-jest-opinia-senackiej-komisji/hf5brsx",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/z-kraju/obnizenie-budzetu-kancelarii-prezydenta-jest-decyzja-senackiej-komisji-st9382293?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-budzet-kancelarii-nawrockiego-do-obciecia-oto-co-przeglosowa,nIdn,1029785",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/donald-trump-oglasza-usa-i-chiny-przedluzaja-rozejm-handlowy/k4j8l8t",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polski-urzednik-w-brukseli",
+    "dim": "M",
+    "sec": [],
+    "title": "Polski urzędnik w Brukseli oskarżony o mobbing. Sąd podjął decyzję",
+    "summary": "Temat zgłoszony przez 4 kanały między 06:47 a 18:58. Inne nagłówki: „Decyzja ws. „wojskowego Schengen”. Nocne negocjacje w Brukseli” (Defence24); „Rynek mocy 2.0 bez węgla? Rząd negocjuje z Brukselą” (WNP.pl); „\"Militarne Schengen\" wejdzie w życie. \"Historyczna decyzja\" w UE” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/jacek-krawczyk-skazany-ma-zaplacic-grzywne-i-odszkodowania/rmhc1vw",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/bedzie-wojskowe-schengen-jest-porozumienie",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/rynek-mocy-2-0-bez-wegla-rzad-negocjuje-z-bruksela-nie-zrezygnujemy-z-ani-jednego-megawata,1127843.html",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-militarne-schengen-wejdzie-w-zycie-historyczna-decyzja-w-ue,nId,23585861",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "prawdopodobny-wzrost-stop-procentowych",
+    "dim": "E",
+    "sec": [],
+    "title": "Prawdopodobny wzrost stóp procentowych już w styczniu. Druga członkini RPP stała się jastrzębiem",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:31 a 22:18. Inne nagłówki: „Donald Trump uderza w Fed. \"Ich polityka stóp procentowych jest szalona\"” (Business Insider Polska); „Trump o decyzji Fed: ich polityka stóp procentowych jest szalona” (TVN24); „Donald Trump zabrał głos w sprawie Polski. \"W tej chwili\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/podwyzki-stop-procentowych-coraz-blizej-gabriela-maslowska-zdradza-szczegoly/bbvk33g",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/ze-swiata/usa-donald-trump-o-grozbie-shutdownu-pracujemy-nad-tym-st9382008?source=rss",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-swieczkowski-zabral-glos-w-sprawie-tk-11-lat-kwestionowania,nId,23586213",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "niebezpieczna-noc-w-polsce",
+    "dim": "X",
+    "sec": [],
+    "title": "Niebezpieczna noc w Polsce. IMGW ostrzega przed śnieżycami i silnym wiatrem",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:43 a 20:03. Inne nagłówki: „Nowe ostrzeżenia IMGW dla 7 województw” (RMF24 Polska); „Są nowe ostrzeżenia IMGW dla 11 województw” (RMF24 Polska); „Ostrzeżenia IMGW. Do 15 centymetrów śniegu i silny wiatr” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/pogoda/intensywne-opady-sniegu-i-silny-wiatr-imgw-ostrzega-przed-noca/vem437r",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/pogoda/news-sa-nowe-ostrzezenia-imgw-dla-11-wojewodztw,nIdn,1029702",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/prognoza/ostrzezenia-imgw-marznacy-deszcz-do-15-centymetrow-sniegu-silny-wiatr-st9373560?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "korupcja-w-urzedzie-gminy",
+    "dim": "X",
+    "sec": [],
+    "title": "Korupcja w urzędzie gminy w Choczewie? To tam ma powstać pierwsza polska elektrownia jądrowa",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:31 a 19:53. Inne nagłówki: „Putin chce zmienić arktyczne kopalnie węgla w centra danych przy współpracy z USA” (RMF24); „46 lat i definitywny koniec. Największa polska kopalnia kończy wydobycie węgla” (WNP.pl); „Koniec wydobycia w Kopalni Bełchatów. Region czeka na elektrownię jądrową” (Energetyka24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/trojmiasto/news-korupcja-w-urzedzie-gminy-w-choczewie-to-tam-ma-powstac-pier,nIdn,1029721",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/46-lat-i-definitywny-koniec-najwieksza-polska-kopalnia-konczy-wydobycie-wegla,1128563.html",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/surowce/wegiel/koniec-wydobycia-w-kopalni-belchatow-region-czeka-na-elektrownie-jadrowa",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "tusk-chce-jednej-listy",
+    "dim": "P",
+    "sec": [],
+    "title": "Tusk chce jednej listy. PSL bada grunt poza koalicją, o większości może zdecydować Zandberg [WNIOSKI Z DNIA]",
+    "summary": "Temat zgłoszony przez 3 kanały między 08:20 a 18:48. Inne nagłówki: „\"Dla lekarza nie ma większego przestępstwa”. Dlaczego nadal może leczyć?” (Interia Fakty); „Wspólny start może nie wystarczyć. Niepokojące dane dla koalicji rządzącej” (Polsat News); „Problem koalicji ze wspólną listą. Nowy sondaż wskazał kluczową zmianę” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/wystapienie-putina-mozna-traktowac-jak-kabaretowy-skecz-tyle-ze-tu-nie-ma-sie-z-czego/k2pgf7c",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-stopnialo-poparcie-dla-jednej-listy-koalicji-kluczowa-zmiana,nId,23585864",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-10/wspolny-start-moze-nie-wystarczyc-niepokojace-dane-dla-koalicji-rzadzacej/",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "putin-zapowiada-wzmocnienie-krolewca",
+    "dim": "M",
+    "sec": [],
+    "title": "Putin zapowiada wzmocnienie Królewca. „Zostaną tam rozmieszczone zasoby”",
+    "summary": "Temat zgłoszony przez 3 kanały między 10:34 a 16:43. Inne nagłówki: „Putin mówił o \"obronie\" Królewca. Jest reakcja MON” (Interia Fakty); „Putin zapowiada wzmocnienie Królewca. Rozstawi wojsko i nową broń” (WNP.pl); „Putin zdecydował ws. Królewca i Bałtyku. Są nowe rozkazy” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-putin-zdecydowal-ws-krolewca-i-baltyku-sa-nowe-rozkazy,nId,23586005",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/bezpieczenstwo/putin-zapowiada-wzmocnienie-krolewca-rozstawi-wojsko-i-nowa-bron,1128559.html",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/putin-zapowiada-wzmocnienie-krolewca-zostana-tam-rozmieszczone-zasoby",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wladyslaw-kosiniak-kamysz-dalej",
+    "dim": "P",
+    "sec": [],
+    "title": "Władysław Kosiniak-Kamysz: dalej będę się opowiadał za resetem w Trybunale Konstytucyjnym",
+    "summary": "Temat zgłoszony przez 3 kanały między 19:33 a 21:17. Inne nagłówki: „„Kurczaki bez głowy” i reset TK. Kosiniak-Kamysz o sporach z Lewicą” (Rzeczpospolita); „Nowy komunikat Trybunału Konstytucyjnego. \"W najbliższych tygodniach\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/wladyslaw-kosiniak-kamysz-dalej-bede-sie-opowiadal-za-resetem-w-trybunale-konstytucyjnym-st9382252?source=rss",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45621311-kurczaki-bez-glowy-i-reset-tk-kosiniak-kamysz-o-sporach-z-lewica",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-nowy-komunikat-trybunalu-konstytucyjnego-w-najblizszych-tygo,nId,23586319",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "wlodzimierz-czarzasty-o-relacjach",
+    "dim": "P",
+    "sec": [],
+    "title": "Włodzimierz Czarzasty o relacjach z PSL: wiele nas różni, ale nie aż tak, żeby to zagrażało koalicji",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:16 a 20:20. Inne nagłówki: „Włodzimierz Czarzasty o relacjach z PSL. \"Powiedziałem to Władkowi\"” (Onet Wiadomości); „„Jak wiecie”. Trump powiedział, co sądzi o relacjach z Polską” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/wlodzimierz-czarzasty-o-relacjach-z-psl-wiele-nas-rozni-ale-nie-az-tak-zeby-to-zagrazalo-koalicji-st9382212?source=rss",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/wlodzimierz-czarzasty-o-relacjach-z-psl-powiedzialem-to-wladkowi/l00lyec",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-jak-wiecie-trump-powiedzial-co-sadzi-o-relacjach-z-polska,nIdn,1029786",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "kultura-pisze-wnioski-na",
+    "dim": "P",
+    "sec": [],
+    "title": "Kultura pisze wnioski na święta. Ministerstwo zapowiada uruchomienie spóźnionych konkursów",
+    "summary": "Temat zgłoszony przez 3 kanały między 11:55 a 19:44. Inne nagłówki: „Przedłużenie programu CPN. \"Decyzja przed świętami\"” (TVN24); „Decyzja w sprawie CPN jeszcze przed świętami. Jest rekomendacja ministra” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/pieniadze/przedluzenie-programu-ceny-paliwa-nizej-milosz-motyka-decyzja-przed-swietami-st9382145?source=rss",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/ceny-paliw-i-przedluzenie-cpn-minister-jedno-z-rozwiazan-powinno-byc-utrzymane/s575n12",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/kultura-pisze-wnioski-na-swieta-ministerstwo-zapowiada-uruchomienie-spoznionych-konkursow",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "otrucia-ukrainskich-zolnierzy-policja",
+    "dim": "M",
+    "sec": [],
+    "title": "Otrucia ukraińskich żołnierzy. Policja: Nastoletnie dziewczyny działają na zlecenie Rosji",
+    "summary": "Temat zgłoszony przez 3 kanały między 11:11 a 18:43. Inne nagłówki: „Ukraiński atak na fabrykę półprzewodników w Rosji. Nie żyją dwie osoby” (Onet Wiadomości); „Ukraina wyprowadza kolejny cios. Fabryka zaatakowana rakietami” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/ukrainski-atak-na-fabryke-polprzewodnikow-w-rosji-nie-zyja-dwie-osoby/16txy9y",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-ukraina-wyprowadza-kolejny-cios-fabryka-zaatakowana-rakietam,nIdn,1029784",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/otrucia-ukrainskich-zolnierzy-policja-nastoletnie-dziewczyny-dzialaja-na-zlecenie-rosji",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wladca-pil-lancuchowych-nie",
+    "dim": "E",
+    "sec": [],
+    "title": "„Władca pił łańcuchowych nie żyje”. Zmarł niemiecki miliarder Hans Peter Stihl",
+    "summary": "Temat zgłoszony przez 3 kanały między 15:24 a 17:23. Inne nagłówki: „„Władca pił łańcuchowych” nie żyje. Zbudował przemysłowe imperium” (RMF24); „Nie żyje Hans Peter Stihl. Był ikoną niemieckiego biznesu” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/biznes/art45620831-wladca-pil-lancuchowych-nie-zyje-zmarl-miliarder-z-niemiec-hans-peter-stihl",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-wladca-pil-lancuchowych-nie-zyje-zbudowal-przemyslowe-imperi,nIdn,1029797",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/hans-peter-stihl-nie-zyje-stworzyl-globalnego-giganta/791k1jy",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "podkarpackie"
+    ],
+    "pts": [
+     [
+      49.78,
+      22.77,
+      "Przemyśl"
+     ]
+    ]
+   },
+   {
+    "id": "komisja-pe-zdecydowala-ws",
+    "dim": "S",
+    "sec": [],
+    "title": "Komisja PE zdecydowała ws. immunitetu Mariusza Kamińskiego. W tle sprawa willi Kwaśniewskich",
+    "summary": "Temat zgłoszony przez 3 kanały między 13:19 a 15:37. Inne nagłówki: „Komisja PE za uchyleniem immunitetu Mariuszowi Kamińskiemu” (OKO.press); „Komisja PE ws. immunitetu Mariusza Kamińskiego. Zagłosowano za uchyleniem” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/komisja-pe-za-uchyleniem-immunitetu-mariuszowi-kaminskiemu",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-10/komisja-pe-ws-immunitetu-mariusza-kaminskiego-zaglosowano-za-uchyleniem/",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-komisja-pe-zdecydowala-ws-immunitetu-mariusza-kaminskiego-w-,nIdn,1029758",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ceny-diesla-coraz-nizej",
+    "dim": "E",
+    "sec": [],
+    "title": "Ceny diesla coraz niżej, w piątek powinny spaść poniżej 7 zł za litr [HIRSCH O GOSPODARCE]",
+    "summary": "Temat zgłoszony przez 3 kanały między 08:37 a 13:18. Inne nagłówki: „Taniej na stacjach paliw w piątek. Cena diesla poniżej 7 złotych” (RMF24 Polska); „W piątek niższe ceny paliw na stacjach” (Energetyka24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/ekonomia/news-taniej-na-stacjach-paliw-w-piatek-cena-diesla-ponizej-7-zlot,nIdn,1029759",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/surowce/ropa/w-piatek-nizsze-ceny-paliw-na-stacjach",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/ceny-diesla-coraz-nizej-w-piatek-powinny-spasc-ponizej-7-zl-za-litr-hirsch-o-gospodarce,1128460.html",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "17-letni-ukrainiec-zatrzymany",
+    "dim": "M",
+    "sec": [],
+    "title": "17-letni Ukrainiec zatrzymany pod Warszawą. \"Działalność dywersyjna\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 11:39 a 12:03. Inne nagłówki: „17-latek z Ukrainy zatrzymany. Podejrzenia o działalność dywersyjną” (Polsat News); „17-letni Ukrainiec zatrzymany pod Warszawą. Planował dywersję” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-10/17-latek-z-ukrainy-zatrzymany-podejrzenia-o-dzialalnosc-dywersyjna/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/warszawa/news-17-letni-ukrainiec-zatrzymany-pod-warszawa-dzialalnosc-dywer,nId,23586098",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/warszawa/news-17-letni-ukrainiec-zatrzymany-pod-warszawa-planowal-dywersje,nIdn,1029738",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.23,
+      21.01,
+      "Warszawa",
+      "l"
+     ]
+    ]
+   },
+   {
+    "id": "kluczowa-spolka-orlenu-wyda",
+    "dim": "E",
+    "sec": [],
+    "title": "Kluczowa spółka Orlenu wyda dziesiątki miliardów złotych. W planach wielkie inwestycje",
+    "summary": "Temat zgłoszony przez 2 kanały między 12:34 a 21:08. Inne nagłówki: „Największy atomowy projekt w Europie. Francja wyda 100 miliardów euro” (Rzeczpospolita); „Największy polski ubezpieczyciel chce pozyskać z rynku 3 miliardy złotych” (WNP.pl); „W Europie powstanie ogromny most za 320 mln euro. Połączy Unię z Ukrainą” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://energia.rp.pl/atom/art45621551-najwiekszy-atomowy-projekt-w-europie-francja-wyda-100-miliardow-euro",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/beda-wielomiliardowe-inwestycje-polska-spolka-gazownictwa-ma-nowa-strategie,1128402.html",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "pulawy-sa-51-2026",
+    "dim": "E",
+    "sec": [],
+    "title": "PUŁAWY SA (51/2026) Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu spółki Grupa Azoty Zakłady Azotowe \"Puła",
+    "summary": "Temat zgłoszony przez 2 kanały między 22:35 a 17:09. Inne nagłówki: „PEPEES SA (32/2026) Przyjęcie tekstu jednolitego Statutu Spółki” (PAP Biznes); „PUŁAWY SA (50/2026) Uchwały podjęte podczas obrad Nadzwyczajnego Walnego Zgromadzenia spółki Grupa Azoty Zakłady Azotowe \"Puławy\" S.A. w dniu 10 grudnia 2026 roku.” (PAP Biznes); „Wyniki Lotto na 9 grudnia. Sprawdź szczęśliwe liczby” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "PAP Biznes",
+      "https://biznes.pap.pl/wiadomosci/firmy/pulawy-sa-502026-uchwaly-podjete-podczas-obrad-nadzwyczajnego-walnego-zgromadzenia",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-09/wyniki-lotto-na-9-grudnia-sprawdz-szczesliwe-liczby/",
+      "PL"
+     ]
+    ],
+    "date": "9.12.–10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "falszywe-sklepy-i-sms",
+    "dim": "I",
+    "sec": [],
+    "title": "Fałszywe sklepy i SMS-y o przesyłkach. Tak działają oszuści przed świętami, NASK ostrzega",
+    "summary": "Temat zgłoszony przez 2 kanały między 07:08 a 21:45. Inne nagłówki: „To może być pułapka. Tak działają oszuści przed świętami” (TVN24); „Aleksander Kwaśniewski ostrzega przed działaniami Karola Nawrockiego. „Historyczny błąd”” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/pieniadze/oszustwa-przed-swietami-nask-ostrzega-przed-falszywymi-sklepami-i-sms-ami-st9381814?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-aleksander-kwasniewski-ostrzega-przed-dzialaniami-karola-naw,nIdn,1029703",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wladimir-putin-odpowiada-przez",
+    "dim": "M",
+    "sec": [],
+    "title": "Władimir Putin odpowiada przez cztery godziny. Europa i wojna w Ukrainie dominują spotkanie",
+    "summary": "Temat zgłoszony przez 2 kanały między 16:20 a 21:38. Inne nagłówki: „Ukraina reaguje na zaproszenie Władimira Putina. \"To jest niepoważne\"” (Onet Wiadomości); „Tajne więzienia dla Ukraińców utworzone na rozkaz Putina. „W istocie FSB przyznaje”” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/putin-zaprosil-zelenskiego-do-moskwy-jest-odpowiedz-z-ukrainy/v1hsstc",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-tajne-wiezienia-dla-ukraincow-utworzone-na-rozkaz-putina-w-i,nIdn,1029788",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "luksusowa-limuzyna-na-licytacji",
+    "dim": "S",
+    "sec": [],
+    "title": "Luksusowa limuzyna na licytacji skarbówki. Dodatkowe wyposażenie zaskakuje",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:08 a 20:41. Inne nagłówki: „Cała wioska wystawiona na sprzedaż. Cena zaskakuje, ale jest haczyk” (Business Insider Polska); „Urząd skarbowy wystawił na licytację Rolls-Royce'a. Cena robi wrażenie” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/finanse/handel/rolls-royce-trafil-na-licytacje-skarbowki-dodatkowe-wyposazenie-zaskakuje/9rwf5b4",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-10/urzad-skarbowy-wystawil-na-licytacje-rolls-roycea-cena-robi-wrazenie/",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-11-13",
   "win": "12.11.2026 09:30 – 13.11.2026 21:09 CET",
   "stop": "13 listopada 2026, 21:09 CET",
