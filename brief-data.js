@@ -1,12 +1,12 @@
 window.BRIEF_EDITIONS = [
  {
   "date": "2026-12-10",
-  "win": "9.12.2026 22:32 – 10.12.2026 22:32 CET",
-  "stop": "10 grudnia 2026, 22:32 CET",
+  "win": "9.12.2026 22:53 – 10.12.2026 22:53 CET",
+  "stop": "10 grudnia 2026, 22:53 CET",
   "kind": "auto",
   "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
   "obraz": [
-   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 29, i zebrał 394 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 270 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 29, i zebrał 394 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 271 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
    "Rozkład wątków po przypisaniu słowami kluczowymi: polityka: 6, wojsko i bezpieczeństwo: 6, gospodarka: 6, społeczeństwo: 3, informacja i cyber: 2, infrastruktura: 2. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
    "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie."
   ],
@@ -141,7 +141,7 @@ window.BRIEF_EDITIONS = [
     "dim": "S",
     "sec": [],
     "title": "Duży pożar na Mazurach. Ogień pojawił się w stoczni jachtowej",
-    "summary": "Temat zgłoszony przez 4 kanały między 07:49 a 20:25. Inne nagłówki: „Ogromny pożar na Mazurach. Strażacy apelują do mieszkańców” (Polsat News); „Płoną hale stoczni jachtowej w Olecku. Trwa akcja gaśnicza” (TVN24); „Radni apelują do mieszkańców w sprawie fajerwerków” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "summary": "Temat zgłoszony przez 4 kanały między 07:49 a 20:25. Inne nagłówki: „Ogromny pożar na Mazurach. Strażacy apelują do mieszkańców” (Polsat News); „Pożar hal stoczniowych w Olecku. Trwa akcja strażaków” (TVN24); „Radni apelują do mieszkańców w sprawie fajerwerków” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
     "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
     "sources": [
      [
@@ -294,54 +294,22 @@ window.BRIEF_EDITIONS = [
     "dim": "E",
     "sec": [],
     "title": "Prawdopodobny wzrost stóp procentowych już w styczniu. Druga członkini RPP stała się jastrzębiem",
-    "summary": "Temat zgłoszony przez 3 kanały między 14:31 a 22:18. Inne nagłówki: „Donald Trump uderza w Fed. \"Ich polityka stóp procentowych jest szalona\"” (Business Insider Polska); „Trump o decyzji Fed: ich polityka stóp procentowych jest szalona” (TVN24); „Donald Trump zabrał głos w sprawie Polski. \"W tej chwili\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
-    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:31 a 22:44. Inne nagłówki: „Donald Trump \"honorowym specjalnym agentem FBI\". Wspomniał o przestępczości w Polsce” (TVN24); „Donald Trump uderza w Fed. \"Ich polityka stóp procentowych jest szalona\"” (Business Insider Polska); „Trump o decyzji Fed: ich polityka stóp procentowych jest szalona” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
     "sources": [
-     [
-      "Business Insider Polska",
-      "https://businessinsider.com.pl/gospodarka/podwyzki-stop-procentowych-coraz-blizej-gabriela-maslowska-zdradza-szczegoly/bbvk33g",
-      "PL"
-     ],
      [
       "TVN24",
       "https://tvn24.pl/biznes/ze-swiata/usa-donald-trump-o-grozbie-shutdownu-pracujemy-nad-tym-st9382008?source=rss",
       "PL"
      ],
      [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/podwyzki-stop-procentowych-coraz-blizej-gabriela-maslowska-zdradza-szczegoly/bbvk33g",
+      "PL"
+     ],
+     [
       "Interia Fakty",
       "https://wydarzenia.interia.pl/kraj/news-swieczkowski-zabral-glos-w-sprawie-tk-11-lat-kwestionowania,nId,23586213",
-      "PL"
-     ]
-    ],
-    "date": "10.12",
-    "region": "Polska, bez przypisanego regionu",
-    "label": "Doniesienie medialne",
-    "rel": "Wysoka",
-    "follow": false,
-    "woj": [],
-    "scope": "kraj"
-   },
-   {
-    "id": "niebezpieczna-noc-w-polsce",
-    "dim": "X",
-    "sec": [],
-    "title": "Niebezpieczna noc w Polsce. IMGW ostrzega przed śnieżycami i silnym wiatrem",
-    "summary": "Temat zgłoszony przez 3 kanały między 06:43 a 20:03. Inne nagłówki: „Nowe ostrzeżenia IMGW dla 7 województw” (RMF24 Polska); „Są nowe ostrzeżenia IMGW dla 11 województw” (RMF24 Polska); „Ostrzeżenia IMGW. Do 15 centymetrów śniegu i silny wiatr” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
-    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
-    "sources": [
-     [
-      "Onet Wiadomości",
-      "https://wiadomosci.onet.pl/pogoda/intensywne-opady-sniegu-i-silny-wiatr-imgw-ostrzega-przed-noca/vem437r",
-      "PL"
-     ],
-     [
-      "RMF24 Polska",
-      "https://www.rmf24.pl/fakty/pogoda/news-sa-nowe-ostrzezenia-imgw-dla-11-wojewodztw,nIdn,1029702",
-      "PL"
-     ],
-     [
-      "TVN24",
-      "https://tvn24.pl/tvnmeteo/prognoza/ostrzezenia-imgw-marznacy-deszcz-do-15-centymetrow-sniegu-silny-wiatr-st9373560?source=rss",
       "PL"
      ]
     ],
@@ -754,21 +722,21 @@ window.BRIEF_EDITIONS = [
     "dim": "E",
     "sec": [],
     "title": "PUŁAWY SA (51/2026) Wykaz akcjonariuszy posiadających co najmniej 5% liczby głosów na Nadzwyczajnym Walnym Zgromadzeniu spółki Grupa Azoty Zakłady Azotowe \"Puła",
-    "summary": "Temat zgłoszony przez 2 kanały między 22:35 a 17:09. Inne nagłówki: „PEPEES SA (32/2026) Przyjęcie tekstu jednolitego Statutu Spółki” (PAP Biznes); „PUŁAWY SA (50/2026) Uchwały podjęte podczas obrad Nadzwyczajnego Walnego Zgromadzenia spółki Grupa Azoty Zakłady Azotowe \"Puławy\" S.A. w dniu 10 grudnia 2026 roku.” (PAP Biznes); „Wyniki Lotto na 9 grudnia. Sprawdź szczęśliwe liczby” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "summary": "Temat zgłoszony przez 2 kanały między 16:37 a 22:44. Inne nagłówki: „Wyniki Lotto na 10 grudnia 2026. Sprawdź szczęśliwe liczby” (Polsat News); „Zabka Group powierzyła Tomaszowi Blicharskiemu funkcję prezesa Żabka Polska od 10 grudnia 2026 r.” (PAP Biznes); „PUŁAWY SA (50/2026) Uchwały podjęte podczas obrad Nadzwyczajnego Walnego Zgromadzenia spółki Grupa Azoty Zakłady Azotowe \"Puławy\" S.A. w dniu 10 grudnia 2026 roku.” (PAP Biznes). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
     "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
     "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-10/wyniki-lotto-na-10-grudnia-2026-sprawdz-szczesliwe-liczby/",
+      "PL"
+     ],
      [
       "PAP Biznes",
       "https://biznes.pap.pl/wiadomosci/firmy/pulawy-sa-502026-uchwaly-podjete-podczas-obrad-nadzwyczajnego-walnego-zgromadzenia",
       "PL"
-     ],
-     [
-      "Polsat News",
-      "https://www.polsatnews.pl/wiadomosc/2026-12-09/wyniki-lotto-na-9-grudnia-sprawdz-szczesliwe-liczby/",
-      "PL"
      ]
     ],
-    "date": "9.12.–10.12",
+    "date": "10.12",
     "region": "Polska, bez przypisanego regionu",
     "label": "Doniesienie medialne",
     "rel": "Średnia",
@@ -846,6 +814,33 @@ window.BRIEF_EDITIONS = [
      [
       "Polsat News",
       "https://www.polsatnews.pl/wiadomosc/2026-12-10/urzad-skarbowy-wystawil-na-licytacje-rolls-roycea-cena-robi-wrazenie/",
+      "PL"
+     ]
+    ],
+    "date": "10.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "niebezpieczna-noc-w-polsce",
+    "dim": "X",
+    "sec": [],
+    "title": "Niebezpieczna noc w Polsce. IMGW ostrzega przed śnieżycami i silnym wiatrem",
+    "summary": "Temat zgłoszony przez 2 kanały między 07:07 a 20:03. Inne nagłówki: „Nowe ostrzeżenia IMGW dla 7 województw” (RMF24 Polska); „Są nowe ostrzeżenia IMGW dla 11 województw” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/pogoda/intensywne-opady-sniegu-i-silny-wiatr-imgw-ostrzega-przed-noca/vem437r",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/pogoda/news-sa-nowe-ostrzezenia-imgw-dla-11-wojewodztw,nIdn,1029702",
       "PL"
      ]
     ],
