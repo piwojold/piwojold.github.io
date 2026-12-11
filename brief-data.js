@@ -1,5 +1,853 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-11",
+  "win": "10.12.2026 23:23 – 11.12.2026 23:23 CET",
+  "stop": "11 grudnia 2026, 23:23 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 27, i zebrał 391 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 272 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: wojsko i bezpieczeństwo: 10, społeczeństwo: 7, polityka: 6, gospodarka: 1, infrastruktura: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 2 kanałów: PAP Biznes, Demagog."
+  ],
+  "events": [
+   {
+    "id": "kolejne-weta-prezydenta-karol",
+    "dim": "P",
+    "sec": [],
+    "title": "Kolejne weta prezydenta. Karol Nawrocki zablokował wsparcie dla artystów i zmiany w sądownictwie",
+    "summary": "Temat zgłoszony przez 9 kanałów między 07:01 a 20:01. Inne nagłówki: „Ostatnie pożegnanie pana Jerzego. W pogrzebie wziął udział Karol Nawrocki” (TVN24); „Pogrzeb pana Jerzego. Pożegnał go Karol Nawrocki” (Interia Fakty); „Karol Nawrocki wetuje ustawę o artystach. Rząd i środowisko kultury reagują” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 14 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/trojmiasto/pogrzeb-pana-jerzego-z-gdanska-pogrzeb-zorganizowal-karol-nawrocki-st9384169?source=rss",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-pogrzeb-pana-jerzego-pozegnal-go-karol-nawrocki,nId,23586967",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/prawo/karol-nawrocki-o-nowelizacji-ustawy-sadowej-nic-sie-nie-poprawi/19q4c9e",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/polityka/prawo/prezydent-podpisal-ustawe-o-termomodernizacji-ponad-140-mln-zl-na-remonty-i-ocieplanie",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "pomorskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "pomorskie"
+    ],
+    "pts": [
+     [
+      54.35,
+      18.65,
+      "Gdańsk"
+     ]
+    ],
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Interia Fakty, Business Insider Polska, Energetyka24."
+   },
+   {
+    "id": "nie-w-celi-a",
+    "dim": "M",
+    "sec": [],
+    "title": "Nie w celi, a w domu. Sąd zdecydował w sprawie adwokata od \"trumny na kółkach\"",
+    "summary": "Temat zgłoszony przez 6 kanałów między 06:00 a 20:58. Inne nagłówki: „Były adwokat od \"trumny na kółkach\" na wolności. \"Sąd określił warunki\"” (Polsat News); „Adwokat od \"trumny na kółkach\" opuścił więzienie. Zmieniono formę kary” (Interia Fakty); „Adwokat od \"trumny na kółkach\" wyjdzie z więzienia. Sąd wyraził zgodę” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 9 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-11/prezydent-karol-nawrocki-zdecydowal-w-sprawie-glosnych-ustaw-sa-weta/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-prezydent-zdecydowal-w-sprawie-glosnych-ustaw-wiekszosc-podp,nId,23586469",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/adwokat-od-trumny-na-kolkach-wyjdzie-z-wiezienia-sad-wyrazil-zgode/rtzenhz",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/lodz/pawel-k-adwokat-od-trumny-na-kolkach-opuscil-wiezienie-kare-odbedzie-w-systemie-dozoru-elektronicznego-st9384069?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Polsat News, Interia Fakty, Onet Wiadomości, TVN24."
+   },
+   {
+    "id": "zelenski-podejrzany-o-zamach",
+    "dim": "M",
+    "sec": [],
+    "title": "Zełenski: Podejrzany o zamach w Kijowie przekroczył granicę z Polską. Wywieziono go na Białoruś",
+    "summary": "Temat zgłoszony przez 6 kanałów między 16:20 a 23:14. Inne nagłówki: „Nowe informacje ws. zamachu bombowego w Kijowie. Podejrzany uciekł przez Polskę?” (RMF24); „Wybuch w Kijowie, Zełenski wskazuje winnego. \"Przekroczył granicę z Polską\"” (Interia Fakty); „Putin chce wzmocnić teren przy granicy z Polską. Ale szybko może połamać sobie zęby” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/przestepczosc/art45626981-zelenski-podejrzany-o-zamach-w-kijowie-przekroczyl-granice-z-polska-wywieziono-go-na-bialorus",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-nowe-informacje-ws-zamachu-bombowego-w-kijowie-podejrzany-uc,nIdn,1030020",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-wybuch-w-kijowie-zelenski-wskazuje-winnego-przekroczyl-grani,nId,23587052",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/putin-chce-wzmocnic-teren-przy-granicy-z-polska-szybko-moze-polamac-sobie-zeby/bn6y5tb",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, RMF24, Interia Fakty, Onet Wiadomości."
+   },
+   {
+    "id": "trump-rozmawial-z-putinem",
+    "dim": "M",
+    "sec": [],
+    "title": "Trump rozmawiał z Putinem, potem z Zełenskim. Ogłosił dwa terminy rozejmu w Ukrainie",
+    "summary": "Temat zgłoszony przez 5 kanałów między 18:09 a 22:28. Inne nagłówki: „Wołodymyr Zełenski rozmawiał z Donaldem Trumpem. \"Ponad 50 minut\"” (TVN24); „Donald Trump rozmawiał z Wołodymyrem Zełenskim. Pierwsze szczegóły” (Onet Wiadomości); „Donald Trump zgodził się na uwolnienie rosyjskiego korespondenta” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/ukraina-biuro-wolodymyra-zelenskiego-poinformowalo-o-jego-rozmowie-z-donaldem-trumpem-st9384316?source=rss",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/donald-trump-rozmawial-z-wladimirem-putinem-oglasza-swiateczny-rozejm/4ljkpw3",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45626521-trump-rozmawial-z-putinem-potem-z-zelenskim-oglosil-dwa-terminy-rozejmu-w-ukrainie",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-trump-putin-zgodzil-sie-na-noworoczne-zawieszenie-broni,nIdn,1029989",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Onet Wiadomości, Rzeczpospolita, RMF24."
+   },
+   {
+    "id": "rosyjskie-ataki-w-ukrainie",
+    "dim": "M",
+    "sec": [],
+    "title": "Rosyjskie ataki w Ukrainie. Nie żyje 7 osób. Most Południowy w Kijowie uszkodzony",
+    "summary": "Temat zgłoszony przez 5 kanałów między 05:48 a 18:54. Inne nagłówki: „Krwawy atak na autobus w Zaporożu. Wielu zabitych” (Defence24); „Rosjanie dwukrotnie zaatakowali dziś autobusy w Zaporożu. Zginęło 25 osób” (OKO.press); „Rosjanie zaatakowali autobus miejski w Zaporożu. Wiele ofiar śmiertelnych” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/krwawy-atak-na-autobus-w-zaporozu-wielu-zabitych",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/ataki-w-ukrainie-nie-zyje-7-osob",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-rosjanie-zaatakowali-autobus-miejski-w-zaporozu-wiele-ofiar-,nIdn,1029967",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-nocna-wymiana-ciosow-pozar-pod-rosyjskim-portem-i-uszkodzony,nId,23586387",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: Defence24, OKO.press, RMF24, Interia Fakty."
+   },
+   {
+    "id": "wyslannik-usa-ostro-o",
+    "dim": "P",
+    "sec": [],
+    "title": "Wysłannik USA ostro o Braunie i Berkowiczu. „Potępiam pełną nienawiści retorykę”",
+    "summary": "Temat zgłoszony przez 5 kanałów między 10:12 a 22:13. Inne nagłówki: „Wysłannik USA reaguje na słowa Brauna i Berkowicza. \"Pełna nienawiści retoryka\"” (Onet Wiadomości); „Wysłannik Trumpa ostro o Braunie i Berkowiczu. „Retoryka pełna nienawiści”” (Rzeczpospolita); „Donald Tusk reaguje na nowy sondaż. Dwa słowa” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/donald-tusk-reaguje-na-nowy-sondaz-dwa-slowa/cjer1zk",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45626801-wyslannik-trumpa-ostro-o-braunie-i-berkowiczu-retoryka-pelna-nienawisci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-wyslannik-usa-ostro-o-braunie-i-berkowiczu-potepiam-pelna-ni,nIdn,1030015",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-donald-tusk-gratuluje-nowemu-premierowi-izraela-oznaka-nadzi,nId,23586573",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "zmarla-najstarsza-osoba-na",
+    "dim": "S",
+    "sec": [],
+    "title": "Zmarła najstarsza osoba na świecie. Ethel Caterham była ostatnią żyjącą poddaną Edwarda VII",
+    "summary": "Temat zgłoszony przez 5 kanałów między 20:55 a 21:49. Inne nagłówki: „Nie żyje Ethel Caterham. Była najstarszą osobą na świecie” (Interia Fakty); „Nie żyje najstarsza osoba na świecie. Brytyjka miała 117 lat” (Onet Wiadomości); „Zmarła Ethel Caterham. Cechowało ją \"stoickie nastawienie do życia\"” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-nie-zyje-ethel-caterham-byla-najstarsza-osoba-na-swiecie,nId,23587033",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/nie-zyje-ethel-caterham-najstarsza-osoba-swiata-miala-117-lat/nrf9t6x",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/zmarla-ethel-catherham-najstarsza-osoba-na-swiecie-cechowalo-ja-stoickie-nastawienie-do-zycia-st9384268?source=rss",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/spoleczenstwo/art45626731-zyla-117-lat-i-pamietala-szesciu-brytyjskich-monarchow-zmarla-najstarsza-osoba-na-swiecie",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "joanna-mucha-volt-polska",
+    "dim": "P",
+    "sec": [],
+    "title": "Joanna Mucha: Volt Polska to partia progresywna, skierowana do młodych i kobiet",
+    "summary": "Temat zgłoszony przez 5 kanałów między 10:37 a 20:37. Inne nagłówki: „Joanna Mucha tworzy partię dla \"sfrustrowanych\". \"Polska jest bez azymutu\"” (TVN24); „Joanna Mucha zakłada partię Volt Polska. Taki ma majątek” (Business Insider Polityka); „Miał być koniec z polityką. Joanna Mucha zmieniła zdanie, to jej nowa partia” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45626701-joanna-mucha-volt-polska-to-partia-progresywna-skierowana-do-mlodych-i-kobiet",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/joanna-mucha-tworzy-partie-volt-polska-dla-sfrustrowanych-polityczka-o-pomysle-na-ugrupowanie-st9384165?source=rss",
+      "PL"
+     ],
+     [
+      "Business Insider Polityka",
+      "https://businessinsider.com.pl/polityka/joanna-mucha-zaklada-volt-polska-sprawdzilismy-jej-majatek-i-dochody/rntfsns",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-mial-byc-koniec-z-polityka-joanna-mucha-zmienila-zdanie-to-j,nIdn,1029906",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wyciekly-paszporty-vip-ow",
+    "dim": "S",
+    "sec": [],
+    "title": "Wyciekły paszporty VIP-ów. Na liście m.in. Emmanuel Macron, Bill Gates, Sam Altman",
+    "summary": "Temat zgłoszony przez 4 kanały między 07:36 a 22:00. Inne nagłówki: „Wyciekły dane klientów Ryanair. Jest komunikat przewoźnika” (TVN24); „Wyciekły dane pół miliona klientów Ryanaira. Linia zawiesza płatności” (Rzeczpospolita); „Wyciek z bazy Ryanair. Nazwiska pasażerów, dane kontaktowe, numery rezerwacji” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/tech/wyciek-danych-zagrozeni-klienci-kfc-i-pizza-hut-st9384159?source=rss",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/transport/art45626771-wyciekly-dane-pol-miliona-klientow-ryanaira-linia-zawiesza-platnosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-wyciek-z-bazy-ryanair-nazwiska-pasazerow-dane-kontaktowe-num,nIdn,1030005",
+      "PL"
+     ],
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-paszporty-vip-ow-na-liscie-min-emmanuel-macron-bill-gates-sam-altman",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zarzuty-dla-pieciu-osob",
+    "dim": "M",
+    "sec": [],
+    "title": "Zarzuty dla pięciu osób w sprawie Funduszu Sprawiedliwości. W tle milionowa łapówka",
+    "summary": "Temat zgłoszony przez 4 kanały między 14:31 a 19:44. Inne nagłówki: „Seria zarzutów, w tle Fundusz Sprawiedliwości. Żurek: Kasa na łapówki” (Interia Fakty); „Współpracownik żony Zbigniewa Ziobry w rękach CBA. Chodzi o Fundusz Sprawiedliwości” (Polsat News); „Akcja CBA. Wśród zatrzymanych współpracownik żony Zbigniewa Ziobry” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-akcja-cba-wsrod-zatrzymanych-wspolpracownik-zony-zbigniewa-z,nId,23586708",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/prawo-karne/art45626511-zarzuty-dla-pieciu-osob-w-sprawie-funduszu-sprawiedliwosci-w-tle-milionowa-lapowka",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-11/wspolpracownik-zony-zbigniewa-ziobry-w-rekach-cba-chodzi-fundusz-sprawiedliwosci/",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-bliski-wspolpracownik-zony-zbigniewa-ziobry-zatrzymany-przez,nIdn,1029945",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "tragiczny-pozar-w-myslakowicach",
+    "dim": "M",
+    "sec": [],
+    "title": "Tragiczny pożar w Mysłakowicach. Nie żyją dwie osoby, policjant w szpitalu",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:09 a 22:23. Inne nagłówki: „USA. Strzelanina w islamskim centrum w Milwaukee. Nie żyją dwie osoby” (Rzeczpospolita); „Wybuch w centrum jądrowym w Rosji. Nie żyją naukowcy pracujący dla armii” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/przestepczosc/art45626891-usa-strzelanina-w-islamskim-centrum-w-milwaukee-nie-zyja-dwie-osoby",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/wroclaw/news-tragiczny-pozar-w-myslakowicach-nie-zyja-dwie-osoby-policjan,nIdn,1029880",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/wybuch-w-centrum-jadrowym-w-rosji-nie-zyja-naukowcy-pracujacy-dla-armii",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "kolejne-skrzydlo-drona-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Kolejne skrzydło drona na Pomorzu. Żandarmeria wydała komunikat",
+    "summary": "Temat zgłoszony przez 3 kanały między 19:00 a 21:22. Inne nagłówki: „Fragment skrzydła drona na plaży. Wojsko tłumaczy” (TVN24); „Pomorskie: Znowu znaleziono fragment drona. ŻW uspokaja” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/kolejne-skrzydlo-drona-na-pomorzu-zandarmeria-wydala-komunikat",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/trojmiasto/ledowo-na-plazy-znaleziono-fragment-skrzydla-cywilnego-drona-st9384118?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/trojmiasto/news-pomorskie-znowu-znaleziono-fragment-drona-zw-uspokaja,nIdn,1029994",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "pomorskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "pomorskie"
+    ]
+   },
+   {
+    "id": "volkswagen-oferuje-50-tys",
+    "dim": "E",
+    "sec": [],
+    "title": "Volkswagen oferuje 50 tys. euro za odejście z pracy. Zwolnienia mają uratować koncern",
+    "summary": "Temat zgłoszony przez 3 kanały między 11:57 a 20:19. Inne nagłówki: „Premia nawet do 50 tysięcy euro. Koncern zapłaci za odejścia” (TVN24); „Masowe zwolnienia w Mławie. „Mają kredyty, małe dzieci, zobowiązania”” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/moto/volkswagen-uruchamia-program-dobrowolnych-odejsc-do-50-tysiecy-euro-premii-dla-pracownikow-st9384031?source=rss",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/przemysl/volkswagen-oferuje-50-tys-euro-za-odejscie-z-pracy-zwolnienia-maja-uratowac-koncern,1128925.html",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/warszawa/news-masowe-zwolnienia-w-mlawie-maja-kredyty-male-dzieci-zobowiaz,nIdn,1029887",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "senat-usa-przyjmuje-prowizorium",
+    "dim": "P",
+    "sec": [],
+    "title": "Senat USA przyjmuje prowizorium budżetowe. Paraliż rządu coraz mniej prawdopodobny",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:29 a 20:10. Inne nagłówki: „USA unikną shutdownu? Senat otwiera drogę do ważnego głosowania nad budżetem” (Onet Wiadomości); „Alarmujące dane o portfelach Polaków. Coraz mniej z nas stać na oszczędzanie” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/usa-unikna-shutdownu-senat-otwiera-droge-do-waznego-glosowania/yt45kq8",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/polityka/senat-usa-przyjal-prowizorium-budzetowe-shutdown-niemal-zazegnany/hrznw3v",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-alarmujace-dane-o-portfelach-polakow-coraz-mniej-z-nas-stac-,nIdn,1029951",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "szesc-lat-wiezienia-i",
+    "dim": "S",
+    "sec": [],
+    "title": "Sześć lat więzienia i zakaz wjazdu. Polacy skazani na Łotwie za przemyt migrantów",
+    "summary": "Temat zgłoszony przez 3 kanały między 15:48 a 19:26. Inne nagłówki: „Dwóch Polaków z karą więzienia. Łotweski sąd zdecydował” (TVN24); „Dwóch Polaków za przemyt migrantów. Łotewski sąd wydał wyrok” (InfoSecurity24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/lotwa-sad-skazal-dwoch-polakow-za-przemycanie-imigrantow-st9383987?source=rss",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/za-granica/dwoch-polakow-za-przemyt-migrantow-lotewski-sad-wydal-wyrok",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-szesc-lat-wiezienia-i-zakaz-wjazdu-polacy-skazani-na-lotwie-,nIdn,1029972",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "niemieckie-radary-w-polsce",
+    "dim": "M",
+    "sec": [],
+    "title": "Niemieckie radary w Polsce i Rumunii? Mają pomóc wykrywać zagrożenie z Rosji",
+    "summary": "Temat zgłoszony przez 3 kanały między 10:52 a 13:19. Inne nagłówki: „Niemiecki plan dla Polski i Rumunii. Media wskazują na rosyjskie rakiety” (Interia Fakty); „Niemieckie radary staną w Polsce? Mają wykrywać rosyjskie rakiety” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-niemiecki-plan-dla-polski-i-rumunii-media-wskazuja-na-rosyjs,nId,23586658",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/niemieckie-radary-w-polsce-i-rumunii-maja-pomoc-wykrywac-zagrozenie-z-rosji",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/bezpieczenstwo/niemieckie-radary-stana-w-polsce-i-rumunii-maja-wykrywac-rosyjskie-rakiety-balistyczne,1128897.html",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "in-vitro-dezubekizacja-i",
+    "dim": "P",
+    "sec": [],
+    "title": "In vitro, dezubekizacja i sędziowie po 2018 roku. Trybunał Konstytucyjny wyznaczył nowe składy",
+    "summary": "Temat zgłoszony przez 3 kanały między 07:34 a 10:44. Inne nagłówki: „TK zapowiedział możliwy \"powrót do działalności\". Znamy nowe składy sędziów” (Interia Fakty); „Trybunał Konstytucyjny wraca do orzekania. Na stole m.in. ustawa dezubekizacyjna i in vitro” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-tk-zapowiedzial-mozliwy-powrot-do-dzialalnosci-znamy-nowe-sk,nId,23586429",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-11/in-vitro-dezubekizacja-i-sedziowie-po-2018-roku-trybunal-konstytucyjny-wyznaczyl-nowe-sklady/",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-trybunal-konstytucyjny-wraca-do-orzekania-na-stole-min-ustaw,nIdn,1029853",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "karambol-na-s6-zderzenie",
+    "dim": "S",
+    "sec": [],
+    "title": "Karambol na S6. Zderzenie ciężarówki i dwóch aut, lądował helikopter LPR",
+    "summary": "Temat zgłoszony przez 3 kanały między 08:52 a 09:05. Inne nagłówki: „LPR lądował na S6. Zderzyły się ciężarówka i dwa auta osobowe” (RMF24 Polska); „Karambol na S6. Droga jest zablokowana, lądował śmigłowiec LPR” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zachodniopomorskie/news-karambol-na-s6-zderzenie-ciezarowki-i-dwoch-aut-ladowal-heli,nId,23586463",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/szczecin/news-lpr-ladowal-na-s6-zderzyly-sie-ciezarowka-i-dwa-auta-osobowe,nIdn,1029867",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-11/karambol-na-s6-droga-jest-zablokowana-ladowal-smiglowiec-lpr/",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nowe-ostrzezenia-imgw-lodowisko",
+    "dim": "X",
+    "sec": [],
+    "title": "Nowe ostrzeżenia IMGW. Lodowisko na drogach i intensywne opady śniegu",
+    "summary": "Temat zgłoszony przez 2 kanały między 06:36 a 18:50. Inne nagłówki: „Paraliż na drogach. Autobus zakopał się w śniegu w Świdnicy” (TVN24); „Ostrzeżenia IMGW. Ślisko na drogach. Mocno pada śnieg i wieje wiatr” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/prognoza/ostrzezenia-imgw-slisko-na-drogach-mocno-pada-snieg-i-wieje-wiatr-st9373560?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-nowe-ostrzezenia-imgw-lodowisko-na-drogach-i-intensywne-opad,nIdn,1029895",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "pierwsza-runda-w-sprawie",
+    "dim": "P",
+    "sec": [],
+    "title": "Pierwsza runda w sprawie ETS - bez porozumienia. Polska i Włochy ramię w ramię",
+    "summary": "Temat zgłoszony przez 2 kanały między 09:02 a 18:37. Inne nagłówki: „USA: Senat przybliża porozumienie w sprawie finansowania rządu” (RMF24); „Polska stawia warunki w sprawie ETS2. Bez ustępstw rząd zagłosuje na „nie”” (Energetyka24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-pierwsza-runda-w-sprawie-ets-bez-porozumienia-polska-i-wloch,nIdn,1029948",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/polityka/prawo/polska-stawia-warunki-w-sprawie-ets2-bez-ustepstw-rzad-zaglosuje-na-nie",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polski-postulat-moze-uderzyc",
+    "dim": "M",
+    "sec": [],
+    "title": "Polski postulat może uderzyć w Ukraińców? „FAZ” wskazuje na kluczowy problem",
+    "summary": "Temat zgłoszony przez 2 kanały między 09:28 a 16:26. Inne nagłówki: „Dotkliwy cios w rosyjski łańcuch produkcji uzbrojenia. Fabryka w ogniu” (Interia Fakty); „Kolejny cios. Ukraina uderzyła w rosyjskie zakłady” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-dotkliwy-cios-w-rosyjski-lancuch-produkcji-uzbrojenia-fabryk,nId,23586741",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/polski-postulat-moze-uderzyc-w-ukraincow-faz-wskazuje-na-kluczowy-problem",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "gang-organizujacy-nielegalne-wyscigi",
+    "dim": "M",
+    "sec": [],
+    "title": "Gang organizujący nielegalne wyścigi rozbity. Policja zatrzymała szefa i jego pomocników",
+    "summary": "Temat zgłoszony przez 2 kanały między 07:21 a 23:09. Inne nagłówki: „\"Człowiek z gnijącą ręką\" zatrzymany. Policja ujawnia szczegóły” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/wroclaw/czlowiek-z-gnijaca-reka-zatrzymany-policja-ujawnia-szczegoly/736mrtm",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/lodz/news-gang-organizujacy-nielegalne-wyscigi-rozbity-policja-zatrzym,nIdn,1029852",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "przyznal-sie-do-zbrodni",
+    "dim": "S",
+    "sec": [],
+    "title": "Przyznał się do zbrodni, których nie popełnił. Nie żyje Thomas Quick, jego sprawa wstrząsnęła Szwecją",
+    "summary": "Temat zgłoszony przez 2 kanały między 21:42 a 22:26. Inne nagłówki: „Przyznawał się do zbrodni, których nie popełnił. Nie żyje ofiara skandalu” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-przyznawal-sie-do-zbrodni-ktorych-nie-popelnil-nie-zyje-ofia,nId,23587048",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-przyznal-sie-do-zbrodni-ktorych-nie-popelnil-nie-zyje-thomas,nIdn,1030017",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "media-kluczowy-czlowiek-trumpa",
+    "dim": "S",
+    "sec": [],
+    "title": "Media: kluczowy człowiek Trumpa mógłby opuścić stanowisko już w przyszłym roku",
+    "summary": "Temat zgłoszony przez 2 kanały między 11:50 a 21:52. Inne nagłówki: „Rubio może porzucić Trumpa. Media: W tle plany walki o Biały Dom” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/polityka/marco-rubio-i-mozliwa-rezygnacja-ze-stanowiska-co-szykuje-przed-wyborami/d9jv5lx",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-rubio-moze-porzucic-trumpa-media-w-tle-plany-walki-o-bialy-d,nId,23586461",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "para-prezydencka-wspiera-szlachetna",
+    "dim": "S",
+    "sec": [],
+    "title": "Para prezydencka wspiera Szlachetną Paczkę. Pomogli rodzinie po pożarze",
+    "summary": "Temat zgłoszony przez 2 kanały między 20:40 a 21:51. Inne nagłówki: „Szlachetna Paczka 2026. Na darczyńców czeka jeszcze 250 rodzin” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/para-prezydencka-wspiera-szlachetna-paczke-pomogli-rodzinie-po-pozarze/x393jl5",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/spoleczenstwo/art45626681-szlachetna-paczka-2026-na-darczyncow-czeka-jeszcze-250-rodzin",
+      "PL"
+     ]
+    ],
+    "date": "11.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "win": "9.12.2026 22:53 – 10.12.2026 22:53 CET",
   "stop": "10 grudnia 2026, 22:53 CET",
