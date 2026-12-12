@@ -1,5 +1,832 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-12",
+  "win": "11.12.2026 22:01 – 12.12.2026 22:01 CET",
+  "stop": "12 grudnia 2026, 22:01 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 29, i zebrał 278 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 189 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: polityka: 8, społeczeństwo: 7, wojsko i bezpieczeństwo: 7, infrastruktura: 2, informacja i cyber: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie."
+  ],
+  "events": [
+   {
+    "id": "media-ujawniaja-szczegoly-rozmowy",
+    "dim": "P",
+    "sec": [],
+    "title": "Media ujawniają szczegóły rozmowy Donalda Trumpa z Wołodymyrem Zełenskim. Prezydent USA miał podnieść głos",
+    "summary": "Temat zgłoszony przez 7 kanałów między 05:48 a 20:46. Inne nagłówki: „Zełenski wezwał Trumpa do działania. \"Jest pan dziadkiem\"” (Interia Fakty); „Napięta rozmowa prezydentów USA i Ukrainy. Trump miał podnieść głos” (RMF24); „Donald Tusk i Wołodymyr Zełenski omówili kwestie współpracy i akcesji Ukrainy do UE” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 14 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/wolodymyr-zelenski-apeluje-do-donalda-trumpa-ma-pan-rodzine/3ejkm5m",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-podnosil-glos-nerwowa-rozmowa-trumpa-z-zelenskim-padly-mocne,nId,23587188",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-zelenski-zaprosilem-prezydenta-trumpa-na-ukraine-aby-mogl-na,nIdn,1030026",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/donald-tusk-i-wolodymyr-zelenski-omowili-rezultaty-wizyty-premiera-w-chinach-i-sprawe-akcesji-ukrainy-do-ue-st9385372?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, Interia Fakty, RMF24, TVN24."
+   },
+   {
+    "id": "potezna-eksplozja-w-fabryce",
+    "dim": "S",
+    "sec": [],
+    "title": "Potężna eksplozja w fabryce zbrojeniowej w Serbii. Jest wielu rannych, trwa ewakuacja",
+    "summary": "Temat zgłoszony przez 6 kanałów między 07:20 a 18:24. Inne nagłówki: „Potężne eksplozje w Serbii. Ekspert nie wyklucza sabotażu. „To drażniło Rosjan”” (Rzeczpospolita); „Wstrząsająca liczba rannych po eksplozji w Serbii: ponad 1700. Możliwy sabotaż” (RMF24); „„Nie możemy wykluczyć sabotażu”. MON Serbii po wybuchu w fabryce broni” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 9 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/wypadki/art45627181-potezne-eksplozje-w-fabryce-zbrojeniowej-w-serbii-nie-mozna-wykluczyc-sabotazu",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-potezna-eksplozja-w-fabryce-zbrojeniowej-w-serbii-jest-wielu,nIdn,1030025",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/nie-mozemy-wykluczyc-sabotazu-mon-serbii-po-wybuchu-w-fabryce-broni",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-seria-poteznych-eksplozji-w-serbii-setki-poszkodowanych,nId,23587064",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, RMF24, Defence24, Interia Fakty."
+   },
+   {
+    "id": "prezydent-podpisal-konfederacja-na",
+    "dim": "P",
+    "sec": [],
+    "title": "Prezydent podpisał, Konfederacja na to: Dla nas ustawa antyalkoholowa jest szkodliwa",
+    "summary": "Temat zgłoszony przez 5 kanałów między 06:06 a 21:59. Inne nagłówki: „Donald Trump podpisał prowizorium budżetowe. USA uniknęły shutdownu” (TVN24); „Trump nie spełni swoich gróźb. Jest podpis pod kluczową ustawą” (Interia Fakty); „Donald Trump podpisał prowizorium budżetowe. USA uniknęły shutdownu” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 10 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/prezydent-usa-donald-trump-podpisal-prowizorium-budzetowe-nie-bedzie-shutdownu-st9385472?source=rss",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-widmo-shutdownu-nad-usa-senat-podjal-decyzje,nId,23587058",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/starania-polski-o-g20-marcin-przydacz-wskazal-glownego-przeciwnika/30n4gq9",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-senat-usa-przyjal-tymczasowy-budzet-czas-na-podpis-trumpa,nIdn,1030023",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Interia Fakty, Onet Wiadomości, RMF24."
+   },
+   {
+    "id": "fiasko-negocjacji-w-sprawie",
+    "dim": "P",
+    "sec": [],
+    "title": "Fiasko negocjacji w sprawie ETS. Polska odrzuciła proponowany kompromis",
+    "summary": "Temat zgłoszony przez 5 kanałów między 06:51 a 16:33. Inne nagłówki: „Premier Belgii podał się do dymisji. Znany jest powód” (TVN24); „Premier Belgii podał się do dymisji. Fiasko negocjacji budżetowych” (RMF24); „Politycznie trzęsienie ziemi w Belgii. Premier podał się do dymisji” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/premier-belgii-bart-de-wever-podal-sie-do-dymisji-st9385251?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-premier-belgii-podal-sie-do-dymisji-fiasko-negocjacji-budzet,nIdn,1030063",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-katastrofalna-noc-w-serbii-eksplozje-wywolaly-trzesienie-zie,nId,23587089",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/polityczne-trzesienie-ziemi-w-belgii-premier-podal-sie-do-dymisji/v3ljshw",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, RMF24, Interia Fakty, Onet Wiadomości."
+   },
+   {
+    "id": "magdalena-biejat-oficjalnie-w",
+    "dim": "P",
+    "sec": [],
+    "title": "Magdalena Biejat oficjalnie w Nowej Lewicy. Z nią dołączyły trzy inne parlamentarzyski",
+    "summary": "Temat zgłoszony przez 5 kanałów między 14:34 a 16:45. Inne nagłówki: „Nowa Lewica ma cztery nowe członkinie” (OKO.press); „Cztery nowe członkinie Nowej Lewicy. \"Mocne wzmocnienie\"” (Interia Fakty); „Zmiany w Nowej Lewicy. Rzecznik partii potwierdza” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/nowa-lewica-ma-cztery-nowe-czlonkinie",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-cztery-nowe-czlonkinie-nowej-lewicy-mocne-wzmocnienie,nId,23587181",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-12/magdalena-biejat-oficjalnie-w-nowej-lewicy-z-nia-dolaczyly-trzy-inne-parlamentarzyski/",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/nowa-lewica-zyskuje-nowe-twarze-przed-nami-walka-o-polske-ze-skrajna-prawica/0vq1n24",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: OKO.press, Interia Fakty, Polsat News, Onet Wiadomości."
+   },
+   {
+    "id": "csg-dolacza-do-estonskiego",
+    "dim": "S",
+    "sec": [],
+    "title": "CSG dołącza do estońskiego projektu budowy fabryki materiałów wybuchowych jako inwestor strategiczny",
+    "summary": "Temat zgłoszony przez 4 kanały między 09:42 a 17:00. Inne nagłówki: „Katastrofa w serbskiej fabryce materiałów wybuchowych – wstępne wnioski” (Defence24); „Czarna seria w serbskiej zbrojeniówce. Pożar w kolejnej fabryce” (Defence24); „Pożar w kolejnym zakładzie przemysłu obronnego w Serbii” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 8 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/csg-dolacza-do-estonskiego-projektu-budowy-fabryki-materialow-wybuchowych-jako-inwestor-strategiczny",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-lzy-i-kwiaty-w-tokijskim-zoo-tysiace-osob-zegna-puncha,nIdn,1030036",
+      "PL"
+     ],
+     [
+      "PAP Biznes",
+      "https://biznes.pap.pl/wiadomosci/przemysl/eksplozja-w-fabryce-materialow-wybuchowych-pod-belgradem-ponad-tysiac-osob",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/eksplozja-w-fabryce-pod-belgradem-to-produkuje-serbski-zaklad-zbrojeniowy/vemdm2h",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "podkarpackie"
+    ],
+    "pts": [
+     [
+      49.78,
+      22.77,
+      "Przemyśl"
+     ]
+    ]
+   },
+   {
+    "id": "wniosek-o-odwolanie-marszalka",
+    "dim": "P",
+    "sec": [],
+    "title": "Wniosek o odwołanie marszałka Czarzastego? Mateusz Morawiecki pisze o \"świętach bez komucha\"",
+    "summary": "Temat zgłoszony przez 4 kanały między 12:15 a 16:10. Inne nagłówki: „\"Chodzą słuchy\". Morawiecki zapowiada w sprawie Czarzastego” (Interia Fakty); „Wniosek o odwołanie marszałka Czarzastego? Morawiecki o ruchu Rozwoju Plus” (RMF24); „Morawiecki o wniosku o odwołanie Czarzastego. \"Święta bez komucha\"” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/spor-o-grudniowe-swieta-w-sejmie-morawiecki-chce-odwolania-czarzastego/8pyvwy1",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-chodza-sluchy-morawiecki-zapowiada-w-sprawie-czarzastego,nId,23587164",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-wniosek-o-odwolanie-marszalka-czarzastego-morawiecki-o-ruchu,nIdn,1030047",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-12/bedzie-wniosek-o-odwolanie-czarzastego-morawiecki-o-swietach-bez-komucha/",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "fala-cyberatakow-na-linie",
+    "dim": "I",
+    "sec": [],
+    "title": "Fala cyberataków na linie lotnicze. Dane setek tysięcy pasażerów w niebezpieczeństwie",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:34 a 15:16. Inne nagłówki: „Cyberatak na LOT. Hakerzy wykradli dane narodowego przewoźnika” (Business Insider Polska); „Cyberatak na Ryanaira, Jet2 i Wizz Air. Wyciekły dane ponad 575 tys. pasażerów” (Business Insider Polska); „Wyciekły dane pół miliona pasażerów Ryanaira” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/cyberatak-na-ryanaira-jet2-i-wizz-air-wyciekly-dane-ponad-575-tys-pasazerow/vydec93",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-fala-cyberatakow-na-linie-lotnicze-dane-setek-tysiecy-pasaze,nIdn,1030051",
+      "PL"
+     ],
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciekly-dane-pol-miliona-pasazerow-ryanaira",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "binjamin-netanjahu-stracil-wladze",
+    "dim": "P",
+    "sec": [],
+    "title": "Binjamin Netanjahu stracił władzę w Izraelu. \"Sprawimy, że ulice staną w płomieniach\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 05:45 a 21:25. Inne nagłówki: „Netanjahu zapowiada walkę z nowym rządem Izraela. „Ulice staną w płomieniach”” (Rzeczpospolita); „Netanjahu stracił władzę. Tusk zabrał głos ws. przyszłości Izraela” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/binajmin-netanjahu-przekazal-wladze-mial-wypowiedziec-niepokojace-slowa/v1147m6",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45628431-netanjahu-zapowiada-walke-z-nowym-rzadem-izraela-ulice-stana-w-plomieniach",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/netanjahu-stracil-wladze-tusk-zabral-glos-ws-przyszlosci-izraela",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "atak-rosji-na-ukraine",
+    "dim": "M",
+    "sec": [],
+    "title": "Atak Rosji na Ukrainę. Pilny komunikat DORSZ, wojsko uruchomiło siły",
+    "summary": "Temat zgłoszony przez 3 kanały między 10:33 a 21:10. Inne nagłówki: „Atak Rosji na Ukrainę. Polska uruchomiła \"niezbędne siły i środki\"” (Onet Wiadomości); „Polska poderwała myśliwce. Komunikat DORSZ” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/atak-rosji-na-ukraine-polska-uruchomila-niezbedne-sily-i-srodki/f3sebk9",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-12/atak-rosji-na-ukraine-pilny-komunikat-dorsz-wojsko-uruchomilo-sily/",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-polska-poderwala-mysliwce-komunikat-dorsz,nIdn,1030038",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "jaroslaw-kaczynski-wzywa-do",
+    "dim": "S",
+    "sec": [],
+    "title": "Jarosław Kaczyński wzywa do wymiany elit politycznych. „Bez tego nie będzie praworządności”",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:24 a 20:43. Inne nagłówki: „Jarosław Kaczyński o \"sile zbrojnej\", która mogłaby powstrzymać Donalda Tuska” (TVN24); „Jarosław Kaczyński chce wymiany elit. „Bez tej zmiany nie będzie praworządności”” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/jaroslaw-kaczynski-mowil-o-sile-zbrojnej-ktora-moglaby-powstrzymac-donalda-tuska-st9385425?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-jaroslaw-kaczynski-wzywa-do-wymiany-elit-politycznych-bez-te,nIdn,1030064",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45627951-jaroslaw-kaczynski-chce-wymiany-elit-bez-tej-zmiany-nie-bedzie-praworzadnosci",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "samochod-pulapka-eksplodowal-w",
+    "dim": "M",
+    "sec": [],
+    "title": "Samochód pułapka eksplodował w Kijowie. Wiadomo, kim jest podejrzany, który uciekł przez Polskę",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:47 a 18:30. Inne nagłówki: „Zamach na ukraińskiego generała. Podejrzany uciekł przez Polskę” (Defence24); „Okradł lunetę, uciekł rowerem. Podejrzanemu grozi nawet 10 lat więzienia” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/zamach-na-ukrainskiego-generala-podejrzany-uciekl-przez-polske",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/trojmiasto/gdynia-ukradl-pieniadze-z-lunety-widokowej-zatrzymano-podejrzanego-st9385227?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-samochod-pulapka-eksplodowal-w-kijowie-wiadomo-kim-jest-pode,nIdn,1030033",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "podniesiono-gotowosc-systemu-obrony",
+    "dim": "M",
+    "sec": [],
+    "title": "„Podniesiono gotowość Systemu Obrony Powietrznej”. Dwa alerty dla Lubelszczyzny",
+    "summary": "Temat zgłoszony przez 3 kanały między 10:36 a 17:38. Inne nagłówki: „\"Podniesiono gotowość systemu\". Alert RCB po rosyjskich atakach w Ukrainie” (Polsat News); „Rosyjski nalot na Ukrainę. Polskie wojsko w gotowości” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/spoleczenstwo/art45628181-podniesiono-gotowosc-systemu-obrony-powietrznej-dwa-alerty-dla-lubelszczyzny",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-12/podniesiono-gotowosc-systemu-alert-rcb-po-rosyjskich-atakach-w-ukrainie/",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/rosyjski-nalot-na-ukraine-polskie-wojsko-w-gotowosci",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "lubelskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "lubelskie"
+    ]
+   },
+   {
+    "id": "jedna-z-pierwszych-decyzji",
+    "dim": "P",
+    "sec": [],
+    "title": "Jedna z pierwszych decyzji nowego rządu. Zmienia mocno krytykowaną politykę Netanjahu",
+    "summary": "Temat zgłoszony przez 2 kanały między 11:44 a 19:30. Inne nagłówki: „USA gotowe do nowej wojny. Jedna decyzja dzieli od ataku” (Defence24); „Nowy właściciel TVN likwiduje kanał naziemny. To pierwsza taka decyzja w regionie” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/jedna-z-pierwszych-decyzji-nowego-rzadu-zmienia-mocno-krytykowana-polityke-netanjahu",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/media/nowy-wlasciciel-tvn-likwiduje-kanal-naziemny-to-pierwsza-taka-decyzja-w-regionie/sm9ffbr",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "zimowy-zwrot-w-pogodzie",
+    "dim": "X",
+    "sec": [],
+    "title": "Zimowy zwrot w pogodzie. Nadciąga zimowa niedziela, IMGW ostrzega",
+    "summary": "Temat zgłoszony przez 2 kanały między 09:25 a 19:09. Inne nagłówki: „Ostrzeżeń IMGW przybywa. Więcej miejsc zagrożonych gołoledzią” (TVN24); „Opady śniegu, zamiecie i oblodzenia. IMGW ostrzega regiony” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-opady-sniegu-zamiecie-i-oblodzenia-imgw-ostrzega-regiony,nId,23587081",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/pogoda/nowe-alarmy-imgw-nie-tylko-snieg-bedzie-zagrozeniem-st9384525?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "prezydenckie-weto-dla-ustaw",
+    "dim": "P",
+    "sec": [],
+    "title": "Prezydenckie weto dla ustaw aborcyjnych. Polacy ocenili decyzję Karola Nawrockiego",
+    "summary": "Temat zgłoszony przez 2 kanały między 10:34 a 17:20. Inne nagłówki: „\"Skandal\" vs \"będzie bezpieczniej\". Polacy ocenili ruch Nawrockiego” (Interia Fakty); „Polacy ocenili weto Karola Nawrockiego. Zła wiadomość dla prezydenta” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-polacy-ocenili-weto-karola-nawrockiego-zla-wiadomosc-dla-pre,nId,23587150",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-12/prezydenckie-weto-dla-ustaw-aborcyjnych-polacy-ocenili-decyzje-karola-nawrockiego/",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wlosi-wsciekli-na-slynnego",
+    "dim": "S",
+    "sec": [],
+    "title": "Włosi wściekli na słynnego youtubera. Koloseum wynajęte za 2 miliony euro",
+    "summary": "Temat zgłoszony przez 2 kanały między 18:08 a 20:16. Inne nagłówki: „Awantura o Koloseum. Włosi wściekli na znanego youtubera” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-awantura-o-koloseum-wlosi-wsciekli-na-znanego-youtubera,nId,23587232",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-wlosi-wsciekli-na-slynnego-youtubera-koloseum-wynajete-za-2-,nIdn,1030069",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "atak-na-przechodniow-w",
+    "dim": "M",
+    "sec": [],
+    "title": "Atak na przechodniów w Wiedniu. Policjant śmiertelnie postrzelił napastnika",
+    "summary": "Temat zgłoszony przez 2 kanały między 18:06 a 18:41. Inne nagłówki: „Groźny atak na przechodniów w Wiedniu. Policja zastrzeliła napastnika” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/niebezpieczny-atak-w-wiedniu-policjant-smiertelnie-postrzelil-napastnika/2ms6l9q",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-atak-na-przechodniow-w-wiedniu-policjant-smiertelnie-postrze,nIdn,1030068",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "obfite-opady-sniegu-w",
+    "dim": "X",
+    "sec": [],
+    "title": "Obfite opady śniegu w Polsce. Reporter Polsat News ruszył na stok",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:47 a 18:31. Inne nagłówki: „Duże opady śniegu w Warszawie. Trudne warunki na drogach” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnwarszawa/srodmiescie/warszawa-zima-w-stolicy-duze-opady-sniegu-i-trudne-warunki-na-drogach-st9385359?source=rss",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-12/obfite-opady-sniegu-w-polsce-reporter-polsat-news-ruszyl-na-stok/",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.23,
+      21.01,
+      "Warszawa",
+      "l"
+     ]
+    ]
+   },
+   {
+    "id": "kto-sprzeciwia-sie-czlonkostwu",
+    "dim": "S",
+    "sec": [],
+    "title": "Kto sprzeciwia się członkostwu Polski w G20? Przydacz wskazuje na te państwa",
+    "summary": "Temat zgłoszony przez 2 kanały między 17:22 a 18:20. Inne nagłówki: „Kulisy starań Polski o G20. Przydacz wskazał, kto blokuje członkostwo” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-kulisy-staran-polski-o-g20-przydacz-wskazal-kto-blokuje-czlo,nId,23587215",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-kto-sprzeciwia-sie-czlonkostwu-polski-w-g20-przydacz-wskazuj,nIdn,1030065",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "drugi-alert-rcb-dla",
+    "dim": "S",
+    "sec": [],
+    "title": "Drugi alert RCB dla części województwa lubelskiego odwołany. \"Uruchomiono sygnały alarmowe\"",
+    "summary": "Temat zgłoszony przez 2 kanały między 17:33 a 17:38. Inne nagłówki: „Alert RCB dla części Lubelszczyzny odwołany” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/lublin/news-alert-rcb-dla-czesci-lubelszczyzny-odwolany,nIdn,1030067",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/alert-rcb-dla-czesci-wojewodztwa-lubelskiego-st9385339?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "lubelskie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "lubelskie"
+    ]
+   },
+   {
+    "id": "serbia-miedzy-rosja-a",
+    "dim": "M",
+    "sec": [],
+    "title": "Serbia między Rosją a Ukrainą. Nowa władza i dramatyczny wybuch w Bariciu",
+    "summary": "Temat zgłoszony przez 2 kanały między 12:48 a 17:19. Inne nagłówki: „Serbia: wybuchy w zakładzie zbrojeniowym” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/serbia-miedzy-rosja-a-ukraina-nowa-wladza-i-dramatyczny-wybuch-w-bariciu/rrcns7f",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/serbia-wybuchy-w-zakladzie-zbrojeniowym",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "pozar-w-kolejnym-zakladzie",
+    "dim": "M",
+    "sec": [],
+    "title": "Pożar w kolejnym zakładzie przemysłu obronnego w Serbii. Akcja strażaków",
+    "summary": "Temat zgłoszony przez 2 kanały między 16:37 a 16:42. Inne nagłówki: „Czarna seria w Serbii. Pożar w kolejnym zakładzie przemysłu obronnego” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/wypadki/art45628001-czarna-seria-w-serbii-pozar-w-kolejnym-zakladzie-przemyslu-obronnego",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-pozar-w-kolejnym-zakladzie-przemyslu-obronnego-w-serbii-akcj,nId,23587195",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "podkarpackie"
+    ],
+    "pts": [
+     [
+      49.78,
+      22.77,
+      "Przemyśl"
+     ]
+    ]
+   },
+   {
+    "id": "zelenski-sbu-ustalila-organizatora",
+    "dim": "M",
+    "sec": [],
+    "title": "Zełenski: SBU ustaliła organizatora zamachu w Kijowie. Zdążył opuścić Ukrainę",
+    "summary": "Temat zgłoszony przez 2 kanały między 23:07 a 10:08. Inne nagłówki: „Wybuch w Kijowie, Zełenski wskazuje winnego. \"Przekroczył granicę z Polską\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/zelenski-sbu-ustalila-organizatora-zamachu-w-kijowie-zdazyl-opuscic-ukraine",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-wybuch-w-kijowie-zelenski-wskazuje-winnego-przekroczyl-grani,nId,23587052",
+      "PL"
+     ]
+    ],
+    "date": "11.12–12.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "autokar-zderzyl-sie-z",
+    "dim": "S",
+    "sec": [],
+    "title": "Autokar zderzył się z osobówką. Tragiczny wypadek na Podlasiu",
+    "summary": "Temat zgłoszony przez 2 kanały między 08:19 a 09:15. Inne nagłówki: „Tragiczny wypadek na Podlasiu. Zderzenie autokaru z osobówką” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-12/tragiczny-wypadek-na-podlasiu-zderzenie-autokaru-z-osobowka/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/podlaskie/news-autokar-zderzyl-sie-z-osobowka-tragiczny-wypadek-na-podlasiu,nId,23587065",
+      "PL"
+     ]
+    ],
+    "date": "12.12",
+    "region": "podlaskie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "podlaskie"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "win": "10.12.2026 23:23 – 11.12.2026 23:23 CET",
   "stop": "11 grudnia 2026, 23:23 CET",
