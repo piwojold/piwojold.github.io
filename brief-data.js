@@ -1,5 +1,793 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-13",
+  "win": "12.12.2026 21:20 – 13.12.2026 21:20 CET",
+  "stop": "13 grudnia 2026, 21:20 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 29, i zebrał 270 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 174 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: społeczeństwo: 13, polityka: 6, gospodarka: 2, wojsko i bezpieczeństwo: 2, infrastruktura: 1, informacja i cyber: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie."
+  ],
+  "events": [
+   {
+    "id": "putin-na-g20-polaczy",
+    "dim": "E",
+    "sec": [],
+    "title": "Putin na G20 połączy się zdalnie. Trump: Myślę, że bardziej chce porozumienia niż Zełenski",
+    "summary": "Temat zgłoszony przez 4 kanały między 22:12 a 19:21. Inne nagłówki: „Norwegia w pułapce Donalda Trumpa. Media: W grę wchodzi szantaż” (Interia Fakty); „Trump może szantażować Norwegię. Stawką miliardy dolarów i Pokojowa Nagroda Nobla” (Rzeczpospolita); „835 dolarów za dobę u gospodarza. Trump chce zarobić na G20?” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-putin-zlozyl-zelenskiemu-propozycje-o-to-samo-zabiegal-trump,nId,23587249",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45630431-trump-moze-szantazowac-norwegie-stawka-miliardy-dolarow-i-pokojowa-nagroda-nobla",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-putin-na-g20-polaczy-sie-zdalnie-trump-mysle-ze-bardziej-chc,nIdn,1030080",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/polityka/polska-debiutuje-na-g20-w-miami-donald-trump-nadaje-ton-obradom/3xvqg86",
+      "PL"
+     ]
+    ],
+    "date": "12.12–13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Interia Fakty, Rzeczpospolita, RMF24, Business Insider Polska."
+   },
+   {
+    "id": "firmy-z-tajwanu-zwracaja",
+    "dim": "S",
+    "sec": [],
+    "title": "Firmy z Tajwanu zwracają się ku Polsce. Już na dniach podpiszemy umowę na wspólną fabrykę aut",
+    "summary": "Temat zgłoszony przez 4 kanały między 10:55 a 21:00. Inne nagłówki: „Wybuchła fabryka trotylu w Serbii. Kolejna największa jest w Polsce” (RMF24); „Wzrosła liczba ofiar i rannych w Serbii. Po tragedii kluczowa staje się polska fabryka” (Polsat News); „Wzrósł bilans ofiar po eksplozjach w Serbii. Minister: zabroniliśmy mieszkańcom powrotu” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/bezpieczenstwo/po-wybuchu-w-serbii-wszyscy-patrza-na-polske-zostal-tylko-nasz-zaklad,1129436.html",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-serbia-wybuchy-w-zakladzie-zbrojeniowym-pod-belgradem-nowe-i,nIdn,1030092",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-13/wzrosla-liczba-ofiar-i-rannych-w-serbii-po-tragedii-kluczowa-staje-sie-polska-fabryka/",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/baricz-serbia-eksplozje-w-fabryce-zbrojeniowej-wzrosl-bilans-ofiar-st9385795?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: WNP.pl, RMF24, Polsat News, TVN24."
+   },
+   {
+    "id": "pierwsze-takie-stanowisko-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Pierwsze takie stanowisko na świecie. Wielka Brytania powołała przedstawiciela ds. bezpieczeństwa klimatycznego",
+    "summary": "Temat zgłoszony przez 4 kanały między 06:30 a 13:57. Inne nagłówki: „NATO najtańszą gwarancją bezpieczeństwa dla Ukrainy. Europejczycy przedstawili wyliczenia” (Business Insider Polska); „25 mln euro na budowę schronów na Ukrainie. Unia Europejska zapowiada wsparcie” (InfoSecurity24); „Przebudowa łańcucha przeżycia. Wojna w Ukrainie zmienia medycynę pola walki NATO [ANALIZA]” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/polityka/czlonkostwo-ukrainy-w-nato-najtanszym-sposobem-na-bezpieczenstwo-po-wojnie/sdbenwq",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/za-granica/25-mln-euro-na-budowe-schronow-na-ukrainie-unia-europejska-zapowiada-wsparcie",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/przebudowa-lancucha-przezycia-wojna-w-ukrainie-zmienia-medycyne-pola-walki-nato-analiza",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/klimat/europa/pierwsze-takie-stanowisko-na-swiecie-wielka-brytania-powolala-przedstawiciela-ds-bezpieczenstwa-klimatycznego",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Business Insider Polska, InfoSecurity24, Defence24, Energetyka24."
+   },
+   {
+    "id": "prezydent-nawrocki-ostro-o",
+    "dim": "P",
+    "sec": [],
+    "title": "Prezydent Nawrocki ostro o Komisji Europejskiej. „Przeraża mnie kierunek, w którym prowadzi Europę”",
+    "summary": "Temat zgłoszony przez 3 kanały między 07:38 a 20:22. Inne nagłówki: „Karol Nawrocki uderza w Unię Europejską. \"Przeraża mnie ten kierunek\"” (Onet Wiadomości); „Nawrocki broni Trumpa i uderza w Komisję Europejską. \"Przeraża mnie\"” (Interia Fakty); „Laureat Oscara prześwietlił Elona Muska. \"To dla mnie najbardziej przerażająca rzecz\"” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/laureat-oscara-przeswietlil-elona-muska-to-dla-mnie-najbardziej-przerazajaca-rzecz/fwrc444",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-karol-nawrocki-jedzie-na-szczyt-g20-ma-trzy-cele,nId,23587265",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-prezydent-nawrocki-ostro-o-komisji-europejskiej-przeraza-mni,nIdn,1030123",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 3 kanały: Onet Wiadomości, Interia Fakty, RMF24."
+   },
+   {
+    "id": "lee-majors-nie-zyje",
+    "dim": "S",
+    "sec": [],
+    "title": "Lee Majors nie żyje. Sławę zyskał dzięki serialowi „Człowiek za sześć milionów dolarów”",
+    "summary": "Temat zgłoszony przez 3 kanały między 11:56 a 19:57. Inne nagłówki: „Nie żyje Lee Majors. Aktor miał 87 lat” (TVN24); „Nie żyje Lee Majors. Gwiazda „Człowieka za sześć milionów dolarów” miała 87 lat” (Rzeczpospolita); „Wartość liczona w milionach dolarów. To najdroższy instrument świata” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/lee-majors-nie-zyje-aktor-mial-87-lat-st9386370?source=rss",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/film/art45630641-nie-zyje-lee-majors-gwiazda-czlowieka-za-szesc-milionow-dolarow-miala-87-lat",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/ciekawostki-rmf24/news-wartosc-liczona-w-milionach-dolarow-to-najdrozszy-instrument,nIdn,1029916",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 3 kanały: TVN24, Rzeczpospolita, RMF24."
+   },
+   {
+    "id": "wypadek-flixbusa-w-niemczech",
+    "dim": "S",
+    "sec": [],
+    "title": "Wypadek Flixbusa w Niemczech. Ofiary śmiertelne, stan części rannych ciężki",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:39 a 17:20. Inne nagłówki: „Polak zginął w wypadku Flixbusa w Niemczech. Co najmniej 20 osób rannych” (Rzeczpospolita); „Polak zginął w wypadku Flixbusa w Niemczech” (RMF24); „Tragiczny wypadek autobusu w Niemczech. Rzecznik MSZ: zginął Polak” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/wypadki/art45630501-polak-zginal-w-wypadku-flixbusa-w-niemczech-co-najmniej-20-osob-rannych",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-wypadek-flixbusa-w-niemczech-ofiary-smiertelne-stan-czesci-r,nIdn,1030091",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/niemcy-tragiczny-wypadek-autobusu-dwie-osoby-nie-zyja-st9385980?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "trzy-lata-rzadow-tuska",
+    "dim": "P",
+    "sec": [],
+    "title": "Trzy lata rządów Tuska. Sukcesy w Brukseli, kryzys w szpitalach i niepewność",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:05 a 11:26. Inne nagłówki: „Politycy wystawili oceny rządowi Tuska. Gorąca dyskusja u Rymanowskiego” (Polsat News); „Trzy lata rządów Donalda Tuska. Politolog wypunktował problemy koalicji” (Polsat News); „Trzy lata przy władzy. RMF FM: Rozliczamy rząd Donalda Tuska” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-13/trzy-lata-od-zaprzysiezenia-rzadu-donalda-tuska-politolog-wypunktowal-problemy-koalicji/",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/trzy-lata-tuska-sukcesy-w-brukseli-kryzys-w-szpitalach-i-tykajaca-bomba/4tk9y4n",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-trzy-lata-przy-wladzy-rmf-fm-rozliczamy-rzad-donalda-tuska,nIdn,1030053",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "polska-ponownie-w-g20",
+    "dim": "S",
+    "sec": [],
+    "title": "Polska ponownie w G20. Andrzej Domański potwierdza zaproszenie na przyszły rok",
+    "summary": "Temat zgłoszony przez 3 kanały między 20:06 a 20:42. Inne nagłówki: „Andrzej Domański o G20. \"Dosłownie godzinę temu otrzymałem potwierdzenie\"” (TVN24); „Dobre informacje dla Polski w sprawie G20. \"Otrzymałem potwierdzenie\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/minister-finansow-andrzej-domanski-o-stalej-bazie-usa-w-polsce-i-szczycie-g20-st9386415?source=rss",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-dobre-informacje-dla-polski-w-sprawie-g20-otrzymalem-potwier,nId,23587432",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/g20-ponownie-otwiera-sie-na-polske-wicepremier-domanski-ujawnia-szczegoly/3hmsyjx",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "udal-sie-w-gory",
+    "dim": "S",
+    "sec": [],
+    "title": "Udał się w góry mimo trudnych warunków. Turysta z Polski nie żyje",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:22 a 20:36. Inne nagłówki: „Tragiczny finał poszukiwań w Tatrach. Nie żyje polski turysta” (TVN24); „Ciało polskiego turysty odnalezione w Tatrach” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-tragedia-w-gorach-nie-zyje-polski-turysta-cialo-odnalazl-pie,nId,23587428",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/krakow/tatry-tragiczny-final-poszukiwan-polskiego-turysty-st9386335?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/zakopane/news-cialo-polskiego-turysty-odnalezione-w-tatrach,nIdn,1030120",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "radoslaw-sikorski-skomentowal-slowa",
+    "dim": "S",
+    "sec": [],
+    "title": "Radosław Sikorski skomentował słowa liderki AfD. \"Jej dziadek z SS był pewnie dumny\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 12:41 a 18:50. Inne nagłówki: „Sikorski ostro odpowiedział liderce AfD. \"Dziadek pewnie dumny\"” (Polsat News); „Sikorski zwrócił się do liderki AfD. \"Czy przeprosisz?\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/radoslaw-sikorski-skomentowal-slowa-wspolliderki-afd-alice-weidel-przypomnial-o-zbombardowaniu-wielunia-st9386354?source=rss",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-13/sikorski-zwrocil-sie-do-alice-weidel-czy-zamierza-pani-przeprosic/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-sikorski-zwrocil-sie-do-liderki-afd-czy-przeprosisz,nId,23587316",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "razem-pojdzie-osobno-partia",
+    "dim": "P",
+    "sec": [],
+    "title": "Razem pójdzie osobno. Partia Zandberga zdecydowała ws. przyszłorocznych wyborów",
+    "summary": "Temat zgłoszony przez 3 kanały między 12:45 a 17:00. Inne nagłówki: „Partia Razem zdecydowała ws. wyborów. \"Jednogłośnie, bez głosów przeciw\"” (Interia Fakty); „Razem idzie do wyborów samodzielnie” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-partia-razem-zdecydowala-ws-wyborow-jednoglosnie-bez-glosow,nId,23587392",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/razem-idzie-do-wyborow-samodzielnie",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-razem-pojdzie-osobno-partia-zandberga-zdecydowala-ws-przyszl,nIdn,1030098",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wybuch-ktory-wstrzasnal-serbia",
+    "dim": "S",
+    "sec": [],
+    "title": "Wybuch, który wstrząsnął Serbią. Sabotaż, wypadek czy tragiczny splot zaniedbań?",
+    "summary": "Temat zgłoszony przez 3 kanały między 15:25 a 16:27. Inne nagłówki: „Tragiczny wypadek autobusu w Niemczech. Wśród ofiar jest obywatel Polski” (Interia Fakty); „Tragiczny wypadek autokaru w Niemczech. Polskie MSZ o ofiarach” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-tragiczny-wypadek-autobusu-w-niemczech-wsrod-ofiar-jest-obyw,nId,23587366",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/za-granica/wybuch-ktory-wstrzasnal-serbia-sabotaz-wypadek-czy-tragiczny-splot-zaniedban",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/tragiczny-wypadek-autokaru-w-niemczech-polskie-msz-o-ofiarach/50c9kvf",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "to-takze-byla-niedziela",
+    "dim": "S",
+    "sec": [],
+    "title": "To także była niedziela. 45 lat temu wprowadzono w Polsce stan wojenny",
+    "summary": "Temat zgłoszony przez 3 kanały między 07:55 a 11:41. Inne nagłówki: „45 lat od wprowadzenia stanu wojennego. \"Dziś czcimy pamięć i odwagę\"” (Polsat News); „Stracona dekada, czyli gospodarczy wymiar stanu wojennego” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-13/45-rocznica-wprowadzenia-stanu-wojennego-w-polsce-czcimy-pamiec-i-odwage/",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-13-grudnia-1981-represje-strajki-i-symboliczne-zdjecie-dzis-,nIdn,1030084",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/historia/news-stracona-dekada-czyli-gospodarczy-wymiar-stanu-wojennego,nId,23586099",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "pacjenci-trafiali-do-szpitala",
+    "dim": "S",
+    "sec": [],
+    "title": "Pacjenci trafiali do szpitala co 26 sekund. Rośnie liczba ofiar eksplozji w Bariczu",
+    "summary": "Temat zgłoszony przez 2 kanały między 23:15 a 14:23. Inne nagłówki: „Niebezpieczny wirus szaleje u sąsiada Polski. Rośnie liczba zakażeń” (Interia Fakty); „\"Odrzuciło mnie na 10 metrów\". Wstrząsające relacje po eksplozji w Bariczu” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-odrzucilo-mnie-10-metrow-w-tyl-relacje-mieszkancow-po-katast,nId,23587254",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/pacjenci-trafiali-do-szpitala-co-26-sekund-rosnie-liczba-ofiar-eksplozji-w-bariczu",
+      "PL"
+     ]
+    ],
+    "date": "12.12–13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ostrzezenia-imgw-wciaz-moze",
+    "dim": "X",
+    "sec": [],
+    "title": "Ostrzeżenia IMGW. Wciąż może sypać śnieg. W nocy zrobi się ślisko",
+    "summary": "Temat zgłoszony przez 2 kanały między 06:08 a 09:25. Inne nagłówki: „Gdzie spadnie śnieg wieczorem i w nocy. Radar i mapa opadów” (TVN24); „Zima nie odpuszcza. IMGW wydał ostrzeżenia dla części Polski” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/prognoza/pogoda-gdzie-spadnie-snieg-wieczorem-i-w-nocy-radar-i-mapa-opadow-st9385297?source=rss",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-13/zima-nie-odpuszcza-imgw-wydal-ostrzezenia-dla-czesci-polski/",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "final-szlachetnej-paczki-wszystkie",
+    "dim": "S",
+    "sec": [],
+    "title": "Finał Szlachetnej Paczki. Wszystkie 21 715 potrzebujących rodzin znalazło darczyńców",
+    "summary": "Temat zgłoszony przez 2 kanały między 17:14 a 21:17. Inne nagłówki: „Trwa weekend Cudów ze Szlachetną Paczką. Pomoc dotrze do tysięcy rodzin” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-final-szlachetnej-paczki-wszystkie-21-715-potrzebujacych-rod,nIdn,1030133",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/weekend-cudow-ze-szlachetna-paczka-2026-pomoc-otrzyma-ponad-21-tys-rodzin/5s7hrye",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "donald-trump-uniknal-paralizu",
+    "dim": "P",
+    "sec": [],
+    "title": "Donald Trump uniknął paraliżu państwa. Prawdziwa batalia dopiero przed nim",
+    "summary": "Temat zgłoszony przez 2 kanały między 05:30 a 21:01. Inne nagłówki: „USA unikną paraliżu państwa. Senat podjął ważną decyzję” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45629121-donald-trump-uniknal-paralizu-panstwa-prawdziwa-batalia-dopiero-przed-nim",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/usa-unikna-paralizu-panstwa-senat-podjal-wazna-decyzje",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nadeszlo-oficjalne-potwierdzenie-z",
+    "dim": "S",
+    "sec": [],
+    "title": "Nadeszło oficjalne potwierdzenie z Londynu. Ważna decyzja w sprawie Polski i G20",
+    "summary": "Temat zgłoszony przez 2 kanały między 09:00 a 20:33. Inne nagłówki: „Nowy etap autonomii pola walki. Ważna decyzja w innowacyjnym programie US Army” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-nadeszlo-oficjalne-potwierdzenie-z-londynu-wazna-decyzja-w-s,nIdn,1030132",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/nowy-etap-autonomii-pola-walki-wazna-decyzja-w-innowacyjnym-programie-us-army",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "tankowce-stanely-w-plomieniach",
+    "dim": "I",
+    "sec": [],
+    "title": "Tankowce stanęły w płomieniach. Iran ostrzega przed kolejnymi incydentami",
+    "summary": "Temat zgłoszony przez 2 kanały między 11:52 a 20:00. Inne nagłówki: „Incydenty w Cieśninie Ormuz. Trzy tankowce wpłynęły na irańskie miny” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/tankowce-stanely-w-plomieniach-iran-ostrzega-przed-kolejnymi-incydentami",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/bliski-wschod/news-incydenty-w-ciesninie-ormuz-trzy-tankowce-wplynely-na-iransk,nId,23587311",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "prof-antoni-dudek-wskazuje",
+    "dim": "P",
+    "sec": [],
+    "title": "Prof. Antoni Dudek wskazuje, czego naprawdę obawia się Kaczyński. „Największa klęska w dziejach PiS”",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:56 a 19:48. Inne nagłówki: „Prof. Antoni Dudek \"Gościu Wydarzeń\" [OGLĄDAJ]” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45630941-prof-antoni-dudek-wskazuje-czego-naprawde-obawia-sie-kaczynski-najwieksza-kleska-w-dziejach-pis",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-13/prof-antoni-dudek-gosciu-wydarzen-ogladaj-od-godz-1915/",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wybuch-w-fabryce-w",
+    "dim": "M",
+    "sec": [],
+    "title": "Wybuch w fabryce w Serbii. Władze wzmacniają ochronę obiektów wojskowych",
+    "summary": "Temat zgłoszony przez 2 kanały między 18:58 a 19:46. Inne nagłówki: „W Serbii zapanował niepokój. Władze zaostrzają środki bezpieczeństwa” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/wypadki/art45630931-wybuch-w-fabryce-w-serbii-wladze-wzmacniaja-ochrone-obiektow-wojskowych",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/niepokoj-w-serbii-po-serii-wybuchow-wladze-zaostrzaja-srodki-bezpieczenstwa/4yqn3jk",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "lawinowa-trojka-w-tatrach",
+    "dim": "S",
+    "sec": [],
+    "title": "Lawinowa \"trójka\" w Tatrach i \"dwójka\" w Karkonoszach. Ratownicy ostrzegają",
+    "summary": "Temat zgłoszony przez 2 kanały między 10:50 a 19:41. Inne nagłówki: „Niebezpiecznie w polskich górach. Ratownicy ostrzegają turystów” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/news-niebezpiecznie-w-polskich-gorach-ratownicy-ostrzegaja-turyst,nIdn,1030130",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/polska/pogoda-w-gorach-tatry-trzeci-stopien-zagrozenia-lawinowego-ratownicy-ostrzegaja-st9385631?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "putin-wprowadzilismy-do-sluzby",
+    "dim": "S",
+    "sec": [],
+    "title": "Putin: Wprowadziliśmy do służby pocisk nuklearny Sarmat",
+    "summary": "Temat zgłoszony przez 2 kanały między 13:27 a 18:55. Inne nagłówki: „Putin pogroził Sarmatem” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/putin-pogrozil-sarmatem",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-putin-wprowadzilismy-do-sluzby-pocisk-nuklearny-sarmat,nIdn,1030101",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "byly-prezydent-warszawy-krytykuje",
+    "dim": "P",
+    "sec": [],
+    "title": "Były prezydent Warszawy krytykuje Koalicję Obywatelską. Odchodzi z partii",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:54 a 17:35. Inne nagłówki: „Były prezydent Warszawy odchodzi z KO. Krytykuje partyjnych kolegów” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-byly-prezydent-warszawy-odchodzi-z-ko-krytykuje-partyjnych-k,nId,23587404",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/marcin-swiecicki-opuszcza-koalicje-obywatelska-opublikowal-list/x5q3s0m",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.23,
+      21.01,
+      "Warszawa",
+      "l"
+     ]
+    ]
+   },
+   {
+    "id": "stracil-wladze-ale-nie",
+    "dim": "E",
+    "sec": [],
+    "title": "Stracił władzę, ale nie składa broni. Co dalej z najpotężniejszym politykiem Izraela?",
+    "summary": "Temat zgłoszony przez 2 kanały między 09:17 a 17:13. Inne nagłówki: „Szykuje się zwrot w Izraelu, polityk grozi ministrom. Chodzi o Strefę Gazy” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-szykuje-sie-zwrot-w-izraelu-polityk-grozi-ministrom-chodzi-o,nId,23587383",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-stracil-wladze-ale-nie-sklada-broni-co-dalej-z-najpotezniejs,nIdn,1030089",
+      "PL"
+     ]
+    ],
+    "date": "13.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-12",
   "win": "11.12.2026 22:01 – 12.12.2026 22:01 CET",
   "stop": "12 grudnia 2026, 22:01 CET",
