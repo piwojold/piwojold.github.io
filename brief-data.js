@@ -1,5 +1,803 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-15",
+  "win": "14.12.2026 00:22 – 15.12.2026 00:22 CET",
+  "stop": "15 grudnia 2026, 00:22 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 28, i zebrał 359 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 265 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: wojsko i bezpieczeństwo: 12, gospodarka: 5, polityka: 4, społeczeństwo: 4. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 1 kanałów: Polsat News."
+  ],
+  "events": [
+   {
+    "id": "szczyt-g20-w-miami",
+    "dim": "M",
+    "sec": [],
+    "title": "Szczyt G20 w Miami. Putin stawia nowe warunki. Kanclerz Niemiec ostro krytykuje: gra na czas",
+    "summary": "Temat zgłoszony przez 7 kanałów między 06:27 a 23:27. Inne nagłówki: „F-35 w zamian za \"pozbycie się\" rosyjskiej broni. Trump: Jest porozumienie z Turcją” (RMF24); „Turcja pozbyła się rosyjskich S-400? Trump ogłasza porozumienie w sprawie F-35” (Rzeczpospolita); „Trump ogłasza świąteczny rozejm na Ukrainie. Putin stawia swoje warunki” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 13 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-f-35-w-zamian-za-pozbycie-sie-rosyjskiej-broni-trump-jest-po,nIdn,1030299",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45637631-turcja-pozbyla-sie-rosyjskich-s-400-trump-oglasza-porozumienie-w-sprawie-f-35",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wiadomosci/trump-odpowiada-burnhamowi-w-sprawie-putina-jestem-pewien-ze-okaze-szacunek",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/rosyjskie-dowodztwo-potwierdzilo-daty-swiatecznego-rozejmu-z-ukraina",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: RMF24, Rzeczpospolita, Defence24, OKO.press."
+   },
+   {
+    "id": "jaroslaw-kaczynski-o-sile",
+    "dim": "P",
+    "sec": [],
+    "title": "Jarosław Kaczyński o \"sile zbrojnej\". \"Raczej przeciwnicy na prawicy mieliby się czego obawiać, a nie Donald Tusk\"",
+    "summary": "Temat zgłoszony przez 5 kanałów między 16:40 a 23:58. Inne nagłówki: „Tusk zareagował na wypowiedź Nawrockiego. \"Bardzo mnie wzruszyła\"” (Interia Fakty); „Tusk reaguje na słowa Nawrockiego na G20. „Sam bym tego lepiej nie ujął, wzruszył mnie”” (Rzeczpospolita); „Donald Tusk komentuje wystąpienie Karola Nawrockiego na G20. \"Wzruszyłem się\"” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 9 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-tusk-zareagowal-na-wypowiedz-nawrockiego-bardzo-mnie-wzruszy,nId,23588105",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45634931-trump-bronil-cel-xi-jinping-je-skrytykowal-putin-dolaczyl-do-szczytu-g20-zdalnie",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/wladimir-putin-zabral-glos-na-szczycie-g20-skrytykowal-europe/hbnqyz8",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/jaroslaw-kaczynski-o-sile-zbrojnej-komentarz-marcina-mastalerka-st9388190?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Interia Fakty, Rzeczpospolita, Onet Wiadomości, TVN24."
+   },
+   {
+    "id": "donald-trump-bronil-wladimira",
+    "dim": "E",
+    "sec": [],
+    "title": "Donald Trump bronił Władimira Putina na G20. \"Musimy skłonić Zełenskiego do pokoju\"",
+    "summary": "Temat zgłoszony przez 4 kanały między 20:59 a 23:19. Inne nagłówki: „Donald Trump chce wysyłać amerykańską ropę do chińskich rafinerii” (Money.pl); „USA chce znowu wysyłać ropę do Chin. Trump: fantastyczny układ” (TVN24); „Donald Trump na G20 zabiega o umowę z Chinami. \"Świetny układ dla obu krajów\"” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/donald-trump-na-g20-musimy-sklonic-zelenskiego-do-pokoju/msgxrqm",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/gospodarka/donald-trump-chce-wysylac-amerykanska-rope-do-chinskich-rafinerii-7361652393592864a.html",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/ze-swiata/usa-chce-znowu-wysylac-rope-do-chin-donald-trump-fantastyczny-uklad-st9388213?source=rss",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/donald-trump-na-g20-zabiega-o-umowe-z-xi-jinpingiem-chodzi-o-rope/we5vvn5",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, Money.pl, TVN24, Business Insider Polska."
+   },
+   {
+    "id": "jak-warren-buffet-podzielil",
+    "dim": "S",
+    "sec": [],
+    "title": "Jak Warren Buffet podzielił majątek? Pieniądze otrzymają fundacje, sekretarka i... sąsiad",
+    "summary": "Temat zgłoszony przez 4 kanały między 20:28 a 22:48. Inne nagłówki: „Warren Buffett pamiętał w testamencie o pracownikach. Asystentce zapisał 3 mln dolarów” (Rzeczpospolita); „Ujawniono testament Warrena Buffetta. Trzy miliony dolarów dla sekretarki” (TVN24); „Warren Buffett podzielił majątek. Sekretarka dostanie 3 mln dol.” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/biznes/art45637551-warren-buffett-pamietal-w-testamencie-o-pracownikach-asystentce-zapisal-3-mln-dolarow",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/ze-swiata/testament-warrena-buffetta-uwzglednil-nawet-partnerke-od-brydza-st9388237?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-jak-warren-buffet-podzielil-majatek-pieniadze-otrzymaja-fund,nIdn,1030290",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/finanse/warren-buffett-zostawil-miliardy-tyle-dostana-jego-dzieci/l40txle",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, TVN24, RMF24, Business Insider Polska."
+   },
+   {
+    "id": "maria-sklodowska-curie-przegrala",
+    "dim": "S",
+    "sec": [],
+    "title": "Maria Skłodowska-Curie przegrała. Tak będą wyglądały nowe banknoty euro",
+    "summary": "Temat zgłoszony przez 4 kanały między 18:48 a 21:47. Inne nagłówki: „Maria Skłodowska-Curie nie trafi na banknot euro. Wygrały żołny” (Business Insider Polska); „Curie-Skłodowskiej na nowym banknocie nie zobaczymy. Co wybrano?” (RMF24); „Maria Skłodowska-Curie nie trafi na banknot 20 euro. EBC wybrał żołny” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/finanse/nowe-banknoty-euro-zabraknie-marii-sklodowskiej-curie-wygraly-zolny/8z3qx8x",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-curie-sklodowskiej-na-nowym-banknocie-nie-zobaczymy-co-wybra,nIdn,1030283",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/ze-swiata/nowe-banknoty-euro-maria-sklodowska-curie-przegrala-z-motywami-przyrodniczymi-st9388117?source=rss",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/waluty/maria-sklodowska-curie-nie-trafi-na-banknot-20-euro-ebc-wybral-zolny-7361617406298592a.html",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: Business Insider Polska, RMF24, TVN24, Money.pl."
+   },
+   {
+    "id": "karol-nawrocki-rozmawial-z",
+    "dim": "P",
+    "sec": [],
+    "title": "Karol Nawrocki rozmawiał z Donaldem Trumpem. Prezydencki minister o szczegółach",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:25 a 21:40. Inne nagłówki: „Prezydencki minister: Ocena Nawrockiego dotycząca Rosji jest inna niż Trumpa” (Rzeczpospolita); „Prezydent Karol Nawrocki \"rozmawiał z Donaldem Trumpem\". Na tym nie koniec” (TVN24); „Bunt w USA. To koniec miesiąca miodowego Donalda Trumpa i Xi Jinpinga [OPINIA]” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/bunt-w-usa-to-koniec-miesiaca-miodowego-trumpa-i-xi-jinpinga-opinia/c8n15q0",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45637371-prezydencki-minister-ocena-nawrockiego-dotyczaca-rosji-jest-inna-niz-trumpa",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/przydacz-prezydent-nawrocki-rozmawial-krotko-z-trumpem-porozmawia-raz-jeszcze-st9388238?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polskie-zaklady-zbrojeniowe-pod",
+    "dim": "M",
+    "sec": [],
+    "title": "Polskie zakłady zbrojeniowe pod specjalnym nadzorem. Wojsko i PGZ wzmacniają ochronę",
+    "summary": "Temat zgłoszony przez 3 kanały między 12:33 a 17:59. Inne nagłówki: „Polskie zakłady zbrojeniowe zwiększą zabezpieczenia po tragedii w Serbii” (OKO.press); „Nitro-Chem po incydencie w Serbii: nie komentujemy szczegółów zabezpieczeń” (Defence24); „„To nie zaczęło się wczoraj”. Szef MON uspokaja po tragedii w Serbii” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/polskie-zaklady-zbrojeniowe-zwieksza-zabezpieczenia-po-tragedii-w-serbii",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/nitro-chem-po-incydencie-w-serbii-nie-komentujemy-szczegolow-zabezpieczen",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-polskie-zaklady-zbrojeniowe-pod-specjalnym-nadzorem-wojsko-i,nIdn,1030216",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "te-liczby-nie-istnieja",
+    "dim": "M",
+    "sec": [],
+    "title": "„Te liczby nie istnieją”. Litwa dementuje doniesienia o 40 tys. rosyjskich żołnierzy w Królewcu",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:40 a 17:00. Inne nagłówki: „Litwa reaguje na doniesienia o wojskach w Królewcu. \"Takie liczby nie istnieją\"” (Interia Fakty); „Rosyjski „most powietrzny” do Królewca to duży sukces NATO [KOMENTARZ]” (Defence24); „Litwa zaprzecza Ukrainie ws. Królewca. „Takie liczby nie istnieją”” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/rosyjski-most-powietrzny-do-krolewca-to-duzy-sukces-nato-komentarz",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-litwa-reaguje-na-doniesienia-o-wojskach-w-krolewcu-takie-lic,nId,23587951",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-litwa-zaprzecza-ukrainie-ws-krolewca-takie-liczby-nie-istnie,nIdn,1030235",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "bezpieczenstwo-infrastruktura-przyszlosc",
+    "dim": "E",
+    "sec": [],
+    "title": "Bezpieczeństwo, infrastruktura, przyszłość. Polska Spółka Gazownictwa zaprezentowała strategię na kolejną dekadę",
+    "summary": "Temat zgłoszony przez 3 kanały między 12:21 a 23:28. Inne nagłówki: „Polska na kolejnym szczycie G20. Nawrocki z \"bezpośrednim zaproszeniem\"” (Interia Fakty); „Polska przemilczy ważny temat na szczycie G20. Chodzi o Trumpa i Putina” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-polska-na-kolejnym-szczycie-g20-nawrocki-z-bezposrednim-zapr,nId,23588102",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/polska-przemilczy-wazny-temat-na-szczycie-g20-chodzi-o-trumpa-i-putina",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/surowce/gaz/bezpieczenstwo-infrastruktura-przyszlosc-polska-spolka-gazownictwa-zaprezentowala-strategie-na-kolejna-dekade",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wladimir-putin-przemowil-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Władimir Putin przemówił na szczycie G20. Kanclerz Niemiec ocenił, że Rosjanin będzie sięgał po wymówki",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:34 a 22:57. Inne nagłówki: „Putin przemówił na szczycie G20. Ukraina: Współczujemy słuchania” (Rzeczpospolita); „Władimir Putin na G20. \"Wszystko to obciążyło Europę\"” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45637591-putin-przemowil-na-szczycie-g20-ukraina-wspolczujemy-sluchania",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/wladimir-putin-przemowil-na-szczycie-g20-kanclerz-niemiec-ocenil-ze-rosjanin-bedzie-siegal-po-wymowki-st9388125?source=rss",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/wladimir-putin-na-g20-dziekuje-trumpowi-uderza-w-europe/ljc6y55",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zurek-odpowiada-na-slowa",
+    "dim": "P",
+    "sec": [],
+    "title": "Żurek odpowiada na słowa Nawrockiego ws. sędziów TK. „Jak chłopiec z ustawek, który odlatuje”",
+    "summary": "Temat zgłoszony przez 3 kanały między 11:23 a 20:38. Inne nagłówki: „\"Niepoważny człowiek\". Jest odpowiedź Pałacu na słowa Sikorskiego” (Interia Fakty); „Radosław Sikorski ostro odpowiada na słowa Karola Nawrockiego w „The Sunday Times”” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45637281-zurek-odpowiada-na-slowa-nawrockiego-ws-sedziow-tk-jak-chlopiec-z-ustawek-ktory-odlatuje",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-niepowazny-czlowiek-jest-odpowiedz-palacu-na-slowa-sikorskie,nId,23587968",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-radoslaw-sikorski-ostro-odpowiada-na-slowa-karola-nawrockieg,nIdn,1030198",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wyprzedzal-ciagnik-doszlo-do",
+    "dim": "S",
+    "sec": [],
+    "title": "Wyprzedzał ciągnik, doszło do zderzenia. Jedna osoba nie żyje, trzy są ranne",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:53 a 19:34. Inne nagłówki: „Samochód zderzył się z busem na Mazowszu. Jedna osoba nie żyje” (Onet Wiadomości); „Osobówka zderzyła się z busem. Śmiertelny wypadek na Mazowszu” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/warszawa/wypadek-na-dk-60-na-mazowszu-jedna-osoba-nie-zyje/q1x3tjb",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/warszawa/news-osobowka-zderzyla-sie-z-busem-smiertelny-wypadek-na-mazowszu,nIdn,1030280",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnwarszawa/okolice/psary-wypadek-podczas-wyprzedzania-nie-zyje-jedna-osoba-st9388098?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ]
+   },
+   {
+    "id": "putin-chce-zachwiac-porzadkiem",
+    "dim": "E",
+    "sec": [],
+    "title": "Putin chce zachwiać porządkiem w NATO. Bezprecedensowa skala i ostrzeżenie",
+    "summary": "Temat zgłoszony przez 3 kanały między 07:33 a 19:00. Inne nagłówki: „Putin może zaatakować NATO w każdej chwili? Amerykański analityk ostrzega” (Defence24); „Miliard złotych za miesiąc osłon. Analityk ostrzega rząd” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/putin-moze-zaatakowac-nato-w-kazdej-chwili-amerykanski-analityk-ostrzega",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/banki/miliard-zlotych-za-miesiac-oslon-analityk-ostrzega-rzad-7361513144269280v.html",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-putin-chce-zachwiac-porzadkiem-w-nato-bezprecedensowa-skala,nId,23587473",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "150-mln-euro-cit",
+    "dim": "E",
+    "sec": [],
+    "title": "150 mln euro CIT od Orlen Lietuva za 2026 r. Litwa zmienia plany podatkowe",
+    "summary": "Temat zgłoszony przez 2 kanały między 07:02 a 11:09. Inne nagłówki: „Orlen nie zapłaci windfall tax na Litwie za 2026 r. Jest porozumienie” (Energetyka24); „Ile kosztuje euro? Kurs euro do złotego PLN/EUR 14.12.2026” (Money.pl); „Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 14.12.2026” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Energetyka24",
+      "https://energetyka24.com/surowce/ropa/orlen-nie-zaplaci-windfall-tax-na-litwie-za-2026-r-jest-porozumienie",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/pieniadze/ile-kosztuje-funt-kurs-funta-do-zlotego-pln-gbp-14-12-2026-7361446606694880a.html",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "waldemar-zurek-czasem-mam",
+    "dim": "P",
+    "sec": [],
+    "title": "Waldemar Żurek: czasem mam wrażenie, że nie słucham prezydenta, tylko jakiegoś chłopca z ustawek",
+    "summary": "Temat zgłoszony przez 2 kanały między 20:04 a 22:44. Inne nagłówki: „Waldemar Żurek o słowach prezydenta. \"Przekracza granice zdrowego rozsądku\"” (Onet Wiadomości); „Media: AI może przekroczyć kolejną granicę. Przełom już w przyszłym roku” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/tech/media-sztuczna-inteligencja-w-przyszlym-roku-zacznie-sama-tworzyc-nowe-modele-ai-st9388164?source=rss",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/waldemar-zurek-o-slowach-prezydenta-przekracza-granice-zdrowego-rozsadku/0c38rzn",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "rosja-oglasza-zawieszenie-broni",
+    "dim": "M",
+    "sec": [],
+    "title": "Rosja ogłasza zawieszenie broni w Ukrainie. W trakcie „zachodnich świąt Bożego Narodzenia”",
+    "summary": "Temat zgłoszony przez 2 kanały między 08:15 a 20:19. Inne nagłówki: „Rosja chce wojny z Zachodem? Zdania są mocno podzielone” (RMF24); „Rosja ogłasza gotowość bojową Sarmatów. Nowa generacja pocisków międzykontynentalnych” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-rosja-oglasza-zawieszenie-broni-w-ukrainie-w-trakcie-zachodn,nIdn,1030234",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/rosja-oglasza-gotowosc-bojowa-sarmatow",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "pijana-oficer-wot-zatrzymana",
+    "dim": "M",
+    "sec": [],
+    "title": "Pijana oficer WOT zatrzymana w Przemyślu. Sprawę przejęła Żandarmeria Wojskowa [AKTUALIZACJA]",
+    "summary": "Temat zgłoszony przez 2 kanały między 10:14 a 12:34. Inne nagłówki: „Skandal w wojsku. Pijana oficer WOT zatrzymana w Przemyślu” (RMF24 Polska); „Skandaliczne zachowanie 46-latki. Pijana przewoziła Mercedesem 5-letnią córkę” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/pijana-oficer-wot-zatrzymana-w-przemyslu-sprawe-przejela-zandarmeria-wojskowa",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/rzeszow/news-skandaliczne-zachowanie-46-latki-pijana-przewozila-mercedese,nIdn,1030183",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "podkarpackie"
+    ],
+    "pts": [
+     [
+      49.78,
+      22.77,
+      "Przemyśl"
+     ]
+    ]
+   },
+   {
+    "id": "siec-firm-i-falszywe",
+    "dim": "M",
+    "sec": [],
+    "title": "Sieć firm i fałszywe faktury na co najmniej 228 mln zł. Pięć osób zatrzymanych",
+    "summary": "Temat zgłoszony przez 2 kanały między 07:55 a 08:32. Inne nagłówki: „Werbowali dzieci do fałszywych zbiórek. Wyłudzili co najmniej 400 tys. zł” (InfoSecurity24); „Wyłudzali pieniądze na chorych. Zwerbowali małoletnich do fałszywych zbiórek” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/straz-graniczna/werbowali-dzieci-do-falszywych-zbiorek-wyludzili-co-najmniej-400-tys-zl",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/olsztyn/news-wyludzali-pieniadze-na-chorych-zwerbowali-maloletnich-do-fal,nIdn,1030159",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nawrocki-dostal-zaproszenie-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Nawrocki dostał zaproszenie na szczyt G20 w Korei Południowej. Przydacz mówi też o 2030 roku",
+    "summary": "Temat zgłoszony przez 2 kanały między 13:17 a 23:38. Inne nagłówki: „Zełenski nie dostał zaproszenia na G20. Znalazł sposób, by głos Ukrainy wybrzmiał” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45637681-nawrocki-dostal-zaproszenie-na-szczyt-g20-w-korei-poludniowej-przydacz-mowi-tez-o-2030-roku",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-zelenski-nie-dostal-zaproszenia-na-g20-znalazl-sposob-by-glo,nIdn,1030222",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "trump-podpisal-na-szczycie",
+    "dim": "E",
+    "sec": [],
+    "title": "Trump podpisał na szczycie G20 umowy z Indiami i Wietnamem. Mówi o zakupach za 500 mld dolarów",
+    "summary": "Temat zgłoszony przez 2 kanały między 18:45 a 23:33. Inne nagłówki: „Co powiedzieli Trump i Putin na szczycie G20? Słów o pokoju nie zabrakło” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45637651-trump-podpisal-na-szczycie-g20-umowy-z-indiami-i-wietnamem-mowi-o-zakupach-za-500-mld-dolarow",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-co-powiedzieli-trump-i-putin-na-szczycie-g20-slow-o-pokoju-n,nIdn,1030279",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nawrocki-na-g20-dziekuje",
+    "dim": "M",
+    "sec": [],
+    "title": "Nawrocki na G20: dziękuje Trumpowi, chce utrzymania sankcji na Rosję",
+    "summary": "Temat zgłoszony przez 2 kanały między 22:00 a 23:08. Inne nagłówki: „Nawrocki na G20: sankcje wobec Rosji muszą być utrzymane” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/nawrocki-na-g20-dziekuje-trumpowi-chce-utrzymania-sankcji-na-rosje",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/nawrocki-na-g20-sankcje-wobec-rosji-musza-byc-utrzymane",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "unia-europejska-coraz-radykalniejsza",
+    "dim": "M",
+    "sec": [],
+    "title": "Unia Europejska coraz radykalniejsza: Koniec z turystami z Rosji, odebrać im wizy",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:23 a 22:56. Inne nagłówki: „Rok 2040, nie istnieje Unia Europejska. PE przygotowuje się na czarne scenariusze” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://turystyka.rp.pl/nowe-trendy/art45637601-unia-europejska-coraz-radykalniejsza-koniec-z-turystami-z-rosji-odebrac-im-wizy",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-rok-2040-nie-istnieje-unia-europejska-pe-przygotowuje-sie-na,nIdn,1030242",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "szczyt-g20-trump-o",
+    "dim": "M",
+    "sec": [],
+    "title": "Szczyt G20. Trump o \"niedorzecznej wojnie\", Putin krytykuje Europę, Nawrocki popiera sankcje",
+    "summary": "Temat zgłoszony przez 2 kanały między 22:02 a 22:48. Inne nagłówki: „Trump o wojnie w Ukrainie: Do tanga trzeba dwojga” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-trump-o-wojnie-w-ukrainie-do-tanga-trzeba-dwojga,nIdn,1030298",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/szczyt-g20-w-miami-trump-o-niedorzecznej-wojnie-putin-uderza-w-europe/kf4x9tv",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "stan-zagrozenia-zdrowia-publicznego",
+    "dim": "S",
+    "sec": [],
+    "title": "Stan zagrożenia zdrowia publicznego w Peru. \"To najgorszy scenariusz, jakiego się spodziewamy\"",
+    "summary": "Temat zgłoszony przez 2 kanały między 19:02 a 22:16. Inne nagłówki: „Peru i Ekwador ogłaszają stan wyjątkowy. W tle epidemia” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-90-dniowy-stan-wyjatkowy-w-tle-epidemia-ekstremalne-zjawisko,nId,23588086",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/swiat/denga-stan-zagrozenia-zdrowia-publicznego-w-peru-to-najgorszy-scenariusz-jakiego-sie-spodziewamy-st9388000?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "skoro-pan-tu-jest",
+    "dim": "M",
+    "sec": [],
+    "title": "\"Skoro pan tu jest, panie Ławrow\". Szef MSZ Rosji usłyszał niewygodne pytanie",
+    "summary": "Temat zgłoszony przez 2 kanały między 20:57 a 21:59. Inne nagłówki: „Friedrich Merz zwrócił się do Siergieja Ławrowa. \"Skoro już pan tu jest\"” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-skoro-pan-tu-jest-panie-lawrow-szef-msz-rosji-uslyszal-niewy,nIdn,1030296",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/friedrich-merz-ostro-do-siergieja-lawrowa-pozwole-sobie-zadac-pytanie/jf3zjrv",
+      "PL"
+     ]
+    ],
+    "date": "14.12–15.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-13",
   "win": "12.12.2026 21:20 – 13.12.2026 21:20 CET",
   "stop": "13 grudnia 2026, 21:20 CET",
