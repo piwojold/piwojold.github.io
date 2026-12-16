@@ -1,5 +1,853 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-16",
+  "win": "15.12.2026 02:31 – 16.12.2026 02:31 CET",
+  "stop": "16 grudnia 2026, 02:31 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 29, i zebrał 426 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 281 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: społeczeństwo: 11, wojsko i bezpieczeństwo: 8, polityka: 3, gospodarka: 2, informacja i cyber: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie."
+  ],
+  "events": [
+   {
+    "id": "propagandowy-wystep-kremla-byly",
+    "dim": "P",
+    "sec": [],
+    "title": "Propagandowy występ Kremla. Były brytyjski oficer ostro o szczycie G20: Trump podarował Putinowi moralne zwycięstwo [OPINIA]",
+    "summary": "Temat zgłoszony przez 11 kanałów między 06:19 a 02:04. Inne nagłówki: „Po szczycie G20. Prezydent Francji ocenił postawę Donalda Trumpa wobec Rosji” (Onet Wiadomości); „Prezydent Karol Nawrocki po szczycie G20” (TVN24); „Karol Nawrocki zapytał Donalda Trumpa o stałą bazę USA w Polsce. Kulisy rozmowy” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 44 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/jak-szczyt-g20-zamienil-sie-w-propagandowy-wystep-putina-opinia/6crmfrv",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/karol-nawrocki-zazyl-snusa-na-szczycie-g20-tlumaczy-rzecznik-prezydenta-rafal-leskiewicz-st9390047?source=rss",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-trump-triumfuje-po-spotkaniu-na-g20-zgodzili-sie-naprawde-to,nId,23588228",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45643291-to-historyczny-moment-karol-nawrocki-podsumowal-szczyt-g20",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "małopolskie, śląskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie",
+     "śląskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ],
+     [
+      50.81,
+      19.12,
+      "Częstochow"
+     ]
+    ],
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, TVN24, Interia Fakty, Rzeczpospolita."
+   },
+   {
+    "id": "to-jeden-z-najwiekszych",
+    "dim": "M",
+    "sec": [],
+    "title": "To jeden z największych tego typu zakładów w Europie. Krakowska firma zostanie zmodernizowana",
+    "summary": "Temat zgłoszony przez 8 kanałów między 07:00 a 22:44. Inne nagłówki: „Rosja zaatakowała, gdy wysłannicy USA jechali do Ukrainy. Zełenski przekazał szczegóły” (Onet Wiadomości); „Zełenski dla Reutersa: Rosja nie miała w 2026 r. żadnej udanej ofensywy” (RMF24); „Zełenski: Rosja atakuje rakietami, gdy Witkoff i Kushner jadą wesprzeć wymianę jeńców” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 12 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/steve-witkoff-i-jared-kushner-leca-na-bialorus-beda-nadzorowac-wymiane/v0f9sbg",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/krakow/news-to-jeden-z-najwiekszych-tego-typu-zakladow-w-europie-krakows,nIdn,1030426",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/czy-rosja-nielegalnie-zaatakowala-ukraine-pytanie-dziennikarki-i-odpowiedz-wyslannikow-donalda-trumpa-st9390210?source=rss",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/trwa-wymiana-jencow-na-razie-rosja-i-ukraina-zwolnily-po-501-osob",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "małopolskie, dolnośląskie, śląskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie",
+     "dolnośląskie",
+     "śląskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ]
+    ],
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, RMF24, TVN24, OKO.press."
+   },
+   {
+    "id": "polska-coraz-bardziej-obecna",
+    "dim": "E",
+    "sec": [],
+    "title": "Polska coraz bardziej obecna na zbrojeniowej mapie świata. Podpisaliśmy z Amerykanami kolejny ważny dokument",
+    "summary": "Temat zgłoszony przez 6 kanałów między 05:45 a 21:56. Inne nagłówki: „Polska z gwarancją udziału w kolejnych czterech szczytach G20” (Defence24); „Polska bliżej kolejnych szczytów G20. Cztery kraje złożyły obietnicę” (Business Insider Polska); „Kluczowa deklaracja dla Polski. Gospodarze kolejnych szczytów G20 podpisali zobowiązanie” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 10 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/premier-o-stanowisku-g20-ws-rosji-polska-zaproszona-na-kolejne-szczyty",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/powstanie-nowy-oddzial-jelcza-w-raciborzu-cel-to-700-pojazdow-rocznie/3cgmp5y",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-kluczowa-deklaracja-dla-polski-gospodarze-kolejnych-szczytow,nIdn,1030479",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/deklaracja-w-sprawie-udzialu-polski-w-kolejnych-szczytach-g20-jest-formalne-zobowiazanie-st9390272?source=rss",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Defence24, Business Insider Polska, RMF24, TVN24."
+   },
+   {
+    "id": "moment-katastrofy-awionetki-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Moment katastrofy awionetki na nagraniu. Maszyna nagle straciła wysokość",
+    "summary": "Temat zgłoszony przez 4 kanały między 09:31 a 19:47. Inne nagłówki: „Dwie osoby zginęły w katastrofie awionetki pod Mielcem” (InfoSecurity24); „Katastrofa awionetki w Złotnikach koło Mielca. Nie żyją dwie osoby” (RMF24); „Awionetka runęła na ziemię. Akcja służb pod Mielcem” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-15/akcja-sluzb-na-granicy-zatrzymano-24-nielegalnych-migrantow/",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/straz-pozarna/dwie-osoby-zginely-w-katastrofie-awionetki-pod-mielcem",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/rzeszow/news-katastrofa-awionetki-w-zlotnikach-kolo-mielca-nie-zyja-dwie-,nIdn,1030457",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/podlaskie/news-odnaleziono-porzucony-pojazd-ruszyla-akcja-sluzb-przy-granic,nId,23588315",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: Polsat News, InfoSecurity24, RMF24, Interia Fakty."
+   },
+   {
+    "id": "wyciek-danych-po-cyberataku",
+    "dim": "I",
+    "sec": [],
+    "title": "Wyciek danych po cyberataku na dużego ubezpieczyciela. Ważne zalecenie dla klientów",
+    "summary": "Temat zgłoszony przez 4 kanały między 10:17 a 20:45. Inne nagłówki: „Dane klientów wyciekły. Ubezpieczyciel zaleca zastrzeżenie PESEL” (Money.pl); „Cyberatak na rządowe serwisy Korei Południowej. Wyciek danych cudzoziemców” (CyberDefence24); „Atak na dużego ubezpieczyciela. Wyciekły dane polskich klientów” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Money.pl",
+      "https://www.money.pl/biznes/cyberatak-na-vienna-life-wyciekly-numery-pesel-i-dowodow-osobistych-klientow-7361996140750880a.html",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/finanse/vienna-life-ostrzega-klientow-po-wycieku-danych-co-zrobic-po-cyberataku/7dz7c0c",
+      "PL"
+     ],
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/atak-na-duzego-ubezpieczyciela-wyciekly-dane-polskich-klientow",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-wyciekly-dane-klientow-popularnej-perfumerii-incydent-dotycz,nIdn,1030356",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: Money.pl, Business Insider Polska, CyberDefence24, RMF24 Polska."
+   },
+   {
+    "id": "nakaz-aresztowania-agenta-federalnego",
+    "dim": "M",
+    "sec": [],
+    "title": "Nakaz aresztowania agenta federalnego. To on śmiertelnie postrzelił Alexa Prettiego",
+    "summary": "Temat zgłoszony przez 4 kanały między 21:57 a 22:41. Inne nagłówki: „Agent federalny z zarzutami zabójstwa Alexa Prettiego” (TVN24); „Agent imigracyjny z zarzutem. W tle zastrzelenie pielęgniarza w USA” (Interia Fakty); „Śmierć Alexa Prettiego w Minneapolis. Agent ICE usłyszał dwa zarzuty zabójstwa” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/usa-sprawa-alexa-prettiego-agent-federalny-z-zarzutami-zabojstwa-st9390296?source=rss",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-agent-imigracyjny-z-zarzutem-w-tle-zastrzelenie-pielegniarza,nId,23588713",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/przestepczosc/art45643171-smierc-alexa-prettiego-w-minneapolis-agent-ice-uslyszal-dwa-zarzuty-zabojstwa",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-nakaz-aresztowania-agenta-federalnego-to-on-smiertelnie-post,nIdn,1030481",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "parlament-europejski-uchylil-immunitet",
+    "dim": "S",
+    "sec": [],
+    "title": "Parlament Europejski uchylił immunitet Mariuszowi Kamińskiemu. Chodzi o sprawę willi Kwaśniewskich",
+    "summary": "Temat zgłoszony przez 4 kanały między 12:39 a 13:15. Inne nagłówki: „Mariusz Kamiński bez immunitetu. Deputowani zdecydowali” (OKO.press); „Uchylenie immunitetu Mariusza Kamińskiego. Jest decyzja PE” (Interia Fakty); „Mariusz Kamiński pozbawiony immunitetu. Parlament Europejski zdecydował” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/mariusz-kaminski-bez-immunitetu-deputowani-zdecydowali",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-parlament-europejski-uchylil-immunitet-mariuszowi-kaminskiem,nIdn,1030394",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-uchylenie-immunitetu-mariusza-kaminskiego-jest-decyzja-pe,nId,23588340",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-15/mariusz-kaminski-pozbawiony-immunitetu-parlament-europejski-zdecydowal/",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "bedzie-taniej-na-stacjach",
+    "dim": "E",
+    "sec": [],
+    "title": "Będzie taniej na stacjach? Ministerstwo Energii zapowiada obniżki dla LPG",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:14 a 14:03. Inne nagłówki: „Ile zapłacisz za paliwo w środę? Będzie taniej niż dziś” (Energetyka24); „W środę tańsze paliwo. Minister Energii ogłasza nowe maksymalne ceny” (RMF24 Polska); „Ceny paliw w środę. Ministerstwo podało nowe maksymalne stawki” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Energetyka24",
+      "https://energetyka24.com/surowce/gaz/bedzie-taniej-na-stacjach-ministerstwo-energii-zapowiada-obnizki-dla-lpg",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/ekonomia/news-co-dalej-z-cenami-lpg-ministerstwo-energii-zapowiada,nIdn,1030340",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-15/ceny-paliw-w-srode-ministerstwo-podalo-nowe-maksymalne-stawki/",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nielegalny-arsenal-w-warszawie",
+    "dim": "M",
+    "sec": [],
+    "title": "Nielegalny arsenał w Warszawie, zatrzymano 45-latka. \"Nie potrafił wyjaśnić, skąd pochodziła broń\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 08:53 a 13:44. Inne nagłówki: „Atak przed Złotymi Tarasami. 19-latek wpadł na lotnisku” (RMF24 Polska); „Brutalny atak przed Złotymi Tarasami w Warszawie. Podejrzany zatrzymany” (Polsat News); „Broń i amunicja ukryta na warszawskich Bielanach. Właściciel posesji zatrzymany przez CBŚP” (InfoSecurity24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/warszawa/news-atak-przed-zlotymi-tarasami-19-latek-wpadl-na-lotnisku,nIdn,1030415",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-15/nielegalna-bron-i-amunicja-w-warszawie-akcja-funkcjonariuszy-cbsp/",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/policja/bron-i-amunicja-ukryta-na-warszawskich-bielanach-wlasciciel-posesji-zatrzymany-przez-cbsp",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.23,
+      21.01,
+      "Warszawa",
+      "l"
+     ]
+    ]
+   },
+   {
+    "id": "europejski-kraj-obiecal-pomoc",
+    "dim": "M",
+    "sec": [],
+    "title": "Europejski kraj obiecał pomoc Ukrainie. Media ujawniają, \"nie działa żaden\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 19:44 a 21:32. Inne nagłówki: „W 2024 Norwegia obiecała Ukrainie nowe generatory prądu. Żaden nie działa” (RMF24); „Ukraina miała otrzymać agregatory. Wydano miliardy a sprzęt nie działa” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-europejski-kraj-obiecal-pomoc-ukrainie-media-ujawniaja-nie-d,nId,23588707",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-w-2024-norwegia-obiecala-ukrainie-nowe-generatory-pradu-zade,nIdn,1030468",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/norwegia-obiecala-ukrainie-generatory-wydano-miliardy-a-sprzet-nie-dziala/5jdby5q",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polacy-w-oscarowym-wyscigu",
+    "dim": "P",
+    "sec": [],
+    "title": "Polacy w oscarowym wyścigu. Trzy szanse „Ojczyzny” i nominacja dla dokumentu",
+    "summary": "Temat zgłoszony przez 3 kanały między 19:48 a 21:15. Inne nagłówki: „Oscary 2027. Polacy na oscarowych \"krótkich listach\"” (TVN24); „Jakie szanse Polski w wyścigu o medyczne innowacje” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/film/art45643021-polacy-w-oscarowym-wyscigu-trzy-szanse-ojczyzny-i-nominacja-dla-dokumentu",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/kultura-i-styl/oscary-2027-ojczyzna-pawla-pawlikowskiego-z-szansami-na-nominacje-st9389803?source=rss",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://edukacja.rp.pl/nauka-rozwoj-biznes/art45642661-jakie-szanse-polski-w-wyscigu-o-medyczne-innowacje",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "putin-wierzy-w-zwyciestwo",
+    "dim": "M",
+    "sec": [],
+    "title": "Putin wierzy w zwycięstwo w Donbasie. Źródło wskazuje, kiedy Kreml będzie gotów do rozmów",
+    "summary": "Temat zgłoszony przez 3 kanały między 11:16 a 20:33. Inne nagłówki: „To wtedy Władimir Putin będzie gotowy do rozmów? Wyznaczył wojsku cel na przyszły rok” (Onet Wiadomości); „Niedziele handlowe w 2027 roku. Kiedy będzie można zrobić zakupy?” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/negocjacje-pokojowe-w-zamian-za-donbas-wladimir-putin-wyznaczyl-wojsku-cel/zgwqvjl",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/wladimir-putin-wierzy-w-zwyciestwo-w-donbasie-planuje-negocjacje-w-czerwcu/d93jrzn",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-niedziele-handlowe-w-2027-roku-kiedy-bedzie-mozna-zrobic-zak,nIdn,1030372",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polityka-pieniezna-w-2027",
+    "dim": "S",
+    "sec": [],
+    "title": "Polityka pieniężna w 2027 roku. Co nas czeka? Zapytamy o to prof. Joannę Tyrowicz",
+    "summary": "Temat zgłoszony przez 3 kanały między 07:01 a 19:00. Inne nagłówki: „Zmiany w Radzie Polityki Pieniężnej nabierają tempa. Tak odpowiadali kandydaci” (Business Insider Polska); „Estoński CIT czeka rewolucja. Nowe zasady już od 2027 roku” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/rozmowy/rozmowa-o-7/news-polityka-pieniezna-w-2027-roku-co-nas-czeka-zapytamy-o-to-pr,nIdn,1030449",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/finanse/leszczyna-i-piatkowski-w-drodze-do-rpp-zdradzaja-swoje-nastawienie-do-rynkow/ztl39q2",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/koniec-eldorado-na-estonskim-cit-od-2027-roku-zmienia-sie-zasady-gry,1127730.html",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "pern-bije-wlasne-rekordy",
+    "dim": "S",
+    "sec": [],
+    "title": "PERN bije własne rekordy na odcinku pomorskim. Ponad 2,7 mln ton ropy i 37 tankowców w miesiąc",
+    "summary": "Temat zgłoszony przez 3 kanały między 10:24 a 18:35. Inne nagłówki: „„Bądź jak Bill”. 98-latek pobił rekord Guinnessa, wykonując 25 pompek” (RMF24); „2,7 mln ton ropy w miesiąc. PERN pobił nowy rekord” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/ciekawostki-rmf24/news-badz-jak-bill-98-latek-pobil-rekord-guinnessa-wykonujac-25-p,nIdn,1030461",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/2-7-mln-ton-ropy-w-miesiac-pern-pobil-nowy-rekord,1130047.html",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/surowce/ropa/pern-bije-wlasne-rekordy-na-odcinku-pomorskim-ponad-27-mln-ton-ropy-i-37-tankowcow-w-miesiac",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "pomorskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "pomorskie"
+    ]
+   },
+   {
+    "id": "przeszukania-cba-u-osob",
+    "dim": "S",
+    "sec": [],
+    "title": "Przeszukania CBA u osób powiązanych z PZPN, m.in. u Cezarego Kuleszy",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:51 a 15:32. Inne nagłówki: „Agenci CBA przeszukali dom szefa PZPN” (OKO.press); „Agenci CBA w domu prezesa PZPN. Cezary Kulesza wydał oświadczenie” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/agenci-cba-przeszukali-dom-szefa-pzpn",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-przeszukania-cba-u-osob-powiazanych-z-pzpn-min-u-cezarego-ku,nIdn,1030433",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-15/agenci-cba-w-domu-prezesa-pzpn-jest-komunikat/",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "skradzione-bmw-zakopane-w",
+    "dim": "M",
+    "sec": [],
+    "title": "Skradzione BMW zakopane w ziemi. Zaskakujący finał akcji policji",
+    "summary": "Temat zgłoszony przez 3 kanały między 10:38 a 13:32. Inne nagłówki: „Zaskakujący finał kradzieży. Zakopane do góry kołami w ziemi” (Interia Fakty); „Ukradli BMW i zakopali pod ziemią. Policjanci i tak je znaleźli” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-15/policjanci-szukali-skradzionego-bmw-znalezli-je-zakopane-w-ziemi-kolami-do-gory/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/mazowieckie/news-zaskakujacy-final-kradziezy-zakopane-do-gory-kolami-w-ziemi,nId,23588266",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/warszawa/news-ukradli-bmw-i-zakopali-pod-ziemia-policjanci-i-tak-je-znalez,nIdn,1030364",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "putin-zwrocil-sie-do",
+    "dim": "M",
+    "sec": [],
+    "title": "Putin zwrócił się do Europy podczas szczytu G20. Ostrzegł przed wojną handlową",
+    "summary": "Temat zgłoszony przez 2 kanały między 10:46 a 22:19. Inne nagłówki: „Dyplomata ostrzegał Burnhama, wyciekła poufna notka. W tle Trump i Putin” (Interia Fakty); „Putin wykorzystał szczyt G20. Analitycy prześwietlili, co zrobił dyktator” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-putin-wykorzystal-szczyt-g20-analitycy-przeswietlili-co-zrob,nId,23588214",
+      "PL"
+     ],
+     [
+      "Business Insider Polityka",
+      "https://businessinsider.com.pl/polityka/putin-ostrzega-przed-wojna-handlowa-wskazal-kto-zaplaci-cene/0ef6dxh",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "trump-na-zakonczeniu-g20",
+    "dim": "S",
+    "sec": [],
+    "title": "Trump na zakończeniu G20: Nie jestem ani za, ani przeciw Putinowi. Chcę tylko układu",
+    "summary": "Temat zgłoszony przez 2 kanały między 23:52 a 00:48. Inne nagłówki: „Donald Trump: nie jestem pozytywnie ani negatywnie nastawiony do Władimira Putina” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/usa-donald-trump-nie-jestem-pozytywnie-ani-negatywnie-nastawiony-do-wladimira-putina-st9390329?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-trump-na-zakonczeniu-g20-nie-jestem-ani-za-ani-przeciw-putin,nIdn,1030484",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "bateria-sie-rozladowala-2026",
+    "dim": "S",
+    "sec": [],
+    "title": "Bateria się rozładowała? 2026 rok będzie słabszy dla polskiej elektromobilności",
+    "summary": "Temat zgłoszony przez 2 kanały między 13:31 a 22:53. Inne nagłówki: „Nowe oznaczenia na bateriach od lutego. Co będzie pokazywał specjalny kod?” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/bateria-sie-rozladowala-2026-rok-bedzie-slabszy-dla-polskiej-elektromobilnosci,1130319.html",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-nowe-oznaczenia-na-bateriach-od-lutego-co-bedzie-pokazywal-s,nIdn,1030413",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "europa-nie-chce-sie",
+    "dim": "S",
+    "sec": [],
+    "title": "Europa nie chce się żegnać z silnikami spalinowymi. Ważna decyzja w Strasburgu",
+    "summary": "Temat zgłoszony przez 2 kanały między 16:38 a 22:11. Inne nagłówki: „Zakaz stosowania silników spalinowych w lekkich autach: nie tak szybko” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://logistyka.rp.pl/regulacje-ue/art45643201-zakaz-stosowania-silnikow-spalinowych-w-lekkich-autach-nie-tak-szybko",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-europa-nie-chce-sie-zegnac-z-silnikami-spalinowymi-wazna-dec,nIdn,1030444",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "nie-stac-ich-na",
+    "dim": "S",
+    "sec": [],
+    "title": "Nie stać ich na powrót do domu na święta. Polityk wyczarterował dla nich samolot",
+    "summary": "Temat zgłoszony przez 2 kanały między 17:07 a 22:04. Inne nagłówki: „Nie mogli wrócić do domu na święta przez drogie bilety. Polityk wynajął samolot” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/spoleczenstwo/art45643101-nie-stac-ich-na-powrot-do-domu-na-swieta-polityk-wyczarterowal-dla-nich-samolot",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-nie-mogli-wrocic-do-domu-na-swieta-przez-drogie-bilety-polit,nIdn,1030451",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "smiertelny-wypadek-na-nartach",
+    "dim": "S",
+    "sec": [],
+    "title": "Śmiertelny wypadek na nartach w Alpach. Nie żyje 11-letni chłopiec z Polski",
+    "summary": "Temat zgłoszony przez 2 kanały między 18:56 a 21:49. Inne nagłówki: „11-letni Polak zginął w wypadku na nartach we Włoszech” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/wlochy-11-letni-polak-zginal-w-wypadku-na-nartach-na-stoku-val-senales-st9390276?source=rss",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-smiertelny-wypadek-na-nartach-w-alpach-nie-zyje-11-letni-chl,nIdn,1030465",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "tsunami-kokainy-europa-najwiekszym",
+    "dim": "S",
+    "sec": [],
+    "title": "„Tsunami kokainy”. Europa największym rynkiem tego narkotyku na świecie",
+    "summary": "Temat zgłoszony przez 2 kanały między 20:46 a 21:46. Inne nagłówki: „Europa zalewana „tsunami kokainy”. Wyprzedziła USA. „To jest kryzys”” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/przestepczosc/art45642991-europa-zalewana-tsunami-kokainy-wyprzedzila-usa-to-jest-kryzys",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-tsunami-kokainy-europa-najwiekszym-rynkiem-tego-narkotyku-na,nIdn,1030474",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "swieczkowski-grzmial-przed-brama",
+    "dim": "S",
+    "sec": [],
+    "title": "Święczkowski grzmiał przed bramą TK, zwrócił się do sędzi. \"Wynoś się\"",
+    "summary": "Temat zgłoszony przez 2 kanały między 20:37 a 21:24. Inne nagłówki: „Święczkowski grzmiał przed TK. \"Korwin-Piotrowska wynoś się\"” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-15/swieczkowski-grzmial-przed-tk-korwin-piotrowska-wynos-sie/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-swieczkowski-grzmial-przed-brama-tk-zwrocil-sie-do-sedzi-wyn,nId,23588654",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "raport-miedzynarodowy-powrot-jaira",
+    "dim": "P",
+    "sec": [],
+    "title": "\"Raport Międzynarodowy\". Powrót Jaira Lapida na stanowisko szefa izraelskiej dyplomacji to zapowiedź polsko-izraelskich awantur",
+    "summary": "Temat zgłoszony przez 2 kanały między 06:00 a 21:17. Inne nagłówki: „Izrael zapowiada koniec Hamasu. Nowy premier wyznaczył termin” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/newslettery/raport-miedzynarodowy/raport-miedzynarodowy-powrot-jaira-lapida-to-zapowiedz-polsko-izraelskich-awantur/t4x5kel",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/izrael-zapowiada-koniec-hamasu-nowy-premier-wyznaczyl-termin",
+      "PL"
+     ]
+    ],
+    "date": "15.12–16.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   }
+  ]
+ },
+ {
   "date": "2026-12-15",
   "win": "14.12.2026 00:22 – 15.12.2026 00:22 CET",
   "stop": "15 grudnia 2026, 00:22 CET",
