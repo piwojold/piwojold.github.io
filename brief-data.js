@@ -1,5 +1,903 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-17",
+  "win": "16.12.2026 12:54 – 17.12.2026 12:54 CET",
+  "stop": "17 grudnia 2026, 12:54 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 28, i zebrał 396 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 267 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: wojsko i bezpieczeństwo: 10, gospodarka: 6, społeczeństwo: 4, polityka: 2, informacja i cyber: 2, infrastruktura: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 1 kanałów: TVN24."
+  ],
+  "events": [
+   {
+    "id": "ogromne-zloze-wegla-moze",
+    "dim": "M",
+    "sec": [],
+    "title": "Ogromne złoże węgla może utrudnić życie mieszkańcom. Jesteśmy o krok od strategicznej decyzji",
+    "summary": "Temat zgłoszony przez 7 kanałów między 16:42 a 12:04. Inne nagłówki: „UE wprowadza 22. pakiet sankcji na Rosję. Uderza w czuły punkt” (Business Insider Polska); „Bruksela zaostrza kurs wobec Kremla. Przyjęto kolejny pakiet sankcji” (RMF24); „Unia Europejska przyjęła 22. pakiet sankcji wobec Rosji” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 9 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/polityka/rosja-z-kolejnymi-sankcjami-ue-nowe-zasady-dla-sportowcow-i-sektora-finansowego/g457z7e",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-nowy-system-wspomagania-jazdy-wkrotce-na-europejskich-drogac,nIdn,1030722",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/dyplomacja/art45651401-unia-europejska-przyjela-22-pakiet-sankcji-wobec-rosji",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/kolejny-krok-na-drodze-ukrainy-do-unii-europejskiej-jest-potwierdzenie/r8s8l31",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Business Insider Polska, RMF24, Rzeczpospolita, Onet Wiadomości."
+   },
+   {
+    "id": "rada-miasta-krakowa-zdecydowala",
+    "dim": "E",
+    "sec": [],
+    "title": "Rada Miasta Krakowa zdecydowała w sprawie partnerstwa z Lwowem. W tle UPA i jej dowódca",
+    "summary": "Temat zgłoszony przez 5 kanałów między 17:00 a 11:42. Inne nagłówki: „TSUE zdecydował w sprawie darmowych kredytów. Klienci banków będą mieć łatwiej” (Business Insider Polska); „Ważne dla kredytobiorców. TSUE orzekł w sprawie kredytu darmowego” (RMF24); „TSUE zadecydował ws. kredytów. Tysiące Polaków czekało na ten wyrok” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 10 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/prawo/tsue-wyjasnia-zasady-sankcji-kredytu-darmowego-sady-sprawdza-umowy-dokladniej/2gddhzz",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/krakow/news-burzliwa-dyskusja-i-nocne-glosowanie-w-krakowie-jest-decyzja,nIdn,1030682",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/finanse/tsue-zadecydowal-ws-kredytow-tysiace-polakow-czekalo-na-ten-wyrok-7362523228711104a.html",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/strefy-czystego-transportu-w-polskich-miastach-jakim-autem-nie-wjedziesz-do-centrum,1129803.html",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "małopolskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ]
+    ],
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Business Insider Polska, RMF24 Polska, Money.pl, WNP.pl."
+   },
+   {
+    "id": "minister-podal-ceny-paliw",
+    "dim": "E",
+    "sec": [],
+    "title": "Minister podał ceny paliw na piątek. Wiadomości nie są dobre dla kierowców",
+    "summary": "Temat zgłoszony przez 5 kanałów między 10:07 a 12:52. Inne nagłówki: „Cyberatak na Orlen. Możliwe problemy z płatnościami na stacjach paliw” (Rzeczpospolita); „Cybetatak na Orlen. Możliwe problemy z płatnościami” (CyberDefence24); „Nowe ceny paliw w piątek. Tyle maksymalnie zapłacimy na stacjach” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/przestepczosc/art45651921-cyberatak-na-orlen-mozliwe-problemy-z-platnosciami-na-stacjach-paliw",
+      "PL"
+     ],
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cybetatak-na-orlen-mozliwe-problemy-z-platnosciami",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-17/nowe-ceny-paliw-w-piatek-tyle-maksymalnie-zaplacimy-na-stacjach/",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gielda/ceny-ropy-brent-rosna-po-atakach-na-tankowce-polscy-kierowcy-zaplaca-wiecej/4nskjd9",
+      "PL"
+     ]
+    ],
+    "date": "17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, CyberDefence24, Polsat News, Business Insider Polska."
+   },
+   {
+    "id": "pierwszy-wniosek-waldemara-zurka",
+    "dim": "P",
+    "sec": [],
+    "title": "Pierwszy wniosek Waldemara Żurka do Trybunału Konstytucyjnego. Minister ujawnia szczegóły",
+    "summary": "Temat zgłoszony przez 5 kanałów między 16:18 a 12:49. Inne nagłówki: „Kosiniak-Kamysz uderza w reformę PIP. PSL chce zmian” (Business Insider Polska); „Waldemar Żurek zapowiada wniosek do TK. Minister chce zmian w prokuraturze” (Rzeczpospolita); „Waldemar Żurek o zdjęciu Zbigniewa Ziobry z sojusznikiem Trumpa. \"Ciągnie swój do swego\"” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/prawo/wladyslaw-kosiniak-kamysz-przeciwko-uprawnieniom-inspektorow-pip-psl-chce-zmian/r5d30sm",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45650891-waldemar-zurek-zapowiada-wniosek-do-tk-minister-chce-zmian-w-prokuraturze",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/zurek-o-zdjeciu-ziobry-z-czlowiekiem-trumpa-zaslania-sie-autorytetem-papieza/jwps3tl",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-17/rzad-tuska-szykuje-plan-b-chce-przeprowadzic-reformy-mimo-wet-prezydenta/",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: Business Insider Polska, Rzeczpospolita, Onet Wiadomości, Polsat News."
+   },
+   {
+    "id": "karta-rodziny-mundurowej-na",
+    "dim": "P",
+    "sec": [],
+    "title": "Karta Rodziny Mundurowej. Na jakie przywileje będą mogli liczyć funkcjonariusze i ich bliscy?",
+    "summary": "Temat zgłoszony przez 5 kanałów między 18:07 a 12:26. Inne nagłówki: „Prezydent Nawrocki podpisał 12 ustaw, m.in. o Karcie Rodziny Mundurowej” (RMF24 Polska); „Zmiany w KSeF. Karol Nawrocki podpisał ustawę” (Money.pl); „„Zielone światło” dla Karty Rodziny Mundurowej. Prezydent podpisał ustawę” (InfoSecurity24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/zielone-swiatlo-dla-karty-rodziny-mundurowej-prezydent-podpisal-ustawe",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-prezydent-nawrocki-podpisal-12-ustaw-min-o-karcie-rodziny-mu,nIdn,1030651",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/podatki/zmiany-w-ksef-karol-nawrocki-podpisal-ustawe-7362325532891264a.html",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-decyzja-prezydenta-w-sprawie-12-ustaw-wsrod-nich-karta-rodzi,nId,23589235",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "lubuskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "lubuskie"
+    ],
+    "pts": [
+     [
+      51.94,
+      15.51,
+      "Zielon"
+     ]
+    ],
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: InfoSecurity24, RMF24 Polska, Money.pl, Interia Fakty."
+   },
+   {
+    "id": "jerzy-owsiak-rezygnuje-z",
+    "dim": "S",
+    "sec": [],
+    "title": "Jerzy Owsiak rezygnuje z kierowania Wielką Orkiestrą Świątecznej Pomocy",
+    "summary": "Temat zgłoszony przez 5 kanałów między 12:39 a 12:49. Inne nagłówki: „Jerzy Owsiak rezygnuje z kierowania WOŚP” (Rzeczpospolita); „Jerzy Owsiak rezygnuje z kierowania WOŚP. Wydał oświadczenie” (Onet Wiadomości); „Jerzy Owsiak rezygnuje z kierowania WOŚP” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/spoleczenstwo/art45651901-jerzy-owsiak-rezygnuje-z-kierowania-wosp",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/jerzy-owsiak-odchodzi-z-wosp/4vpt2j6",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-jerzy-owsiak-rezygnuje-z-kierowania-wosp,nIdn,1030752",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-jerzy-owsiak-rezygnuje-z-kierowania-wosp,nId,23589605",
+      "PL"
+     ]
+    ],
+    "date": "17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nowe-przywileje-dla-5",
+    "dim": "M",
+    "sec": [],
+    "title": "Nowe przywileje dla 5 polskich lotnisk. Poza listą znalazł się jednak bardzo istotny gracz",
+    "summary": "Temat zgłoszony przez 5 kanałów między 17:02 a 12:47. Inne nagłówki: „Pięć polskich lotnisk zyska nowe przywileje. Katowice poza listą” (Rzeczpospolita); „Awantura na pokładzie samolotu w Katowicach. Pięć kobiet nie poleciało na Teneryfę” (RMF24); „Ukrainki planowały lot na Teneryfę. Służby wyprowadziły je z samolotu” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://logistyka.rp.pl/lotniczy/art45651121-piec-polskich-lotnisk-zyska-nowe-przywileje-katowice-poza-lista",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/slaskie/news-awantura-na-pokladzie-samolotu-w-katowicach-piec-kobiet-nie-,nIdn,1030704",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/logistyka/nowe-przywileje-dla-5-polskich-lotnisk-poza-lista-znalazl-sie-jednak-bardzo-istotny-gracz,1130558.html",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-16/ukrainki-planowaly-lot-na-teneryfe-sluzby-wyprowadzily-kobiety-z-samolotu/",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "śląskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "śląskie"
+    ],
+    "pts": [
+     [
+      50.26,
+      19.02,
+      "Katowic"
+     ]
+    ]
+   },
+   {
+    "id": "to-pierwsza-wizyta-tego",
+    "dim": "M",
+    "sec": [],
+    "title": "To pierwsza wizyta tego statku w Polsce. Gazoport przyspieszył na koniec roku, ale rekordu nie będzie",
+    "summary": "Temat zgłoszony przez 4 kanały między 15:06 a 12:08. Inne nagłówki: „Ukraina będzie mieć nowego ambasadora w Polsce” (Rzeczpospolita); „Ambasador Ukrainy kończy misję w Polsce. Jest oświadczenie” (Interia Fakty); „Ambasador Ukrainy wraca do Kijowa. Bodnar kończy misję dyplomatyczną w Polsce” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/z-cenami-w-polsce-dzieje-sie-cos-niepokojacego-widac-wyrazne-przyspieszenie,1130399.html",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/dyplomacja/art45651071-ukraina-bedzie-miec-nowego-ambasadora-w-polsce",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-ambasador-ukrainy-konczy-misje-w-polsce-jest-oswiadczenie,nId,23589494",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-17/nowy-ambasador-ukrainy-na-horyzoncie-wasyl-bodnar-wraca-do-kijowa/",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "zaskakujacy-sondaz-rodzice-powinni",
+    "dim": "S",
+    "sec": [],
+    "title": "Zaskakujący sondaż: Rodzice powinni decydować ws. szczepień? Polacy zabrali głos",
+    "summary": "Temat zgłoszony przez 4 kanały między 06:59 a 11:58. Inne nagłówki: „Sondaż: Polacy oceniają udział Polski w szczycie G20 jednoznacznie. To sukces” (Rzeczpospolita); „Czy rodzice mogą decydować o szczepieniu dzieci? Polacy zabrali głos” (Polsat News); „Najnowszy sondaż o szczepieniach. Polacy podzieleni w jednej kwestii” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45651351-sondaz-polacy-oceniaja-udzial-polski-w-szczycie-g20-jednoznacznie-to-sukces",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-zaskakujacy-sondaz-rodzice-powinni-decydowac-ws-szczepien-po,nIdn,1030721",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-17/karol-nawrocki-na-szczycie-g20-polacy-ocenili-jak-sie-zachowal/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-najnowszy-sondaz-o-szczepieniach-polacy-podzieleni-w-sprawie,nId,23589333",
+      "PL"
+     ]
+    ],
+    "date": "17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "orlen-ofiara-rosyjskiej-wojny",
+    "dim": "E",
+    "sec": [],
+    "title": "Orlen ofiarą rosyjskiej wojny hybrydowej. Przeprowadzono atak hakerski na serwery spółki",
+    "summary": "Temat zgłoszony przez 4 kanały między 13:00 a 13:40. Inne nagłówki: „Media: Poważny atak hakerski na Orlen” (RMF24); „Poważny atak hakerski na Orlen. Sprawcą niemal na pewno Rosja” (Business Insider Polska); „OSW - Rosyjskie problemy z oceną sytuacji na froncie. 1756 dzień wojny” (ZBiAM). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/atak-hakerski-na-serwery-orlenu-klienci-moga-miec-klopoty,1130942.html",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-media-powazny-atak-hakerski-na-orlen,nIdn,1030750",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/atak-hakerski-na-orlen-rosyjscy-cyberprzestepcy-podejrzani-o-sabotaz/st720dc",
+      "PL"
+     ],
+     [
+      "ZBiAM",
+      "https://zbiam.pl/osw-rosyjskie-problemy-z-ocena-sytuacji-na-froncie-1756-dzien-wojny/",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "coraz-wiekszy-problem-rosji",
+    "dim": "M",
+    "sec": [],
+    "title": "Coraz większy problem Rosji. Ukraina buduje broń, która może zmienić oblicze wojny",
+    "summary": "Temat zgłoszony przez 4 kanały między 13:19 a 12:35. Inne nagłówki: „Francuska influencerka polowała na Wołyniu. Teraz może mieć problemy” (Interia Fakty); „Rozwody w Polsce bez większych zmian. Małżeństw jest jednak coraz mniej” (300gospodarka); „Oni wciąż kupują rosyjski gaz bez większych trudności. Jedno jednak może cieszyć” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/ukrainska-rakieta-poleciala-2000-km-to-zwiastun-wiekszego-problemu-rosji/r2nepbr",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-francuska-influencerka-polowala-na-wolyniu-teraz-moze-miec-p,nId,23589283",
+      "PL"
+     ],
+     [
+      "300gospodarka",
+      "https://300gospodarka.pl/news/748112",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/oni-wciaz-kupuja-rosyjski-gaz-bez-wiekszych-trudnosci-jedno-jednak-moze-cieszyc,1130450.html",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "rekordowa-kara-ue-dla",
+    "dim": "I",
+    "sec": [],
+    "title": "Rekordowa kara UE dla TikToka. Ma zapłacić gigantyczną sumę i wyłączyć jedną z podstawowych funkcji",
+    "summary": "Temat zgłoszony przez 4 kanały między 16:00 a 12:34. Inne nagłówki: „Rekordowa kara dla TikToka. Komisja Europejska nałożyła na platformę grzywnę” (Rzeczpospolita); „Podział rynku i zmowa przetargowa. Gigantyczna kara od UOKiK” (RMF24); „Niemal 63 mln zł kary za greenwashing. UOKiK rozlicza gigantów rynku przesyłek” (Energetyka24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/politico/rekordowa-kara-dla-tiktoka-za-uzalezniajace-funkcje-i-lekcewazenie-ich-wplywu/60ybcgx",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45651641-rekordowa-kara-dla-tiktoka-komisja-europejska-nalozyla-na-platforme-grzywne",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/slaskie/news-podzial-rynku-i-zmowa-przetargowa-gigantyczna-kara-od-uokik,nIdn,1030717",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/gospodarka/spolki/niemal-63-mln-zl-kary-za-greenwashing-uokik-rozlicza-gigantow-rynku-przesylek",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "grupa-kety-sa-41",
+    "dim": "E",
+    "sec": [],
+    "title": "GRUPA KĘTY SA (41/2026) Prognoza wybranych, skonsolidowanych wyników finansowych i operacyjnych na rok 2027",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:04 a 21:28. Inne nagłówki: „Grupa Kęty prognozuje w 2027 roku 700 mln zł zysku netto j.d. i 1.176 mln zł EBITDA (opis)” (PAP Biznes); „Grupa Kęty prognozuje w 2027 roku 700 mln zł zysku netto j.d. i 1.176 mln zł EBITDA” (PAP Biznes); „Grupa Kęty pokazała wyniki. Inwestorzy źle przyjęli te dane” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "PAP Biznes",
+      "https://biznes.pap.pl/wiadomosci/firmy/grupa-kety-sa-412026-prognoza-wybranych-skonsolidowanych-wynikow-finansowych-i",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/przemysl/grupa-kety-pokazala-wyniki-inwestorzy-zle-przyjeli-te-dane,1130551.html",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/gielda/grupa-kety-pokazala-wyniki-reakcja-gieldy-jest-ich-najlpsza-recenzja-7362256277387456a.html",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "najwieksza-polska-kopalnia-ma",
+    "dim": "S",
+    "sec": [],
+    "title": "Największa polska kopalnia ma plan na siebie po zakończeniu wydobycia. Zaleje ją woda",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:23 a 11:55. Inne nagłówki: „Tak wygląda największe rondo na świecie. W środku zmieściły się pałac i hotel” (Rzeczpospolita); „Jedna z największych kopalni złota na świecie będzie jeszcze większa” (WNP.pl); „160 niewybuchów wydobyto z rzeki Orzyszy. Akcja saperów zakończona” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://moto.rp.pl/na-drodze/art45650981-tak-wyglada-najwieksze-rondo-na-swiecie-w-srodku-zmiescily-sie-palac-i-hotel",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/najwieksza-polska-kopalnia-ma-plan-na-siebie-po-zakonczeniu-wydobycia-zaleje-ja-woda,1130525.html",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/olsztyn/news-160-niewybuchow-wydobyto-z-rzeki-orzyszy-akcja-saperow-zakon,nIdn,1030615",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "dunska-policja-odebrala-polakowi",
+    "dim": "M",
+    "sec": [],
+    "title": "Duńska policja odebrała Polakowi siedem reniferów. Zwierzęta jechały w złych warunkach",
+    "summary": "Temat zgłoszony przez 3 kanały między 12:14 a 12:39. Inne nagłówki: „Policja odebrała Polakowi siedem reniferów. Internauci pytają o Rudolfa” (Rzeczpospolita); „Siedem reniferów odebranych Polakowi. Duńska policja szuka ich właściciela” (InfoSecurity24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/swiat/art45651481-policja-odebrala-polakowi-siedem-reniferow-internauci-pytaja-o-rudolfa",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-dunska-policja-odebrala-polakowi-siedem-reniferow-zwierzeta-,nIdn,1030743",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/za-granica/siedem-reniferow-odebranych-polakowi-dunska-policja-szuka-ich-wlasciciela",
+      "PL"
+     ]
+    ],
+    "date": "17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wiemy-kiedy-moze-wrocic",
+    "dim": "M",
+    "sec": [],
+    "title": "Wiemy, kiedy może wrócić śnieżna i mroźna zima. Tak wyglądają prognozy na pięć tygodni",
+    "summary": "Temat zgłoszony przez 3 kanały między 15:17 a 12:31. Inne nagłówki: „Kiedy może ruszyć produkcja Niedźwiedza? Padła nowa data” (Defence24); „Kreml już wie, jak długo potrwa wojna w Ukrainie. Padła konkretna data” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/kiedy-moze-ruszyc-produkcja-niedzwiedza-padla-nowa-data",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/pogoda/tak-wygladaja-prognozy-na-piec-tygodni-wiemy-kiedy-moze-wrocic-mrozna-zima/40wf4fp",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/bezpieczenstwo/kreml-juz-wie-jak-dlugo-potrwa-wojna-w-ukrainie-padla-konkretna-data,1130424.html",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "serbska-fabryka-zniszczona-tuz",
+    "dim": "M",
+    "sec": [],
+    "title": "Serbska fabryka zniszczona tuż przed transportem ładunku. W tle czeski koncern i Ukraina",
+    "summary": "Temat zgłoszony przez 3 kanały między 20:07 a 11:54. Inne nagłówki: „Francuski koncern rozbuduje fabrykę w Polsce. Zakład zatrudnia już tysiąc osób” (Business Insider Polska); „CBZC uderzyło w narkobiznes w Polsce i Czechach. Zatrzymano 9 osób” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/firmy/francuska-firma-inwestuje-w-polsce-w-fabryce-pracuje-juz-1000-osob/ev41650",
+      "PL"
+     ],
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/armia-i-sluzby/policja/cbzc-uderzylo-w-narkobiznes-w-polsce-i-czechach-zatrzymano-9-osob",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/serbska-fabryka-zniszczona-tuz-przed-transportem-ladunku-w-tle-czeski-koncern-i-ukraina",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "google-zaplaci-gigantyczna-kare",
+    "dim": "E",
+    "sec": [],
+    "title": "Google zapłaci gigantyczną karę. Rodzice i szkoły zyskają większą kontrolę nad AI",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:22 a 11:39. Inne nagłówki: „Google zapłaci miliard dolarów kary. Będą też zmiany w wyszukiwarce” (Interia Fakty); „Wietnam wyda miliard dolarów na zakupach w USA. To dopiero początek” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-google-zaplaci-gigantyczna-kare-rodzice-i-szkoly-zyskaja-wie,nIdn,1030737",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-google-zaplaci-miliard-dolarow-kary-beda-tez-zmiany-w-wyszuk,nId,23589311",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/wietnam-wyda-miliard-dolarow-na-zakupach-w-usa-to-dopiero-poczatek",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zamienia-kopalnie-w-centrum",
+    "dim": "S",
+    "sec": [],
+    "title": "Zamienią kopalnię w centrum technologii kosmicznych. Projekt wart 100 mld zł",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:55 a 11:10. Inne nagłówki: „Centrum ESA w Polsce. Jest zgoda na utworzenie ośrodka agencji kosmicznej” (RMF24 Polska); „Andrzej Domański ws. centrum ESA w Polsce. \"Jednogłośne zatwierdzenie\"” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/tech/zamienia-kopalnie-w-centrum-technologii-kosmicznych-projekt-wart-100-mld-zl,1130860.html",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-centrum-esa-w-polsce-jest-zgoda-na-utworzenie-osrodka-agencj,nIdn,1030640",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-16/andrzej-domanski-ws-centrum-esa-w-polsce-jednoglosne-zatwierdzenie/",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nawrocki-po-rozmowie-z",
+    "dim": "M",
+    "sec": [],
+    "title": "Nawrocki po rozmowie z Trumpem. Ujawnił, co dalej z bazą wojsk USA w Polsce",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:25 a 08:22. Inne nagłówki: „Karol Nawrocki o porozumieniu z Tuskiem. Ujawnił też deklarację Trumpa” (Polsat News); „Weto Trumpa w ostatniej chwili. Nie chce ujawniać akt” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-nawrocki-po-rozmowie-z-trumpem-ujawnil-co-dalej-z-baza-wojsk,nIdn,1030699",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-17/karol-nawrocki-o-porozumieniu-z-tuskiem-ujawnil-tez-deklaracje-trumpa/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-weto-trumpa-w-ostatniej-chwili-nie-chce-ujawniac-akt,nId,23589317",
+      "PL"
+     ]
+    ],
+    "date": "17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ukraina-uwolnila-z-rosji",
+    "dim": "M",
+    "sec": [],
+    "title": "Ukraina uwolniła z Rosji kolejnych 502 jeńców. Oglądali to wysłannicy Trumpa",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:27 a 08:02. Inne nagłówki: „„Śmierdzi na kilometr”. Zagraniczne biznesy wysłanników Trumpa pod lupą” (Defence24); „Witkoff i Kushner pod lupą demokratów. \"To wszystko śmierdzi na kilometr\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/smierdzi-na-kilometr-zagraniczne-biznesy-wyslannikow-trumpa-pod-lupa",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-witkoff-i-kushner-pod-lupa-demokratow-to-wszystko-smierdzi-n,nId,23589272",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/ukraina-uwolnila-kolejnych-502-jencow-ogladali-to-wyslannicy-trumpa",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "saab-dostarczy-mobilne-cyfrowe",
+    "dim": "M",
+    "sec": [],
+    "title": "Saab dostarczy mobilne cyfrowe wieże kontroli ruchu lotniczego do Wojska Polskiego",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:49 a 06:00. Inne nagłówki: „Polskie wojsko kupuje mobilne wieże kontroli lotów” (WNP.pl); „Saab i Agencja Uzbrojenia z umową na mobilne wieże kontroli lotów” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "ZBiAM",
+      "https://zbiam.pl/saab-dostarczy-mobilne-cyfrowe-wieze-kontroli-ruchu-lotniczego-do-wojska-polskiego/",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/bezpieczenstwo/polskie-wojsko-kupuje-mobilne-wieze-kontroli-lotow,1130736.html",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/saab-i-agencja-uzbrojenia-z-umowa-na-mobilne-wieze-kontroli-lotow",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "remontowa-shipbuilding-rozpoczela-budowe",
+    "dim": "X",
+    "sec": [],
+    "title": "Remontowa Shipbuilding rozpoczęła budowę Hydrografa dla Marynarki Wojennej",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:15 a 18:37. Inne nagłówki: „Zeszli pod wodę w raju dla nurków. Wielka akcja służb, zaginął marynarz” (Interia Fakty); „Jest SAFE, są pieniądze. Ruszyła wielka inwestycja Marynarki Wojennej” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-dwoch-wojskowych-przepadlo-w-raju-dla-nurkow-sluzby-w-akcji,nId,23589224",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/gospodarka/sa-pieniadze-z-safe-ruszyla-budowa-okretow-dla-marynarki-wojennej-rp-7362322456238272a.html",
+      "PL"
+     ],
+     [
+      "ZBiAM",
+      "https://zbiam.pl/remontowa-shipbuilding-rozpoczela-budowe-hydrografa-dla-marynarki-wojennej/",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "cyberatak-na-giganta-cyberbezpieczenstwa",
+    "dim": "I",
+    "sec": [],
+    "title": "Cyberatak na giganta cyberbezpieczeństwa. Trend Micro potwierdza wyciek danych",
+    "summary": "Temat zgłoszony przez 2 kanały między 14:00 a 11:37. Inne nagłówki: „Wyciek danych z POLREGIO. Możesz już sprawdzić, czy Cię dotyczy” (CyberDefence24); „OMEGA informuje o wycieku danych klientów” (CyberDefence24); „Poważny wyciek danych ubezpieczyciela. Dotyczył polskich klientów” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/cyberatak-na-giganta-cyberbezpieczenstwa-trend-micro-potwierdza-wyciek-danych",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/ubezpieczenia/powazny-wyciek-danych-ubezpieczyciela-dotyczyl-polskich-klientow-7362253739833472a.html",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": true,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "20-tys-miejsc-pracy",
+    "dim": "E",
+    "sec": [],
+    "title": "20 tys. miejsc pracy i start produkcji w 2029 roku. Co dalej z fabryką polskiego elektryka w Jaworznie?",
+    "summary": "Temat zgłoszony przez 2 kanały między 14:20 a 11:23. Inne nagłówki: „Jaworzno to więcej niż fabryka aut elektrycznych. Ekspert o miliardach i 22 tys. miejsc pracy” (Energetyka24); „Zachód zwija produkcję, Polska szykuje fabrykę na 450 tys. aut. Ekspert o przełomie w EMP” (Energetyka24); „Giganci podpisali przełomową umowę. Polska i Tajwan budują centrum produkcji aut elektrycznych” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Energetyka24",
+      "https://energetyka24.com/transport/samochody/20-tys-miejsc-pracy-i-start-produkcji-w-2029-roku-co-dalej-z-fabryka-polskiego-elektryka-w-jaworznie",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-giganci-podpisali-przelomowa-umowe-polska-i-tajwan-buduja-ce,nIdn,1030616",
+      "PL"
+     ]
+    ],
+    "date": "16.12–17.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": true,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-16",
   "win": "15.12.2026 17:18 – 16.12.2026 17:18 CET",
   "stop": "16 grudnia 2026, 17:18 CET",
