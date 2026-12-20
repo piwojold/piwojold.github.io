@@ -1,5 +1,842 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-20",
+  "win": "19.12.2026 12:07 – 20.12.2026 12:07 CET",
+  "stop": "20 grudnia 2026, 12:07 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 28, i zebrał 302 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 216 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: społeczeństwo: 9, wojsko i bezpieczeństwo: 8, polityka: 3, gospodarka: 2, infrastruktura: 2, informacja i cyber: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 1 kanałów: PAP Biznes."
+  ],
+  "events": [
+   {
+    "id": "wolgograd-pozar-w-szpitalu",
+    "dim": "M",
+    "sec": [],
+    "title": "Wołgograd: Pożar w szpitalu wojskowym. Zginęło siedmiu kontraktowych żołnierzy",
+    "summary": "Temat zgłoszony przez 6 kanałów między 12:15 a 11:41. Inne nagłówki: „Emisje z paliw kopalnych rekordowo wysokie. Nowy raport wskazuje winnych” (Rzeczpospolita); „Za wybuchami w Serbii stoją Rosjanie? Wywiad USA wskazuje winnych” (Defence24); „Wybuchy w Serbii pod lupą USA, wskazują winnego. \"Bezprecedensowa skala\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 9 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://klimat.rp.pl/emisje/art45663211-emisje-z-paliw-kopalnych-rekordowo-wysokie-nowy-raport-wskazuje-winnych",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/rosyjscy-zolnierze-zgineli-w-pozarze-szpitala-wojskowego",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-siedmiu-zolnierzy-zginelo-w-pozarze-w-rosji-ogien-pojawil-si,nId,23590666",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-wolgograd-pozar-w-szpitalu-wojskowym-zginelo-siedmiu-kontrak,nIdn,1031066",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, Defence24, Interia Fakty, RMF24."
+   },
+   {
+    "id": "atak-dronow-na-statki",
+    "dim": "M",
+    "sec": [],
+    "title": "Atak dronów na statki u wybrzeży Rumunii. Bukareszt mówi o „nieodpowiedzialnej eskalacji”",
+    "summary": "Temat zgłoszony przez 6 kanałów między 12:45 a 11:53. Inne nagłówki: „Ukraina znowu uderzyła w Most Krymski” (OKO.press); „Wielki atak Ukrainy na Most Krymski. „200 dronów i rakiet”” (Defence24); „Most Krymski pod ostrzałem Ukrainy. Wystrzelono ponad 200 dronów i rakiet” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 8 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/ukraina-znowu-uderzyla-w-most-krymski",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/wielki-atak-ukrainy-na-most-krymski-200-dronow-i-rakiet",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-ukraincy-przypuscili-nocny-atak-media-trafili-zaklad-produku,nId,23590622",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/rosyjskie-wladze-ukraina-ponownie-zaatakowala-most-krymski-st9397265",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: OKO.press, Defence24, Interia Fakty, TVN24."
+   },
+   {
+    "id": "pozar-silowni-w-slupsku",
+    "dim": "M",
+    "sec": [],
+    "title": "Pożar siłowni w Słupsku. Policja podejrzewa podpalenie, właściciel wskazuje sprawcę",
+    "summary": "Temat zgłoszony przez 4 kanały między 14:57 a 11:19. Inne nagłówki: „51-latek został postrzelony, policja szuka napastnika” (TVN24); „51-latek postrzelony w Świnoujściu. Policja szuka napastnika” (Onet Wiadomości); „Strzelał do mężczyzny w centrum Świnoujścia. Policja poszukuje sprawcy” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/szczecin/swinoujscie-postrzelony-mezczyzny-policja-szuka-sprawcy-st9397491",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/szczecin/51-latek-postrzelony-w-swinoujsciu-policja-szuka-napastnika/jknlnpc",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/trojmiasto/news-pozar-silowni-w-slupsku-policja-podejrzewa-podpalenie-wlasci,nIdn,1031074",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-19/bohaterscy-policjanci-z-krakowa-w-prokuraturze-zostali-przesluchani/",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "małopolskie, pomorskie, zachodniopomorskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie",
+     "pomorskie",
+     "zachodniopomorskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ],
+     [
+      54.46,
+      17.03,
+      "Słupsk"
+     ],
+     [
+      53.91,
+      14.25,
+      "Świnoujści"
+     ]
+    ],
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Onet Wiadomości, RMF24, Polsat News."
+   },
+   {
+    "id": "najdrozszy-jarmark-bozonarodzeniowy-w",
+    "dim": "E",
+    "sec": [],
+    "title": "Najdroższy jarmark bożonarodzeniowy w Europie. Ile kosztuje świąteczna magia w Tivoli?",
+    "summary": "Temat zgłoszony przez 4 kanały między 16:54 a 11:36. Inne nagłówki: „Polskie ozdoby świąteczne mają wzięcie. Jesteśmy w europejskiej czołówce” (TVN24); „Polska w czołówce świątecznego eksportu. Jest nowy ranking” (Business Insider Polska); „Polska jest druga w Europie. Eksportuje ozdoby świąteczne za 92 mln euro” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/handel/ozdoby-swiateczne-polska-na-drugim-miejscu-w-europie-st9397497",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/ozdoby-choinkowe-polska-drugim-eksporterem-w-europie/pyzgxnp",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/biznes/art45662951-polska-jest-druga-w-europie-eksportuje-ozdoby-swiateczne-za-92-mln-euro",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/ekonomia/news-najdrozszy-jarmark-bozonarodzeniowy-w-europie-ile-kosztuje-s,nIdn,1030206",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Business Insider Polska, Rzeczpospolita, RMF24."
+   },
+   {
+    "id": "starcia-z-policja-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Starcia z policją na antyrządowym proteście w Izraelu. Netanjahu zapowiada kolejne działania",
+    "summary": "Temat zgłoszony przez 4 kanały między 21:31 a 11:30. Inne nagłówki: „Tysiące przeciwników rządu na ulicach Tel Awiwu. Netanjahu zapowiada dalsze protesty” (Defence24); „Brutalne antyrządowe zamieszki w Tel Awiwie. Ranni policjanci” (Interia Fakty); „Płoną flagi Unii Europejskiej. Francja znów protestuje, tysiące osób na ulicach” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/tysiace-przeciwnikow-rzadu-na-ulicach-tel-awiwu-netanjahu-zapowiada-dalsze-protesty",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/starcia-z-policja-na-protescie-w-izraelu-netanjahu-zapowiada-kolejne-dzialania/jw0tt5n",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-brutalne-antyrzadowe-zamieszki-w-tel-awiwie-ranni-policjanci,nId,23590755",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-plona-flagi-unii-europejskiej-francja-znow-protestuje-tysiac,nIdn,1031088",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: Defence24, Onet Wiadomości, Interia Fakty, RMF24."
+   },
+   {
+    "id": "czy-lampki-choinkowe-moga",
+    "dim": "S",
+    "sec": [],
+    "title": "Czy lampki choinkowe mogą zakłócać sygnał Wi-Fi? Sprawdź, jak uniknąć problemów z internetem podczas świąt",
+    "summary": "Temat zgłoszony przez 4 kanały między 16:35 a 10:43. Inne nagłówki: „Rolnicy uformowali gigantyczną choinkę. Niezwykła instalacja z okazji świat” (Polsat News); „Pacjenci mogą mieć problem z zakupem leków na receptę. Jest awaria” (Business Insider Polska); „Awaria systemu Centrum e-Zdrowia. Nie działają e-recepty” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-20/rolnicy-uformowali-gigantyczna-choinke-niezwykla-instalacja-z-okazji-swiat/",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/ciekawostki-rmf24/news-czy-lampki-choinkowe-moga-zaklocac-sygnal-wi-fi-sprawdz-jak-,nIdn,1030594",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/technologie/nowe-technologie/awaria-e-recept-pacjenci-maja-problemy-z-wykupieniem-lekow/w076lg4",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/awaria-systemu-centrum-e-zdrowia-nie-dzialaja-e-recepty",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "mateusz-morawiecki-o-partii",
+    "dim": "S",
+    "sec": [],
+    "title": "Mateusz Morawiecki o partii Grzegorza Brauna: reprezentuje pewną wrażliwość społeczną",
+    "summary": "Temat zgłoszony przez 3 kanały między 21:01 a 11:04. Inne nagłówki: „Akcja Demokracja: ponad 111 tys. osób domaga się delegalizacji partii Brauna” (OKO.press); „List otwarty do Jerzego Owsiaka. Podpisało się ponad 220 osób” (RMF24); „Organizacje społeczne z listem do Jerzego Owsiaka. \"Nigdy tego nie zapomnimy\"” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/akcja-demokracja-ponad-111-tys-osob-domaga-sie-delegalizacji-partii-brauna",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-zbigniew-holdys-odczytal-sms-a-do-jerzego-owsiaka-to-okropne,nIdn,1031089",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/zbigniew-holdys-wyslal-wiadomosc-do-jerzego-owsiaka-po-jego-decyzji-przeczytal-ja-na-antenie-tvn24-st9397158",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ostatnia-niedziela-handlowa-w",
+    "dim": "S",
+    "sec": [],
+    "title": "Ostatnia niedziela handlowa w cieniu protestu. Pracownicy supermarketów mówią „dosyć”",
+    "summary": "Temat zgłoszony przez 3 kanały między 07:20 a 09:26. Inne nagłówki: „Ostatnia taka niedziela w roku. Pracownicy protestują” (TVN24); „Pracownicy handlu zaczynają protest. Akcja potrwa cztery dni” (Onet Wiadomości); „Czy 20 grudnia to niedziela handlowa? Czy w ten dzień normalnie zrobimy zakupy?” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/handel/niedziela-handlowa-20-grudnia-2026-tego-dnia-sklepy-beda-otwarte-zwiazkowcy-wzywaja-do-protestu-st9397309",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-ostatnia-niedziela-handlowa-w-cieniu-protestu-pracownicy-sup,nIdn,1031101",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/20-grudnia-ostatnia-taka-niedziela-potem-cztery-dni-bez-zakupow/k6hme02",
+      "PL"
+     ]
+    ],
+    "date": "20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "miliony-na-bezpieczenstwo-krakowa",
+    "dim": "M",
+    "sec": [],
+    "title": "Miliony na bezpieczeństwo Krakowa pod znakiem zapytania. Problem z wnioskiem miasta",
+    "summary": "Temat zgłoszony przez 3 kanały między 15:50 a 16:58. Inne nagłówki: „\"Daliście milionom ludzi nadzieję\". Fala oklasków dla policjantów z Krakowa” (Polsat News); „Pierwsze takie obrazki. Fala oklasków dla policjantów z Krakowa” (Interia Fakty); „Bohaterscy policjanci z Krakowa przesłuchani. Nowe informacje po zamachu” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-19/daliscie-milionom-ludzi-nadzieje-fala-oklaskow-dla-policjantow-z-krakowa/",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/krakow/news-miliony-na-bezpieczenstwo-krakowa-pod-znakiem-zapytania-prob,nIdn,1031073",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/krakow/news-bohaterscy-policjanci-z-krakowa-przesluchani-nowe-informacje,nId,23590676",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "małopolskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ]
+    ]
+   },
+   {
+    "id": "rosja-wykorzystuje-jednorazowych-agentow",
+    "dim": "M",
+    "sec": [],
+    "title": "Rosja wykorzystuje \"jednorazowych agentów\". Siemoniak ujawnia skalę dywersji w Polsce",
+    "summary": "Temat zgłoszony przez 3 kanały między 05:53 a 10:50. Inne nagłówki: „Prowokacja Rosji w Polsce? Tomasz Siemoniak dla \"NYT\": służby miały sygnały” (Business Insider Polska); „Wywiad Tomasza Siemoniaka w \"NYT\"” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/rosja-zleca-sabotaz-w-polsce-tomasz-siemoniak-mowi-o-tanich-agentach/jr5kjvk",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/wywiad-tomasza-siemoniaka-w-nyt-minister-o-aktach-sabotazu-rosji-niekonczaca-sie-historia-st9397232",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-20/rosja-wykorzystuje-jednorazowych-agentow-siemoniak-ujawnia-skale-dywersji-w-polsce/",
+      "PL"
+     ]
+    ],
+    "date": "20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "niebezpieczna-wichura-uderzy-w",
+    "dim": "X",
+    "sec": [],
+    "title": "Niebezpieczna wichura uderzy w część Polski. Są żółte i pomarańczowe alerty IMGW",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:57 a 10:21. Inne nagłówki: „W Tatrach szaleje halny. IMGW bije na alarm, pomarańczowe alerty” (Interia Fakty); „Halny w Tatrach nie odpuszcza. TPN ostrzega turystów” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-w-tatrach-szaleje-halny-imgw-bije-na-alarm-pomaranczowe-aler,nId,23590781",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/zakopane/news-halny-w-tatrach-nie-odpuszcza-tpn-ostrzega-turystow,nIdn,1031105",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/pogoda/niebezpieczna-wichura-nad-polska-imgw-wskazal-zagrozone-regiony-mapy/cxtvt1j",
+      "PL"
+     ]
+    ],
+    "date": "20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "koszmarny-wypadek-strazakow-pedzacych",
+    "dim": "S",
+    "sec": [],
+    "title": "Koszmarny wypadek strażaków pędzących do pożaru. Wóz strażacki uderzył w drzewo",
+    "summary": "Temat zgłoszony przez 3 kanały między 20:31 a 09:46. Inne nagłówki: „Jechali do akcji, wóz strażacki uderzył w drzewo. Dramatyczny wypadek” (Interia Fakty); „Dramatyczny wypadek strażaków. \"Na ratunek ruszyło aż 11 zastępów\"” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kujawsko-pomorskie/news-jechali-do-akcji-woz-strazacki-uderzyl-w-drzewo-dramatyczne,nId,23590776",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/news-koszmarny-wypadek-strazakow-pedzacych-do-pozaru-woz-strazack,nIdn,1031096",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/kujawsko-pomorskie/rzeczkowo-strazacy-osp-siemon-jechali-do-pozaru-uderzyli-w-drzewo-sa-ranni-st9397161",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "imgw-wydal-ostrzezenia-przed",
+    "dim": "X",
+    "sec": [],
+    "title": "IMGW wydał ostrzeżenia przed silnym wiatrem i gęstą mgłą. Alert RCB dla południowej Polski",
+    "summary": "Temat zgłoszony przez 3 kanały między 13:15 a 09:18. Inne nagłówki: „Uważajmy na silny wiatr. Ostrzeżenia IMGW” (TVN24); „IMGW ostrzega przed silnym wiatrem. Na drodze doszło do groźnego wypadku” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/prognoza/uwaga-na-silny-wiatr-w-gorach-ostrzezenia-imgw-na-sobote-st9394224",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-imgw-wydal-ostrzezenia-przed-silnym-wiatrem-i-gesta-mgla-ale,nIdn,1031058",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-imgw-ostrzega-przed-silnym-wiatrem-na-drodze-doszlo-do-grozn,nId,23590637",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "otrzymuje-najwyzsza-emeryture-z",
+    "dim": "S",
+    "sec": [],
+    "title": "Otrzymuje najwyższą emeryturę z KRUS. Kwota nie przekracza płacy minimalnej",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:14 a 08:30. Inne nagłówki: „Rekordowa emerytura w Wielkopolsce. Senior otrzymuje prawie 40 tys. zł” (Money.pl); „Gigant AI przekroczył kolejny próg wyceny. Zawrotna kwota” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-najwyzsza-emerytura-wyplacana-przez-krus-kwota-nie-przekracz,nId,23590173",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/finanse/rekordowa-emerytura-w-wielkopolsce-senior-otrzymuje-prawie-40-tys-zl-7363578988718560a.html",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gielda/sztuczna-inteligencja-napedza-anthropic-spolka-dolacza-do-elity/wjt24m9",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "stan-wyjatkowy-nawrocki-powalil",
+    "dim": "P",
+    "sec": [],
+    "title": "\"Stan Wyjątkowy\". Nawrocki powalił Ławrowa wzrokiem. Trump odkłada decyzję w sprawie stałej bazy w Polsce. Kolejny świadek w sprawie fundacji prezydentowej",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:59 a 08:25. Inne nagłówki: „Prezydent broni fundacji żony i odpiera zarzuty. \"Niepoważne\"” (Interia Fakty); „Co naprawdę prezydent USA myśli o Polsce? Dwie twarze Trumpa i Putin w tle” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-prezydent-w-interii-odpiera-zarzuty-o-zalatwianiu-ulaskawien,nId,23590751",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/stan-wyjatkowy-nawrocki-uzalezniony-od-trumpa-powalil-wzrokiem-lawrowa/qcg8b4h",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/donald-trump-obiecuje-stale-bazy-w-polsce-realne-dzialania-usa-sa-inne/7t3t2lr",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "prezydent-kuby-odpowiada-trumpowi",
+    "dim": "P",
+    "sec": [],
+    "title": "Prezydent Kuby odpowiada Trumpowi. Ostrzega przed „piekłem na ziemi” dla najeźdźców",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:14 a 08:24. Inne nagłówki: „Kuba odpowiada na groźby Donalda Trumpa. \"Piekło na ziemi\"” (Onet Wiadomości); „Kuba ostrzega USA. „Piekło na ziemi dla każdego najeźdźcy”” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45662891-prezydent-kuby-odpowiada-trumpowi-ostrzega-przed-pieklem-na-ziemi-dla-najezdzcow",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/kuba-odpowiada-na-grozby-donalda-trumpa-pieklo-na-ziemi/wlh2zj0",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-kuba-ostrzega-usa-pieklo-na-ziemi-dla-kazdego-najezdzcy,nIdn,1031092",
+      "PL"
+     ]
+    ],
+    "date": "20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polacy-przed-historyczna-szansa",
+    "dim": "S",
+    "sec": [],
+    "title": "Polacy przed historyczną szansą. Aluron CMC Warta Zawiercie walczy o mistrzostwo świata",
+    "summary": "Temat zgłoszony przez 2 kanały między 17:45 a 12:03. Inne nagłówki: „Siatkarze Aluronu w finale i przed historyczną szansą” (TVN24); „Zawiercie poznało rywala w finale Klubowych Mistrzostw Świata” (TVN24); „Niezwykły apel Fornala po awansie do finału Klubowych Mistrzostw Świata” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/sport/news-historyczny-dzien-tomasiaka-19-latek-wskoczyl-na-podium-puch,nIdn,1031081",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://eurosport.tvn24.pl/skoki-narciarskie/engelberg/2026/skoki-narciarskie-engelberg-2026.-kacper-tomasiak-trzeci-w-sobotnim-konkursie.-to-pierwsze-podium-w-karierze-skoczka_sto23366204/story.shtml",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "750-metrow-swiatecznej-magii",
+    "dim": "S",
+    "sec": [],
+    "title": "750 metrów świątecznej magii. Największa choinka świata znów rozświetla włoskie Gubbio",
+    "summary": "Temat zgłoszony przez 2 kanały między 08:03 a 09:49. Inne nagłówki: „„Syndrom świątecznej choinki”. Eksperci ostrzegają przed popularną dolegliwością” (RMF24); „Lekarze opisują „syndrom świątecznej choinki”. Objawy łatwo pomylić z przeziębieniem” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/ciekawostki-rmf24/news-750-metrow-swiatecznej-magii-najwieksza-choinka-swiata-znow-,nIdn,1030726",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/spoleczenstwo/art45662921-lekarze-opisuja-syndrom-swiatecznej-choinki-objawy-latwo-pomylic-z-przeziebieniem",
+      "PL"
+     ]
+    ],
+    "date": "20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "duzy-wyciek-danych-finansowych",
+    "dim": "I",
+    "sec": [],
+    "title": "Duży wyciek danych finansowych / księgowych z faktura.pl Dane z kilkunastu lat (!)",
+    "summary": "Temat zgłoszony przez 2 kanały między 12:40 a 15:27. Inne nagłówki: „OLX informuje o wycieku danych. Obejmuje NIP-y” (CyberDefence24); „Poważny wyciek danych z Faktura.pl. Pobrano dokumenty firm z kilkunastu lat” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/powazny-wyciek-danych-z-fakturapl-pobrano-dokumenty-firm-z-kilkunastu-lat",
+      "PL"
+     ],
+     [
+      "Sekurak",
+      "https://sekurak.pl/duzy-wyciek-danych-finansowych-ksiegowych-z-faktura-pl-dane-z-kilkunastu-lat/",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "powrot-artylerii-nadbrzeznej-nowe",
+    "dim": "S",
+    "sec": [],
+    "title": "Powrót artylerii nadbrzeżnej. Nowe haubice nad Bałtykiem",
+    "summary": "Temat zgłoszony przez 2 kanały między 14:00 a 12:00. Inne nagłówki: „Działa ATMOS dla fińskiej artylerii nadbrzeżnej” (ZBiAM). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "ZBiAM",
+      "https://zbiam.pl/dziala-atmos-dla-finskiej-artylerii-nadbrzeznej/",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/powrot-artylerii-nadbrzeznej-nowe-haubice-nad-baltykiem",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nie-kazdy-znajdzie-prace",
+    "dim": "E",
+    "sec": [],
+    "title": "Nie każdy znajdzie pracę w 2027 r. Na tych specjalistów będą polować firmy [LISTA]",
+    "summary": "Temat zgłoszony przez 2 kanały między 11:00 a 11:46. Inne nagłówki: „Banki wchodzą w 2027 rok z rekordowymi zyskami. Ale lista zagrożeń rośnie” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/praca/ai-zmienia-rynek-pracy-te-zawody-beda-na-wage-zlota-w-2027-r/s8npnbt",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/banki/art45660131-banki-wchodza-w-2027-rok-z-rekordowymi-zyskami-ale-lista-zagrozen-rosnie",
+      "PL"
+     ]
+    ],
+    "date": "20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nato-reaguje-zbyt-slabo",
+    "dim": "M",
+    "sec": [],
+    "title": "NATO reaguje zbyt słabo na rosyjskie rakiety i drony? Sondaż: Tak uważa 58,5 proc. badanych",
+    "summary": "Temat zgłoszony przez 2 kanały między 11:13 a 11:33. Inne nagłówki: „Sondaż: Ponad połowa Polaków uważa, że NATO zbyt słabo reaguje na rosyjskie prowokacje” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45663181-nato-reaguje-zbyt-slabo-na-rosyjskie-rakiety-i-drony-sondaz-tak-uwaza-58-5-proc-badanych",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-sondaz-ponad-polowa-polakow-uwaza-ze-nato-zbyt-slabo-reaguje,nIdn,1031112",
+      "PL"
+     ]
+    ],
+    "date": "20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polskie-msz-reaguje-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Polskie MSZ reaguje na incydenty na Morzu Czarnym. \"Stanowczo potępiamy\"",
+    "summary": "Temat zgłoszony przez 2 kanały między 07:19 a 10:36. Inne nagłówki: „Polska potępia Rosję. Chodzi o ataki dronów na Morzu Czarnym” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/polska-potepia-rosje-chodzi-o-ataki-dronow-na-morzu-czarnym",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-polskie-msz-reaguje-na-incydenty-na-morzu-czarnym-stanowczo,nId,23590752",
+      "PL"
+     ]
+    ],
+    "date": "20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "engelberg-przyjazny-polakom-tylko",
+    "dim": "S",
+    "sec": [],
+    "title": "Engelberg przyjazny Polakom. Tylko w jednym miejscu odnieśli więcej sukcesów",
+    "summary": "Temat zgłoszony przez 2 kanały między 06:42 a 10:00. Inne nagłówki: „„Więcej niż zakładał plan”. Producent kluczowego systemu obwieszcza sukces” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/wiecej-niz-zakladal-plan-producent-kluczowego-systemu-obwieszcza-sukces",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://eurosport.tvn24.pl/skoki-narciarskie/engelberg/2026/skocznia-gross-titlis-schanze-wyjatkowo-szczesliwa-dla-bialo-czerwonych-skoki-narciarskie-engelberg-2026_sto23366264/story.shtml",
+      "PL"
+     ]
+    ],
+    "date": "20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "karol-nawrocki-zawetowal-57",
+    "dim": "P",
+    "sec": [],
+    "title": "Karol Nawrocki zawetował 57 ustaw. Polacy wskazali w sondażu, dlaczego to robi",
+    "summary": "Temat zgłoszony przez 2 kanały między 12:12 a 09:57. Inne nagłówki: „Mechanizm załatwiania ułaskawień w KPRP? Karol Nawrocki: To jest niegodne” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45663071-karol-nawrocki-zawetowal-57-ustaw-polacy-wskazali-w-sondazu-dlaczego-to-robi",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-mechanizm-zalatwiania-ulaskawien-w-kprp-karol-nawrocki-to-je,nId,23590629",
+      "PL"
+     ]
+    ],
+    "date": "19.12–20.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-19",
   "win": "18.12.2026 11:59 – 19.12.2026 11:59 CET",
   "stop": "19 grudnia 2026, 11:59 CET",
