@@ -1,5 +1,816 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-22",
+  "win": "21.12.2026 13:57 – 22.12.2026 13:57 CET",
+  "stop": "22 grudnia 2026, 13:57 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 28, i zebrał 378 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 274 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: wojsko i bezpieczeństwo: 8, gospodarka: 8, polityka: 5, społeczeństwo: 2, infrastruktura: 1, informacja i cyber: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 1 kanałów: TVN24."
+  ],
+  "events": [
+   {
+    "id": "zmiany-w-ambasadzie-ukrainy",
+    "dim": "M",
+    "sec": [],
+    "title": "Zmiany w ambasadzie Ukrainy w Polsce. Zełenski podjął decyzję. Nieoficjalne doniesienia mediów",
+    "summary": "Temat zgłoszony przez 6 kanałów między 16:09 a 12:55. Inne nagłówki: „Ukraina zmienia ambasadorów. Wiadomo, kto na placówce w Polsce” (Interia Fakty); „Nieoficjalnie: Ołeksandr Miszczenko ma zostać nowym ambasadorem Ukrainy w Polsce” (Rzeczpospolita); „Nowy ambasador Ukrainy w Polsce. Zełenski zatwierdził kandydaturę” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-ukraina-zmienia-ambasadorow-wiadomo-kto-na-placowce-w-polsce,nId,23591823",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/dyplomacja/art45673791-nieoficjalnie-oleksandr-miszczenko-ma-zostac-nowym-ambasadorem-ukrainy-w-polsce",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-nowy-ambasador-ukrainy-w-polsce-zelenski-zatwierdzil-kandyda,nIdn,1031402",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/zmiany-w-ambasadzie-ukrainy-w-polsce-zelenski-podjal-decyzje-nieoficjalne-doniesienia/ekpb6et",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Interia Fakty, Rzeczpospolita, RMF24, Onet Wiadomości."
+   },
+   {
+    "id": "ulaskawienia-prezydenta-karola-nawrockie",
+    "dim": "P",
+    "sec": [],
+    "title": "Ułaskawienia prezydenta Karola Nawrockiego. Zbigniew Bogucki ujawnił wszystkie nazwiska",
+    "summary": "Temat zgłoszony przez 5 kanałów między 15:29 a 13:38. Inne nagłówki: „Dwa kolejne weta Nawrockiego, w tym dla ustawy sankcyjnej” (OKO.press); „Tusk reaguje na weta Nawrockiego. \"W sposób bezwstydny osłabia państwo\"” (Interia Fakty); „Donald Tusk reaguje na weta prezydenta. \"Nie wystarczy stroić groźnych min\"” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 11 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/dwa-kolejne-weta-nawrockiego-w-tym-dla-ustawy-sankcyjnej",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-komunikat-kancelarii-sejmu-etap-dobiegl-konca-prezydent-ma-s,nId,23591480",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/donald-tusk-reaguje-na-weto-prezydenta-nie-wystarczy-stroic-groznych-min/k2x1fz9",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-ulaskawienia-prezydenta-karola-nawrockiego-zbigniew-bogucki-,nIdn,1031311",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: OKO.press, Interia Fakty, Onet Wiadomości, RMF24 Polska."
+   },
+   {
+    "id": "po-wetach-prezydenta-siec",
+    "dim": "M",
+    "sec": [],
+    "title": "Po wetach prezydenta sieć zalały komentarze. \"Kolejny cios w polskie bezpieczeństwo\"",
+    "summary": "Temat zgłoszony przez 4 kanały między 11:26 a 13:33. Inne nagłówki: „Autorytety Polaków. Tusk, Lewandowski i Nawrocki wyprzedzili Jana Pawła II” (Rzeczpospolita); „Tusk ostro o wecie Nawrockiego: Mogliśmy mieć narzędzie przeciw Rosji” (RMF24); „Donald Tusk o wecie prezydenta: Nie jestem w stanie zrozumieć” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45673531-donald-tusk-o-wecie-prezydenta-nie-jestem-w-stanie-zrozumiec",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-tusk-ostro-o-wecie-nawrockiego-moglismy-miec-narzedzie-przec,nIdn,1031400",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-22/tusk-odpowiada-prezydentowi-po-wetach-w-sposob-bezwstydny/",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/lawina-komentarzy-po-wetach-karola-nawrockiego-wetomat-uruchomiony/t7bxtt6",
+      "PL"
+     ]
+    ],
+    "date": "22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, RMF24, Polsat News, Onet Wiadomości."
+   },
+   {
+    "id": "akcja-cba-w-komendzie",
+    "dim": "M",
+    "sec": [],
+    "title": "Akcja CBA w komendzie w Żarach. Zatrzymano pięcioro funkcjonariuszy pionu kryminalnego",
+    "summary": "Temat zgłoszony przez 4 kanały między 12:39 a 13:31. Inne nagłówki: „Policjanci zatrzymani przez CBA. Trwają czynności w prokuraturze” (Onet Wiadomości); „Akcja CBA w Żarach. Zatrzymano pięciu policjantów” (Interia Fakty); „CBA zatrzymało pięciu policjantów. Chodzi o sprawę korupcyjną” (InfoSecurity24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/akcja-cba-w-policji-w-zarach-piecioro-funkcjonariuszy-zatrzymanych/s3vqxnp",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/lubuskie/news-akcja-cba-w-zarach-zatrzymano-pieciu-policjantow,nId,23591789",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/policja/cba-zatrzymalo-pieciu-policjantow-chodzi-o-sprawe-korupcyjna",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/policja/art45673801-akcja-cba-w-komendzie-w-zarach-zatrzymano-piecioro-funkcjonariuszy-pionu-kryminalnego",
+      "PL"
+     ]
+    ],
+    "date": "22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, Interia Fakty, InfoSecurity24, Rzeczpospolita."
+   },
+   {
+    "id": "szykowali-atak-na-niemiecka",
+    "dim": "M",
+    "sec": [],
+    "title": "Szykowali atak na niemiecką firmę zbrojeniową. „Nie wyklucza się, że zleceniodawcy są z Rosji”",
+    "summary": "Temat zgłoszony przez 4 kanały między 15:03 a 12:26. Inne nagłówki: „Ukraiński atak na lądową trasę z Rosji na Krym. Władze wstrzmują ruch” (Onet Wiadomości); „Potęga militarna Rosji to iluzja? Niemiecki generał o „sile” podtrzymywanej z zewnątrz” (Defence24); „Sikorski z apelem, w tle potencjalny atak Rosji. \"Przestańcie panikować\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/drony-zaatakowaly-most-w-heniczesku-ukraina-uderza-w-trasy-na-krym/nv34rec",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-szykowali-atak-na-niemiecka-firme-zbrojeniowa-nie-wyklucza-s,nIdn,1031393",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/potega-militarna-rosji-to-iluzja-niemiecki-general-o-sile-podtrzymywanej-z-zewnatrz",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-sikorski-z-apelem-w-tle-potencjalny-atak-rosji-przestancie-p,nId,23591377",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, RMF24, Defence24, Interia Fakty."
+   },
+   {
+    "id": "bohaterscy-policjanci-z-krakowa",
+    "dim": "M",
+    "sec": [],
+    "title": "Bohaterscy policjanci z Krakowa odznaczeni medalem. „Mamy już na nich plan”",
+    "summary": "Temat zgłoszony przez 3 kanały między 19:05 a 13:35. Inne nagłówki: „Wielka akcja policji. Rozbito gang, 33 osoby zatrzymane, wśród nich Gruzini” (Interia Fakty); „Pięciu policjantów zatrzymanych przez CBA. Ustalenia RMF FM” (RMF24); „Brawurowa ucieczka z więzienia w Krakowie. Nowy komunikat policji” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/krakow/news-ucieczka-wieznia-w-krakowie-trwa-oblawa,nIdn,1031318",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/krakow/news-ucieczka-z-aresztu-sledczego-w-krakowie-trwa-policyjna-oblaw,nId,23591537",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-21/oblawa-za-wiezniem-w-krakowie-mezczyzna-uciekl-z-aresztu/",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "małopolskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ]
+    ]
+   },
+   {
+    "id": "przed-trybunal-konstytucyjny-przyjechaly",
+    "dim": "P",
+    "sec": [],
+    "title": "Przed Trybunał Konstytucyjny przyjechały ciężarówki z kontenerami. Protestujący mają nowy pomysł",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:54 a 13:46. Inne nagłówki: „Znów gorąco przed TK. Protestujący próbują ustawić kontenery mieszkalne przed bramą” (RMF24); „Trybunał Konstytucyjny zdecyduje o losie Sądu Najwyższego. Oto możliwe scenariusze [WYJAŚNIAMY]” (Business Insider Polska); „Reset Trybunału Konstytucyjnego. Kolejny projekt w Sejmie” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/warszawa/chca-postawic-kontenery-mieszkalne-przed-tk-pomysl-blokuje-miasto/6wzt0tr",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-reset-trybunalu-konstytucyjnego-kolejny-projekt-w-sejmie,nIdn,1031302",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/prawo/zmiany-w-sn-moga-uderzyc-w-wybory-jest-ryzyko-luki-prawnej/ey2n2d2",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "strajku-w-najwiekszej-polskiej",
+    "dim": "S",
+    "sec": [],
+    "title": "Strajku w największej polskiej spółce węglowej jednak nie będzie? Jest wstępne porozumienie płacowe w PGG",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:00 a 18:18. Inne nagłówki: „To będzie największa na świecie morska instalacja do produkcji LNG. Zbudują ją Europejczycy” (WNP.pl); „Jest wstępne porozumienie płacowe w PGG” (PAP Biznes); „Jest porozumienie płacowe w Polskiej Grupie Górniczej” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/strajku-w-najwiekszej-polskiej-spolce-weglowej-nie-bedzie-jest-wstepne-porozumienie-placowe-w-pgg,1132168.html",
+      "PL"
+     ],
+     [
+      "PAP Biznes",
+      "https://biznes.pap.pl/wiadomosci/firmy/jest-wstepne-porozumienie-placowe-w-pgg",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/news-jest-porozumienie-placowe-w-polskiej-grupie-gorniczej,nIdn,1031294",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "uciekl-z-aresztu-podajac",
+    "dim": "X",
+    "sec": [],
+    "title": "Uciekł z aresztu, podając się za budowlańca. Wpadł po kilku godzinach",
+    "summary": "Temat zgłoszony przez 3 kanały między 05:58 a 08:31. Inne nagłówki: „Uciekł z aresztu śledczego w Krakowie. Finał policyjnej obławy” (Interia Fakty); „Złapano więźnia, który uciekł z aresztu w Krakowie” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/uciekl-z-aresztu-podajac-sie-za-budowlanca-wpadl-po-kilku-godzinach",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/krakow/news-uciekl-z-aresztu-sledczego-w-krakowie-final-policyjnej-oblaw,nId,23591576",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/krakow/news-zlapano-wieznia-ktory-uciekl-z-aresztu-w-krakowie,nIdn,1031343",
+      "PL"
+     ]
+    ],
+    "date": "22.12",
+    "region": "małopolskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ]
+    ]
+   },
+   {
+    "id": "polski-przemysl-bije-rekord",
+    "dim": "E",
+    "sec": [],
+    "title": "Polski przemysł bije rekord. Produkcja rośnie najszybciej od czterech lat [HIRSCH O GOSPODARCE]",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:27 a 08:19. Inne nagłówki: „Przemysł ogranicza produkcję. Prąd i gaz są za drogie” (Wysokie Napięcie); „Polski przemysł odetchnie z ulgą? Prawie 3 mld zł na tańszy prąd dla branż energochłonnych” (Energetyka24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/polski-przemysl-bije-rekord-produkcja-rosnie-najszybciej-od-czterech-lat-hirsch-o-gospodarce,1132328.html",
+      "PL"
+     ],
+     [
+      "Wysokie Napięcie",
+      "https://wysokienapiecie.pl/123686-przemysl-ogranicza-produkcje-prad-i-gaz-sa-za-drogie/",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/gospodarka/przemysl/polski-przemysl-odetchnie-z-ulga-prawie-3-mld-zl-na-tanszy-prad-dla-energochlonnych",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "podkarpackie"
+    ],
+    "pts": [
+     [
+      49.78,
+      22.77,
+      "Przemyśl"
+     ]
+    ]
+   },
+   {
+    "id": "o-krok-od-kolejnego",
+    "dim": "P",
+    "sec": [],
+    "title": "O krok od kolejnego ataku na Iran? Netanjahu wydał rozkaz, nowy rząd go anulował",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:18 a 07:53. Inne nagłówki: „Netanjahu zdążył wydać „bezprawny” rozkaz. Nowy rząd zareagował” (RMF24); „Chciał uderzyć na Iran nawet bez USA. Zaskakujące wyznanie Netanjahu” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/o-krok-od-kolejnego-ataku-na-iran-netanjahu-wydal-rozkaz-nowy-rzad-go-anulowal",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-netanjahu-zdazyl-wydac-bezprawny-rozkaz-nowy-rzad-zareagowal,nIdn,1031344",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/bliski-wschod/news-chcial-uderzyc-na-iran-nawet-bez-usa-zaskakujace-wyznanie-ne,nId,23591573",
+      "PL"
+     ]
+    ],
+    "date": "22.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "incydent-bezpieczenstwa-w-krajowej",
+    "dim": "I",
+    "sec": [],
+    "title": "Incydent bezpieczeństwa w Krajowej Izbie Rozliczeniowej (KIR). Wyciek danych osobowych w tym numerów dokumentów tożsamości.",
+    "summary": "Temat zgłoszony przez 2 kanały między 14:08 a 09:48. Inne nagłówki: „Zhakowano Krajową Izbę Rozliczeniową. Wyciekły dane klientów, w tym dowodów osobistych” (CyberDefence24); „IKEA potwierdza wyciek danych polskich klientów” (CyberDefence24); „CyberFolks informuje o kolejnym ataku z użyciem AI. Zagrożone dane klientów” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/hakerzy-wiedza-gdzie-mieszkaja-policjanci-i-sedziowie-powazny-wyciek-danych",
+      "PL"
+     ],
+     [
+      "Sekurak",
+      "https://sekurak.pl/incydent-bezpieczenstwa-w-krajowej-izbie-rozliczeniowej-kir-wyciek-danych-osobowych-w-tym-numerow-dokumentow-tozsamosci/",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polakom-coraz-trudniej-dopiac",
+    "dim": "E",
+    "sec": [],
+    "title": "Polakom coraz trudniej dopiąć domowy budżet? Nowy sondaż daje do myślenia",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:24 a 10:20. Inne nagłówki: „Prawie połowa Polaków wierzy w piekło. Ilu wierzy w Boga? [SONDAŻ]” (RMF24); „Nowy sondaż, zapytano Polaków o wiarę. Autorzy wskazują wyraźny trend” (Interia Fakty); „Polacy tracą wiarę. Najnowszy sondaż CBOS pokazuje wyraźny spadek” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-polacy-traca-wiare-najnowszy-sondaz-cbos-pokazuje-wyrazny-sp,nIdn,1031287",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-nowy-sondaz-zapytano-polakow-o-wiare-autorzy-wskazuja-wyrazn,nId,23591567",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "cyberatak-byl-dobra-nauczka",
+    "dim": "E",
+    "sec": [],
+    "title": "Cyberatak był „dobrą nauczką”? Fąfara przyznaje: nie odzyskaliśmy 100 proc. sprawności",
+    "summary": "Temat zgłoszony przez 2 kanały między 19:30 a 13:37. Inne nagłówki: „Prezes Orlenu: Nie doszliśmy do stuprocentowej sprawności po cyberataku” (RMF24); „Cyberatak, rosyjski ślad i lekcja dla Orlenu. Ekspertka ocenia reakcję spółki” (Energetyka24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-prezes-orlenu-nie-doszlismy-do-stuprocentowej-sprawnosci-po-,nIdn,1031411",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/gospodarka/spolki/cyberatak-rosyjski-slad-i-lekcja-dla-orlenu-ekspertka-ocenia-reakcje-spolki",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zaczelo-sie-od-wpisu",
+    "dim": "S",
+    "sec": [],
+    "title": "Zaczęło się od wpisu, potem zmieniły się mapy. Do sądu trafił pozew przeciwko decyzji Trumpa",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:26 a 13:19. Inne nagłówki: „Tysiąc pacjentów jednego dnia. NFZ chce odzyskać od dentysty 4,2 mln zł. Nowa decyzja sądu” (Rzeczpospolita); „Afera wokół studiów wiceminister zdrowia. Resort chce odzyskać pieniądze” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/ochrona-zdrowia/art45673821-tysiac-pacjentow-jednego-dnia-nfz-chce-odzyskac-od-dentysty-4-2-mln-zl-nowa-decyzja-sadu",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-afera-wokol-studiow-wiceminister-zdrowia-resort-chce-odzyska,nIdn,1031289",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "pg-i-telesystem-group",
+    "dim": "M",
+    "sec": [],
+    "title": "PG i Telesystem Group S.A. nawiązały współpracę na rzecz rozwoju innowacji i kompetencji przyszłości w przemyśle obronnym",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:00 a 13:13. Inne nagłówki: „PGZ otwiera przemysł obronny na polskie firmy. 10 rekomendacji dla współpracy z sektorem prywatnym” (Defence24); „Sikorski w Jordanii: deklaracje o współpracy obronnej i tło syryjskie” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/wiadomosci/sikorski-w-jordanii-deklaracje-o-wspolpracy-obronnej-i-tlo-syryjskie",
+      "PL"
+     ],
+     [
+      "ZBiAM",
+      "https://zbiam.pl/pg-i-telesystem-group-s-a-nawiazaly-wspolprace-na-rzecz-rozwoju-innowacji-i-kompetencji-przyszlosci-w-przemysle-obronnym/",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "podkarpackie"
+    ],
+    "pts": [
+     [
+      49.78,
+      22.77,
+      "Przemyśl"
+     ]
+    ]
+   },
+   {
+    "id": "niedoszla-gigafabryka-baterii-dostanie",
+    "dim": "E",
+    "sec": [],
+    "title": "Niedoszła gigafabryka baterii dostanie nowe życie. Lyten szykuje wielką inwestycję",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:36 a 13:05. Inne nagłówki: „Ten kraj stawia na złoto. Miliardowe inwestycje” (Business Insider Polska); „Jedno z największych lotnisk w Polsce szykuje inwestycje za miliard złotych” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/ten-kraj-rozwija-sie-dzieki-zyle-zlota-30-proc-wiecej-do-2030-r/0kd2z05",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/przemysl/niedoszla-gigafabryka-baterii-dostanie-nowe-zycie-lyten-szykuje-wielka-inwestycje,1132113.html",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "w-listopadzie-polska-sprzedala",
+    "dim": "E",
+    "sec": [],
+    "title": "W listopadzie Polska sprzedała uprawnienia do emisji CO2 za 1,46 miliarda złotych",
+    "summary": "Temat zgłoszony przez 2 kanały między 19:31 a 10:39. Inne nagłówki: „Poczta Polska przejmie Orlen Paczkę. Jest umowa sprzedaży” (RMF24); „Chiny sprzedają Rosji swoje auta na potęgę i zarabiają miliardy dolarów” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-poczta-polska-przejmie-orlen-paczke-jest-umowa-sprzedazy,nIdn,1031382",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/przemysl/chiny-sprzedaja-rosji-swoje-auta-na-potege-i-zarabiaja-miliardy-dolarow,1132220.html",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zacheta-dla-putina-byly",
+    "dim": "M",
+    "sec": [],
+    "title": "\"Zachęta dla Putina\". Były szef brytyjskiego wywiadu uderza w Trumpa i jego negocjatorów",
+    "summary": "Temat zgłoszony przez 2 kanały między 21:26 a 09:37. Inne nagłówki: „Szef rosyjskiego wywiadu: NATO nie utrzyma wschodniej flanki bez wsparcia USA” (Defence24); „Szef wywiadu Rosji ostro, NATO \"nie ma szans\". Mówił o wschodniej flance” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-szef-wywiadu-rosji-ostro-nato-nie-ma-szans-mowil-o-wschodnie,nId,23591551",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/szef-rosyjskiego-wywiadu-nato-nie-utrzyma-wschodniej-flanki-bez-wsparcia-usa",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wiek-emerytalny-w-gore",
+    "dim": "P",
+    "sec": [],
+    "title": "Wiek emerytalny w górę, ograniczenie 13. emerytury. Rząd dostał wytyczne",
+    "summary": "Temat zgłoszony przez 2 kanały między 10:31 a 14:24. Inne nagłówki: „Emerytury pod presją. Nowe wytyczne dla rządu” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/wiek-emerytalny-w-gore-ograniczenie-13-emerytury-rzad-dostal-wytyczne,1132084.html",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/praca/emerytury/zmiany-w-13-i-14-emeryturze-nowe-wytyczne-dla-rzadu/tkrfzvm",
+      "PL"
+     ]
+    ],
+    "date": "22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "program-cpn-przedluzony-wiceminister",
+    "dim": "E",
+    "sec": [],
+    "title": "Program CPN przedłużony? Wiceminister energii: Chociażby do Trzech Króli",
+    "summary": "Temat zgłoszony przez 2 kanały między 07:00 a 13:49. Inne nagłówki: „Czy rząd przedłuży pakiet CPN? Możliwe wersje programu” (Energetyka24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Energetyka24",
+      "https://energetyka24.com/surowce/ropa/czy-rzad-przedluzy-pakiet-cpn-mozliwe-wersje-programu",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/rozmowy/rozmowa-o-7/news-program-cpn-przedluzony-wiceminister-energii-chociazby-do-tr,nIdn,1031268",
+      "PL"
+     ]
+    ],
+    "date": "22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "most-pontonowy-wymknal-sie",
+    "dim": "E",
+    "sec": [],
+    "title": "Most pontonowy wymknął się podatkowi. NSA rozstrzygnął spór o podatek od nieruchomości",
+    "summary": "Temat zgłoszony przez 2 kanały między 12:05 a 13:29. Inne nagłówki: „Czy sąd pracy mógłby rozstrzygnąć spór o sędziów TK? Tak, ale tylko częściowo” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/sady-i-trybunaly/art44150301-czy-sad-pracy-moglby-rozstrzygnac-spor-o-sedziow-tk-tak-ale-tylko-czesciowo",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://pro.rp.pl/podatek-od-nieruchomosci-podatki-lokalne/art45668551-most-pontonowy-wymknal-sie-podatkowi-nsa-rozstrzygnal-spor-o-podatek-od-nieruchomosci",
+      "PL"
+     ]
+    ],
+    "date": "22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nerwowo-wokol-prezydenta-nawrockiego",
+    "dim": "P",
+    "sec": [],
+    "title": "Nerwowo wokół prezydenta Nawrockiego. Rzecznik rządu komentuje doniesienia o ułaskawieniach",
+    "summary": "Temat zgłoszony przez 2 kanały między 11:55 a 13:27. Inne nagłówki: „\"Pan prezydent raczy zmyślać\". Sikorski reaguje na słowa Nawrockiego” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-pan-prezydent-raczy-zmyslac-sikorski-reaguje-na-slowa-nawroc,nId,23591846",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-nerwowo-wokol-prezydenta-nawrockiego-rzecznik-rzadu-komentuj,nIdn,1031395",
+      "PL"
+     ]
+    ],
+    "date": "22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nowe-ceny-maksymalne-paliw",
+    "dim": "E",
+    "sec": [],
+    "title": "Nowe ceny maksymalne paliw. Tyle kierowcy zapłacą dzień przed Wigilią",
+    "summary": "Temat zgłoszony przez 2 kanały między 12:47 a 13:27. Inne nagłówki: „Za ile tankowanie przed świętami? Są nowe ceny paliw” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/ekonomia/news-za-ile-tankowanie-przed-swietami-sa-nowe-ceny-paliw,nIdn,1031407",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/ceny-paliw-na-swieta-rosna-ministerstwo-energii-wprowadza-nowe-limity/v7bjfrk",
+      "PL"
+     ]
+    ],
+    "date": "22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "krym-bez-pradu-i",
+    "dim": "M",
+    "sec": [],
+    "title": "Krym bez prądu i odcięty od Rosji. Kolejny blackout na Półwyspie",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:46 a 13:10. Inne nagłówki: „Ukraińcy trafili w kolejny most na Krym” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/ukraincy-trafili-w-kolejny-most-na-krym",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/energetyka/elektroenergetyka/krym-bez-pradu-i-odciety-od-rosji-kolejny-blackout-na-polwyspie",
+      "PL"
+     ]
+    ],
+    "date": "21.12–22.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-21",
   "win": "20.12.2026 14:30 – 21.12.2026 14:30 CET",
   "stop": "21 grudnia 2026, 14:30 CET",
