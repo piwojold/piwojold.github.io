@@ -1,5 +1,891 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-24",
+  "win": "23.12.2026 13:46 – 24.12.2026 13:46 CET",
+  "stop": "24 grudnia 2026, 13:46 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 29, i zebrał 415 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 269 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: wojsko i bezpieczeństwo: 10, społeczeństwo: 7, polityka: 3, gospodarka: 3, informacja i cyber: 2. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie."
+  ],
+  "events": [
+   {
+    "id": "cyberatak-na-szwajcarski-koncern",
+    "dim": "I",
+    "sec": [],
+    "title": "Cyberatak na szwajcarski koncern energetyczny. Wykradziono także dane wrażliwe polskich pracowników",
+    "summary": "Temat zgłoszony przez 6 kanałów między 13:55 a 10:06. Inne nagłówki: „Wyciekły dane klientów restauracji. Oszuści żądają pieniędzy” (TVN24); „Wyciekły dane pacjentów Mazowieckiego Szpitala Wojewódzkiego. Wykradziono zapisy rozmów” (CyberDefence24); „Tauron informuje klientów o incydencie / wycieku” (Sekurak). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 10 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/tech/wyciek-danych-1-6-mln-klientow-w-finlandii-i-estonii-platforma-tableonline-ostrzega-przed-oszustwami-st9404041",
+      "PL"
+     ],
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/wyciek-danych-klientow-pysznepl-mogl-objac-adresy-dostaw",
+      "PL"
+     ],
+     [
+      "Sekurak",
+      "https://sekurak.pl/pyszne-pl-informuje-o-incydencie-bezpieczenstwa-wycieku/",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-cyberatak-na-axpo-wyciekly-dane-pracownikow-i-kontrahentow-z,nIdn,1031590",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, CyberDefence24, Sekurak, RMF24 Polska."
+   },
+   {
+    "id": "tragedia-w-krzczonowie-ojciec",
+    "dim": "S",
+    "sec": [],
+    "title": "Tragedia w Krzczonowie. Ojciec i dwoje dzieci zginęli na drodze. Wraca postulat zabójstwa drogowego",
+    "summary": "Temat zgłoszony przez 5 kanałów między 15:27 a 13:27. Inne nagłówki: „Tragiczny wypadek w Małopolsce. Jest decyzja sądu ws. kierowcy. Nowe ustalenia” (Polsat News); „Tragedia w Krzczonowie. Jest decyzja sądu w sprawie 22-letniego kierowcy” (Rzeczpospolita); „Tragiczny wypadek autokaru na Węgrzech. Jest decyzja w sprawie kierowcy” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 18 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-23/tragedia-w-krzczonowie-wiemy-jak-tlumaczyl-sie-22-letni-kierowca/",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/prawo-karne/art45681511-tragedia-w-krzczonowie-ojciec-i-dwoje-dzieci-zgineli-na-drodze-wraca-postulat-zabojstwa-drogowego",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/krakow/sad-podjal-decyzje-w-sprawie-sprawcy-wypadku-z-krzczonowa/b6ljs3t",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/malopolskie/news-tragedia-w-krzczonowie-zginela-rodzina-na-jaw-wychodza-nowe,nId,23592385",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Polsat News, Rzeczpospolita, Onet Wiadomości, Interia Fakty."
+   },
+   {
+    "id": "wolodymyr-zelenski-ujawnil-o",
+    "dim": "M",
+    "sec": [],
+    "title": "Wołodymyr Zełenski ujawnił, o czym rozmawiał z Donaldem Trumpem. Padła deklaracja ws. Patriotów",
+    "summary": "Temat zgłoszony przez 5 kanałów między 16:01 a 12:20. Inne nagłówki: „Kreml odpowiada na propozycję Wołodymyra Zełenskiego. Jasne stanowisko” (Onet Wiadomości); „Trwa rozejm, Zełenski wysuwa propozycję. \"Jeszcze lepiej byłoby...\"” (TVN24); „Bożonarodzeniowy rozejm rozpoczęty. Zełenski podziękował Trumpowi” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/rozpoczal-sie-rozejm-w-ukrainie-wolodymyr-zelenski-dziekuje-donaldowi-trumpowi/ypglhjn",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/ukraina-trwa-rozejm-swiateczny-wolodymyr-zelenski-z-podziekowaniami-dla-usa-st9404084",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-brutalny-atak-rosji-donald-tusk-zabral-glos-odpowiedzial-mu,nId,23592452",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45681411-wolodymyr-zelenski-ujawnil-o-czym-rozmawial-z-donaldem-trumpem-padla-deklaracja-ws-patriotow",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, TVN24, Interia Fakty, Rzeczpospolita."
+   },
+   {
+    "id": "rosyjski-su-24mr-przechwycony",
+    "dim": "M",
+    "sec": [],
+    "title": "Rosyjski Su-24MR przechwycony około 70 km od Koszalina. \"Zagrażał lotnictwu cywilnemu\"",
+    "summary": "Temat zgłoszony przez 5 kanałów między 16:57 a 19:26. Inne nagłówki: „Rosyjski Su-24MR przechwycony przez polskie myśliwce. „Zagrażał lotnictwu cywilnemu”” (Defence24); „Polskie myśliwce przechwyciły rosyjski samolot. \"Zagrażał lotnictwu cywilnemu\"” (TVN24); „Rosyjski samolot przechwycony nad Bałtykiem, na północ od Koszalina” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-23/rosyjski-su-24mr-przechwycony-okolo-70-km-od-koszalina-zagrazal-lotnictwu-cywilnemu/",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/rosyjski-an-124-dostarcza-mysliwce-do-afryki-jest-zdjecie",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/polskie-mysliwce-przechwycily-rosyjski-samolot-byl-70-kilometrow-od-koszalina-st9403354",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-rosyjski-samolot-przechwycony-nad-baltykiem-na-polnoc-od-kos,nIdn,1031596",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "zachodniopomorskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "zachodniopomorskie"
+    ],
+    "pts": [
+     [
+      54.19,
+      16.17,
+      "Koszalin"
+     ]
+    ],
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: Polsat News, Defence24, TVN24, RMF24."
+   },
+   {
+    "id": "zawieszenie-broni-na-ukrainie",
+    "dim": "M",
+    "sec": [],
+    "title": "Zawieszenie broni na Ukrainie. Wspólny apel europejskich przywódców, Tusk wśród sygnatariuszy",
+    "summary": "Temat zgłoszony przez 5 kanałów między 21:46 a 11:47. Inne nagłówki: „Zawieszenie broni w Ukrainie. Zełenski: Jesteśmy gotowi zakończyć wojnę” (RMF24); „Zełenski kilka godzin przed kolejnym atakiem Rosji na Ukrainę ostrzegł Trumpa” (OKO.press); „Armenia wymyka się Rosji. Kreml straszy losem Ukrainy” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-zawieszenie-broni-w-ukrainie-zelenski-jestesmy-gotowi-zakonc,nIdn,1031636",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45681581-zawieszenie-broni-na-ukrainie-wspolny-apel-europejskich-przywodcow-tusk-wsrod-sygnatariuszy",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/zelenski-kilka-godzin-przed-atakiem-na-ukraine-ostrzegl-trumpa",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-armenia-wymyka-sie-rosji-kreml-straszy-losem-ukrainy,nId,23592506",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: RMF24, Rzeczpospolita, OKO.press, Interia Fakty."
+   },
+   {
+    "id": "europa-popiera-plan-trumpa",
+    "dim": "M",
+    "sec": [],
+    "title": "Europa popiera plan Trumpa i idzie o krok dalej. Apel o rozejm w Ukrainie do 8 stycznia",
+    "summary": "Temat zgłoszony przez 4 kanały między 21:23 a 12:11. Inne nagłówki: „Rosja oskarża Kijów o złamanie rozejmu. Analitycy z Ukrainy wskazują” (Interia Fakty); „Rozejm w Ukrainie pod nadzorem USA. Uruchomiono specjalne mechanizmy” (Onet Wiadomości); „Rozejm w Ukrainie w cieniu gróźb. \"Wojska odpowiedzą\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-rozejm-w-ukrainie-w-cieniu-grozb-wojska-odpowiedza,nId,23592515",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/rozejm-rosji-z-ukraina-pod-nadzorem-usa-uruchomiono-mechanizmy/lvemmt1",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-ukraina-odpowiedziala-rosji-poteznym-atakiem-tuz-przed-zawie,nIdn,1031613",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/musk-oskarzany-o-blokowanie-internetu-na-ukrainie-spacex-ujawnia-szczegoly-kontraktu",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "szesc-osob-rannych-po",
+    "dim": "S",
+    "sec": [],
+    "title": "Sześć osób rannych po wypadku w Gdańsku. Jeden z kierowców pod wpływem alkoholu i narkotyków",
+    "summary": "Temat zgłoszony przez 4 kanały między 20:58 a 09:32. Inne nagłówki: „Czołowe zderzenie \"malucha\" z ciągnikiem. Zginął 18-latek” (TVN24); „Europejska motoryzacja po zderzeniu czołowym. Chiny i cła zatopiły akcje producentów aut” (Bankier.pl); „Czołowe zderzenie w Gdańsku. Pijany kierowca BMW nie miał prawa jazdy” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/trojmiasto/szesc-osob-rannych-po-wypadku-w-gdansku-jeden-z-kierowcow-pod-wplywem-alkoholu-i-narkotykow-st9403445",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/europejska-motoryzacja-po-zderzeniu-czolowym-chiny-i-cla-zatopily-akcje-producentow-aut-9243823.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/pomorskie/news-czolowe-zderzenie-w-gdansku-pijany-kierowca-bmw-nie-mial-pra,nId,23592513",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/trojmiasto/news-dzieci-wsrod-rannych-po-wypadku-w-gdansku-kierowca-po-alkoho,nIdn,1031608",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "pomorskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "pomorskie"
+    ],
+    "pts": [
+     [
+      54.35,
+      18.65,
+      "Gdańsk"
+     ]
+    ]
+   },
+   {
+    "id": "cos-wisi-w-powietrzu",
+    "dim": "S",
+    "sec": [],
+    "title": "Coś wisi w powietrzu. Obserwatorzy obawiają się interwencji USA na Kubie. Trump może liczyć na historyczny triumf",
+    "summary": "Temat zgłoszony przez 4 kanały między 06:57 a 12:02. Inne nagłówki: „USA szykują interwencję na Kubie? Marines płyną do Guantanamo” (Bankier.pl); „Trump rozważa interwencję na Kubie. Media: Na stole zamachy i „strzał ostrzegawczy”” (Rzeczpospolita); „Zamachy na przywódców albo „strzał ostrzegawczy”. Trump decyduje, co zrobić w sprawie Kuby” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/rosnie-ryzyko-interwencji-usa-na-kubie-trump-moze-sobie-strzeilc-w-stope/me90v2w",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/usa-szykuja-interwencje-na-kubie-marines-plyna-do-guantanamo-9243900.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/dyplomacja/art45681341-trump-rozwaza-interwencje-na-kubie-media-na-stole-zamachy-i-strzal-ostrzegawczy",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-zamachy-na-przywodcow-albo-strzal-ostrzegawczy-trump-decyduj,nIdn,1031619",
+      "PL"
+     ]
+    ],
+    "date": "24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "plona-haldy-elektrosmieci-dym",
+    "dim": "S",
+    "sec": [],
+    "title": "Płoną hałdy elektrośmieci, „dym ścieli się nisko”. Pilny apel do mieszkańców Wschowy",
+    "summary": "Temat zgłoszony przez 4 kanały między 09:02 a 11:12. Inne nagłówki: „Płoną hałdy elektrośmieci. Dym zagraża mieszkańcom, pilny apel” (Interia Fakty); „Duży pożar w Lubuskiem. Płoną hałdy elektrośmieci. Dym zagraża mieszkańcom” (Polsat News); „Hałdy elektrośmieci w ogniu. Ciemna chmura nad miastem. Strażacy apelują” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/lubuskie/news-plona-haldy-elektrosmieci-dym-zagraza-mieszkancom-pilny-apel,nId,23592582",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-24/duzy-pozar-w-lubuskiem-plona-haldy-elektrosmieci-dym-zagraza-mieszkancom/",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/lubuskie/wschowa-wybuchajace-baterie-i-wielki-pozar-elektrosmieci-strazacy-ostrzegaja-mieszkancow-st9404025",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/news-plona-haldy-elektrosmieci-dym-scieli-sie-nisko-pilny-apel-do,nIdn,1031626",
+      "PL"
+     ]
+    ],
+    "date": "24.12",
+    "region": "lubuskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "lubuskie"
+    ]
+   },
+   {
+    "id": "wladyslaw-kosiniak-kamysz-stawia",
+    "dim": "M",
+    "sec": [],
+    "title": "Władysław Kosiniak-Kamysz stawia ultimatum w sprawie TK. „Dopóki nie będzie resetu...”",
+    "summary": "Temat zgłoszony przez 4 kanały między 13:50 a 08:53. Inne nagłówki: „Szef BBN chce odtajnienia posiedzenia rządu. Chodzi o bazę wojsk USA w Polsce” (Rzeczpospolita); „Szef BBN zwrócił się \"o bezzwłoczne przekazanie zapisu posiedzenia\" rządu” (TVN24); „Ostro na posiedzeniu rządu. Sikorski starł się z Kosiniakiem-Kamyszem” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45681451-szef-bbn-chce-odtajnienia-posiedzenia-rzadu-chodzi-o-baze-wojsk-usa-w-polsce",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/szef-bbn-zwrocil-sie-do-premiera-o-odtajnienie-czesci-posiedzenia-rzadu-dotyczacego-amerykanskiej-bazy-w-polsce-st9403497",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/ostro-na-posiedzeniu-rzadu-sikorski-staral-sie-z-kosiniakiem",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-wladyslaw-kosiniak-kamysz-stawia-ultimatum-w-sprawie-tk-dopo,nIdn,1031562",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "marek-siwiec-wzruszony-protestem",
+    "dim": "M",
+    "sec": [],
+    "title": "Marek Siwiec \"wzruszony\" protestem przed Trybunałem Konstytucyjnym. \"Trzeba pomidory zasadzić\"",
+    "summary": "Temat zgłoszony przez 4 kanały między 14:43 a 20:37. Inne nagłówki: „Eskalacja pod Trybunałem Konstytucyjnym. Szarpanina z policją” (OKO.press); „Gorąco przed Trybunałem Konstytucyjnym. Odjechała ciężarówka z kontenerami” (Interia Fakty); „Walka o kontenery przed Trybunałem. Jest stanowisko władz miasta” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/marek-siwiec-skomentowal-protest-przed-trybunalem-konstytucyjnym-mowil-o-bakiewiczu-st9403392",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/eskalacja-pod-trybunalem-konstytucyjnym-szarpanina-z-policja",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-goraco-przed-trybunalem-konstytucyjnym-odjechala-ciezarowka,nId,23592396",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-23/walka-o-kontenery-przed-trybunalem-jest-stanowisko-wladz-miasta/",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wszystko-czego-chcemy-na",
+    "dim": "P",
+    "sec": [],
+    "title": "„Wszystko, czego chcemy na święta, to mówić po polsku”. Ambasada USA publikuje życzenia",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:52 a 12:29. Inne nagłówki: „\"Trochę po polsku, proszę\". Świąteczne życzenia ambasady USA” (TVN24); „\"Polska to nasz wspólny dom\". Premier złożył świąteczne życzenia” (TVN24); „Świąteczne życzenia Donalda Tuska. \"Pamiętajmy o tych, którzy czuwają\"” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/premier-donald-tusk-zlozyl-zyczenia-z-okazji-swiat-bozego-narodzenia-st9403500",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-23/jaroslaw-kaczynski-zlozyl-polakom-zyczenia-mowil-o-wielkiej-pozytywnej-zmianie/",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-wszystko-czego-chcemy-na-swieta-to-mowic-po-polsku-ambasada-,nIdn,1031617",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "rekordowe-zniwa-fiskusa-zyski",
+    "dim": "E",
+    "sec": [],
+    "title": "Rekordowe żniwa fiskusa. Zyski banków spadają o 15 proc., a budżet rośnie o ponad 37 mld złotych",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:01 a 12:00. Inne nagłówki: „281,2 mld zł deficytu i rekordowe wydatki. Budżet na 2027 r. z podpisem prezydenta” (Bankier.pl); „Prezydent Nawrocki podpisał ustawę budżetową na 2027 rok” (RMF24); „Ustawa budżetowa na 2027 rok. Jest decyzja prezydenta” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/2812-mld-zl-deficytu-i-rekordowe-wydatki-budzet-na-2027-r-z-podpisem-prezydenta-9243804.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-prezydent-nawrocki-podpisal-ustawe-budzetowa-na-2027-rok,nIdn,1031594",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-23/ustawa-budzetowa-na-2027-rok-jest-decyzja-prezydenta/",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "putin-chce-decydowac-o",
+    "dim": "P",
+    "sec": [],
+    "title": "Putin chce decydować o bezpieczeństwie Polski? Premier Estonii ostrzega ws. negocjacji",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:27 a 11:40. Inne nagłówki: „Władimir Putin spotkał się z tajemniczymi gośćmi. Tak Kreml chce uniknąć sankcji” (Onet Wiadomości); „Kreml nie chce Europy przy stole negocjacyjnym. Pieskow wskazał powód” (Defence24); „Pałac pilnie zwraca się do premiera. Prezydent chce odtajnienia obrad” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/wladimir-putin-odbyl-przedswiateczne-spotkanie-tozsamosc-gosci-ukryto/ygrge2q",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/putin-chce-decydowac-o-bezpieczenstwie-polski-premier-estonii-ostrzega-ws-negocjacji",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-palac-pilnie-zwraca-sie-do-premiera-prezydent-chce-odtajnien,nId,23592477",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zgrzyt-w-rzadzie-o",
+    "dim": "P",
+    "sec": [],
+    "title": "Zgrzyt w rządzie o amerykańską bazę w Polsce? Sikorski starł się z szefem MON",
+    "summary": "Temat zgłoszony przez 3 kanały między 15:31 a 10:00. Inne nagłówki: „Amerykańskie wojska w Polsce. Gdzie stacjonują i ilu ich jest?” (Defence24); „Co z amerykańską bazą w Polsce? Szef BBN-u pisze do premiera” (RMF24); „Amerykańska baza w Polsce pod znakiem zapytania? „Ministrowie się pokłócili”” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/amerykanska-baza-w-polsce-pod-znakiem-zapytania-ministrowie-sie-poklocili",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-co-z-amerykanska-baza-w-polsce-szef-bbn-u-pisze-do-premiera,nIdn,1031599",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/zgrzyt-w-rzadzie-o-amerykanska-baze-w-polsce-sikorski-starl-sie-z-szefem-mon-9243758.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "prawie-cwierc-miliona-euro",
+    "dim": "S",
+    "sec": [],
+    "title": "Prawie ćwierć miliona euro za świąteczne przyjęcie. Tak bawili się ludzie Orbana",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:15 a 13:00. Inne nagłówki: „Francuzi z nowym klientem na uzbrojenie? Umowa na kilkaset milionów euro” (Defence24); „Prawie milion mieszkańców Kijowa bez prądu. W tle świąteczny \"rozejm\"” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/francuzi-z-nowym-klientem-na-uzbrojenie-umowa-na-kilkaset-milionow-euro",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-prawie-cwierc-miliona-euro-za-swiateczne-przyjecie-tak-bawil,nIdn,1031621",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/prawie-milion-mieszkancow-kijowa-bez-pradu-w-tle-swiateczny-rozejm-9243810.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "rynek-chipow-sie-zalamuje",
+    "dim": "M",
+    "sec": [],
+    "title": "„Rynek chipów się załamuje!” Trump wściekły na ustawę o chipach, grozi wojną handlową z Chinami",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:03 a 11:10. Inne nagłówki: „Rozejm handlowy między Stanami Zjednoczonymi i Chinami przedłużony” (OKO.press); „\"Wojna handlowa z Chinami na dużą skalę\". Trump ostrzega i sprzeciwia się decyzji Kongresu” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/przedluzenie-rozejmu-handlowego-usa-chiny",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/ze-swiata/donald-trump-przeciwny-surowej-kontroli-eksportu-chipow-do-chin-ostrzega-przed-wojna-handlowa-st9403279",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/rynek-chipow-sie-zalamuje-trump-wsciekly-na-ustawe-o-chipach-grozi-wojna-handlowa-z-chinami-9243775.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "spacex-przyznaje-predkosc-starlinkow",
+    "dim": "M",
+    "sec": [],
+    "title": "SpaceX przyznaje: Prędkość Starlinków na okupowanych terenach Ukrainy jest ograniczona",
+    "summary": "Temat zgłoszony przez 3 kanały między 21:43 a 10:22. Inne nagłówki: „SpaceX z nowym komunikatem, chodzi o Starlinki dla Ukrainy. Nagły zwrot” (Interia Fakty); „SpaceX przyznaje się do ograniczania prędkości Starlinków” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-spacex-z-nowym-komunikatem-chodzi-o-starlinki-dla-ukrainy-na,nId,23592538",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/ze-swiata/spacex-ogranicza-predkosc-starlinkow-na-okupowanych-terenach-ukrainy-oswiadczenie-firmy-st9403548",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-spacex-przyznaje-predkosc-starlinkow-na-okupowanych-terenach,nIdn,1031612",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "prezydent-podpisal-budzet-na",
+    "dim": "E",
+    "sec": [],
+    "title": "Prezydent podpisał budżet na 2027 rok. W ustawie podwyżki dla mundurowych i miliardy dla służb",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:07 a 07:50. Inne nagłówki: „Ustawa budżetowa z podpisem Prezydenta. Wielkie pieniądze na cyfryzację i pensje” (CyberDefence24); „Świąteczny rozejm, prezydent podpisał ustawę budżetową, zarzuty po tragicznym wypadku” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/biznes-i-finanse/prezydent-podpisal-ustawe-budzetowa-2027",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/prezydent-podpisal-budzet-na-2027-rok-w-ustawie-podwyzki-dla-mundurowych-i-miliardy-dla-sluzb",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-24-grudnia-2026-roku-st9403501",
+      "PL"
+     ]
+    ],
+    "date": "24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "eksplozja-w-bariczu-byly",
+    "dim": "M",
+    "sec": [],
+    "title": "Eksplozja w Bariczu. Były oficer CIA wskazuje na jednostkę GRU od „mokrej roboty”",
+    "summary": "Temat zgłoszony przez 3 kanały między 22:20 a 07:32. Inne nagłówki: „Rosjanie zniszczyli fabrykę w Serbii? Były oficer CIA: Jesteście na linii frontu” (Bankier.pl); „Rosyjski generał ranny i ewakuowany. Podwładni skłamali o linii frontu” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/wypadki/art45681281-eksplozja-w-bariczu-byly-oficer-cia-wskazuje-na-jednostke-gru-od-mokrej-roboty",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/rosjanie-zniszczyli-fabryke-w-serbii-byly-oficer-cia-jestescie-na-linii-frontu-9243889.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-rosyjski-general-ranny-i-ewakuowany-podwladni-sklamali-o-lin,nId,23592504",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "cyberatak-moze-zatrzymac-dostawy",
+    "dim": "I",
+    "sec": [],
+    "title": "Cyberatak może zatrzymać dostawy paczek. Są nowe zalecenia bezpieczeństwa",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:05 a 21:09. Inne nagłówki: „Cyberatak na spółkę energetyczną. Dane Polaków w sieci” (TVN24); „Cyberatak w sieci Netto. Poszkodowanych może być nawet 175 tys. osób” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/z-kraju/cyberatak-na-spolke-energetyczna-axpo-dane-polskich-klientow-w-sieci-st9403337",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/cyberatak-w-sieci-netto-poszkodowanych-moze-byc-nawet-175-tys-osob-9243813.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberatak-moze-zatrzymac-dostawy-paczek-sa-nowe-zalecenia-bezpieczenstwa",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ile-kosztuje-frank-szwajcarski",
+    "dim": "S",
+    "sec": [],
+    "title": "Ile kosztuje frank szwajcarski? Kurs franka do złotego PLN/CHF 24.12.2026",
+    "summary": "Temat zgłoszony przez 2 kanały między 07:01 a 07:03. Inne nagłówki: „Ile kosztuje euro? Kurs euro do złotego PLN/EUR 24.12.2026” (Money.pl); „Ile kosztuje funt? Kurs funta do złotego PLN/GBP 24.12.2026” (Money.pl); „Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 24.12.2026” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 12 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Money.pl",
+      "https://www.money.pl/pieniadze/ile-kosztuje-dolar-kurs-dolara-do-zlotego-pln-usd-24-12-2026-7364985523607968a.html",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gielda/kursy-walut/kurs-korony-szwedzkiej-dzisiaj-po-ile-jest-korona-24-grudnia-2026-r/flqk9gn",
+      "PL"
+     ]
+    ],
+    "date": "24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "lepsi-agenci-ataki-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Lepsi agenci, ataki na obiekty kluczowe dla Ukrainy. Rosja zmienia plan wojny hybrydowej",
+    "summary": "Temat zgłoszony przez 2 kanały między 17:35 a 13:34. Inne nagłówki: „Części zestrzelonego drona lub pocisku znalezione. To był ukraiński obiekt?” (RMF24); „Finlandia po raz pierwszy od II wojny światowej zestrzeliła obiekt na swoim niebie” (RMF24); „Fińskie Hornety zestrzeliły bezzałogowiec. Pierwsze strącenie od ośmiu dekad” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-finlandia-po-raz-pierwszy-od-ii-wojny-swiatowej-zestrzelila-,nIdn,1031593",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/lepsi-agenci-ataki-na-obiekty-kluczowe-dla-ukrainy-rosja-zmienia-plan-wojny-hybrydowej",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "kolejny-miliardowy-kontrakt-dla",
+    "dim": "E",
+    "sec": [],
+    "title": "Kolejny miliardowy kontrakt dla wojska. Nowoczesne radiostacje żołnierzom dostarczy polski przemysł",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:07 a 17:52. Inne nagłówki: „Wojsko zamawia 6 tys. nowoczesnych polskich radiostacji” (Defence24); „Pesa z kolejnym kontraktem w Rumunii. Tym razem za ponad 400 mln zł” (WNP.pl); „Kolejne miliardy na budowę polskiego atomu. PEJ dostały drugą transzę z budżetu państwa” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/wojsko-zamawia-6-tys-nowoczesnych-polskich-radiostacji",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/kolejne-miliardy-na-budowe-polskiego-atomu-pej-dostaly-druga-transze-z-budzetu-panstwa,1132868.html",
+      "PL"
+     ]
+    ],
+    "date": "23.12–24.12",
+    "region": "podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "podkarpackie"
+    ],
+    "pts": [
+     [
+      49.78,
+      22.77,
+      "Przemyśl"
+     ]
+    ]
+   },
+   {
+    "id": "musza-topic-snieg-by",
+    "dim": "S",
+    "sec": [],
+    "title": "Muszą topić śnieg, by pozyskać wodę. Wielka awaria w rosyjskiej Dudince. Mieszkańcy oburzeni na władze. \"Gdzie tak wychwalany system?\"",
+    "summary": "Temat zgłoszony przez 2 kanały między 11:30 a 13:23. Inne nagłówki: „Turcja kończy z S-400. Rosyjskie systemy wycofywane z użytku” (Rzeczpospolita); „Turcja chce się pozbyć rosyjskiego sprzętu. Ma już potencjalnego kupca” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/turcja-chce-sie-pozbyc-rosyjskiego-sprzetu-ma-juz-potencjalnego-kupca/klf4dsx",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/bezpieczenstwo/art45681741-turcja-konczy-z-s-400-rosyjskie-systemy-wycofywane-z-uzytku",
+      "PL"
+     ]
+    ],
+    "date": "24.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-23",
   "win": "22.12.2026 13:40 – 23.12.2026 13:40 CET",
   "stop": "23 grudnia 2026, 13:40 CET",
