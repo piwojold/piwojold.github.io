@@ -1,5 +1,861 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-25",
+  "win": "24.12.2026 13:36 – 25.12.2026 13:36 CET",
+  "stop": "25 grudnia 2026, 13:36 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 29, i zebrał 320 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 217 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: społeczeństwo: 11, wojsko i bezpieczeństwo: 8, polityka: 3, informacja i cyber: 2, infrastruktura: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie."
+  ],
+  "events": [
+   {
+    "id": "rosja-uruchomila-ruch-aut",
+    "dim": "X",
+    "sec": [],
+    "title": "Rosja uruchomiła ruch aut przez uszkodzony most Krymski. Pokazali jak to możliwe [ZDJĘCIA]",
+    "summary": "Temat zgłoszony przez 7 kanałów między 06:00 a 12:23. Inne nagłówki: „Rosjanie wznowili ruch na Moście Krymskim. Samochody pojadą częścią kolejową” (Rzeczpospolita); „Most Kerczeński naprawiony? Rosjanie ogłaszają wznowienie ruchu” (RMF24); „Moskwa wznowiła „tymczasowo” ruch samochodowy przez most krymski” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45682611-rosjanie-wznowili-ruch-na-moscie-krymskim-samochody-pojada-czescia-kolejowa",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-most-kerczenski-naprawiony-rosjanie-oglaszaja-wznowienie-ruc,nIdn,1031699",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/rosjanie-otworzyli-uszkodzony-most-krymski-dla-aut-jak-to-mozliwe/y33m1g9",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/moskwa-wznowila-tymczasowo-ruch-samochodowy-przez-most-krymski",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, RMF24, Onet Wiadomości, OKO.press."
+   },
+   {
+    "id": "prezydent-finlandii-podal-nowe",
+    "dim": "M",
+    "sec": [],
+    "title": "Prezydent Finlandii podał nowe informacje o zestrzelonym obiekcie. \"Najpewniej rosyjski pocisk\"",
+    "summary": "Temat zgłoszony przez 6 kanałów między 14:44 a 13:29. Inne nagłówki: „Finlandia zestrzeliła pocisk. Stubb: to prawdopodobnie rosyjski Ch-101” (Rzeczpospolita); „Obiekt zestrzelony nad Finlandią. Prezydent Stubb: wygląda, że to był rosyjski pocisk” (TVN24); „Zwrot w sprawie obiektu zestrzelonego w Finlandii. Stubb: Najpewniej to rosyjski pocisk Ch-101” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 9 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45682691-finlandia-zestrzelila-pocisk-stubb-to-prawdopodobnie-rosyjski-ch-101",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/piec-rzeczy-ktore-warto-dzis-wiedziec-najwazniejsze-informacje-25-grudnia-2026-roku-st9405060",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/finlandia-stubb-zestrzelony-obiekt-to-najpewniej-rosyjski-pocisk/k7lfb51",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-lasy-zamiast-wyrzutni-i-baz-proba-ukrycia-rosyjskich-obiekto,nIdn,1031667",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, TVN24, Onet Wiadomości, RMF24."
+   },
+   {
+    "id": "oredzie-wolodymyra-zelenskiego-z",
+    "dim": "M",
+    "sec": [],
+    "title": "Orędzie Wołodymyra Zełenskiego z okazji Bożego Narodzenia. \"Putin nie położy się na tym cieniem\"",
+    "summary": "Temat zgłoszony przez 6 kanałów między 16:38 a 13:00. Inne nagłówki: „Putin” (TVN24); „Czy kat warszawskiej Pragi zostanie rosyjskim świętym? Putin nie mówi \"nie\"” (Onet Wiadomości); „Putin zapowiada zajęcie kolejnych terenów Ukrainy. „Chcemy wiecznego pokoju”” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/wolodymyr-zelenski-wyglosil-oredzie-z-okazji-bozego-narodzenia-zaden-putin-nie-polozy-sie-na-tym-cieniem-st9405020",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/czy-kat-warszawskiej-pragi-zostanie-rosyjskim-swietym-putin-nie-mowi-nie/jkl794m",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45682331-putin-zapowiada-zajecie-kolejnych-terenow-ukrainy-chcemy-wiecznego-pokoju",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/putin-zabija-w-ukrainie-z-szacunku-dla-trumpa-mowi-to-w-wigilie",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.23,
+      21.01,
+      "Warszawa",
+      "l"
+     ]
+    ],
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Onet Wiadomości, Rzeczpospolita, OKO.press."
+   },
+   {
+    "id": "cyberatak-na-autopay-knf",
+    "dim": "S",
+    "sec": [],
+    "title": "Cyberatak na Autopay. KNF ujawnia, czy klienci stracili pieniądze. Ważny komunikat dla posiadaczy kart",
+    "summary": "Temat zgłoszony przez 6 kanałów między 20:52 a 12:37. Inne nagłówki: „Śledztwo po cyberataku na Autopay. Urząd uspokaja” (TVN24); „Cyberatak na Autopay. KNF wyjaśnia, kto odpowiada za utratę pieniędzy” (Bankier.pl); „Cyberatak na Urząd Miasta Krakowa. Część ważnych dla mieszkańców usług nie działa” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/tech/wyciek-danych-klientow-autopay-sledztwo-po-cyberataku-urzad-knf-uspokaja-st9405276",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/cyberatak-na-autopay-knf-ujawnia-czy-klienci-stracili-pieniadze/1fqbn5w",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/cyberatak-na-autopay-knf-wyjasnia-kto-odpowiada-za-utrate-pieniedzy-9243967.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/krakow/news-cyberatak-na-urzad-miasta-krakowa-czesc-waznych-dla-mieszkan,nIdn,1031674",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "małopolskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ]
+    ],
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Business Insider Polska, Bankier.pl, RMF24."
+   },
+   {
+    "id": "pogoda-na-boze-narodzenie",
+    "dim": "S",
+    "sec": [],
+    "title": "Pogoda na Boże Narodzenie 2026. Co pokazuje prognoza na święta? U jednych deszcz, u innych przejaśnienia",
+    "summary": "Temat zgłoszony przez 5 kanałów między 15:06 a 12:15. Inne nagłówki: „Rio de Janeiro. Świętują Boże Narodzenie przy 40-stopniowym upale. W Amazonii wysychają jeziora” (TVN24); „Papież apeluje w Boże Narodzenie. \"Nakłada na chrześcijan wielką odpowiedzialność\"” (Onet Wiadomości); „Msza święta ze Świątyni Opatrzności Bożej w Boże Narodzenie. Transmisja na żywo” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 15 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/swiat/u-jednych-sniezyce-u-innych-powodzie-w-wigilie-w-usa-ciezko-sie-podrozuje-st9404567",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/krakow/tragiczny-wypadek-w-boze-narodzenie-w-malopolsce-zgineli-mlodzi-mezczyzni/ywlpfqz",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-24/pasterka-ze-swiatyni-opatrznosci-bozej-transmisja-na-zywo-o-000/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/mazowieckie/news-tragedia-w-wigilie-74-latek-na-przejsciu-potracil-seniorke,nId,23592664",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Onet Wiadomości, Polsat News, Interia Fakty."
+   },
+   {
+    "id": "ponad-100-starc-mimo",
+    "dim": "M",
+    "sec": [],
+    "title": "Ponad 100 starć mimo rozejmu. Ukraina oskarża: Rosja nie zaprzestała działań szturmowych",
+    "summary": "Temat zgłoszony przez 5 kanałów między 14:00 a 12:57. Inne nagłówki: „Świąteczny rozejm w cieniu oskarżeń. Rzecznik Kremla zabrał głos” (Onet Wiadomości); „Rosja oskarża byłego brytyjskiego ministra o terroryzm. Wyznaczono proces” (Bankier.pl); „Rosja narusza rozejm. Starcia twarją” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 9 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/putin-prowadzi-ataki-mimo-rozejmu-ukraina-101-starc-i-4-tys-dronow/34r9b8f",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/romans-jensena-huanga-na-celowniku-wywiadu-usa-singapur-stawia-zarzuty-firmie-megaspeed-9243904.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/swiateczny-rozejm-ukraina-i-rosja-wstrzymuja-ogien",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-byly-brytyjski-minister-wezwany-do-moskwy-rosja-stawia-mu-za,nIdn,1031687",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "ostra-reakcja-chin-na",
+    "dim": "P",
+    "sec": [],
+    "title": "Ostra reakcja Chin na groźby Trumpa wobec Kuby. „USA muszą natychmiast zaprzestać”",
+    "summary": "Temat zgłoszony przez 5 kanałów między 19:34 a 11:17. Inne nagłówki: „Chiny reagują na groźby Trumpa wobec Kuby. „Natychmiast zaprzestać”” (Rzeczpospolita); „Chiny reagują na groźby Donalda Trumpa wobec Kuby. \"Muszą natychmiast zaprzestać\"” (Onet Wiadomości); „Sędziowie bez dostępu do kont bankowych. Skutki decyzji Donalda Trumpa” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45682451-chiny-reaguja-na-grozby-trumpa-wobec-kuby-natychmiast-zaprzestac",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/chiny-reaguja-na-grozby-trumpa-wobec-kuby-natychmiast-zaprzestac/gtqk6nz",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-ostra-reakcja-chin-na-grozby-trumpa-wobec-kuby-usa-musza-nat,nIdn,1031690",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/sedziowie-bez-dostepu-do-kont-bankowych-skutki-decyzji-donalda-trumpa-9243921.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "pozar-w-wigilijna-noc",
+    "dim": "S",
+    "sec": [],
+    "title": "Pożar w wigilijną noc w Złocieńcu. Mieszkańcy budynku byli wtedy na pasterce",
+    "summary": "Temat zgłoszony przez 4 kanały między 20:33 a 10:15. Inne nagłówki: „Byli na pasterce, gdy wybuchł pożar” (TVN24); „Pożar w centrum Złocieńca. Mieszkańcy byli na pasterce” (Onet Wiadomości); „Eksplozja w Szczecinie. Są ranni, w mieszkaniu wybuchł pożar” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/szczecin/zlocieniec-mieszkancy-byli-na-pasterce-gdy-wybuchl-pozar-ich-domu-st9405167",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/szczecin/news-eksplozja-i-pozar-w-bloku-w-szczecinie-ewakuowano-mieszkanco,nIdn,1031672",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/szczecin/pozar-w-centrum-zlocienca-mieszkancy-byli-na-pasterce/4g2xsh1",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zachodniopomorskie/news-eksplozja-w-szczecinie-sa-ranni-w-mieszkaniu-wybuchl-pozar,nId,23592670",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "zachodniopomorskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "zachodniopomorskie"
+    ],
+    "pts": [
+     [
+      53.43,
+      14.55,
+      "Szczecin"
+     ]
+    ]
+   },
+   {
+    "id": "rodzinne-zdjecia-przy-choinkach",
+    "dim": "M",
+    "sec": [],
+    "title": "Rodzinne zdjęcia przy choinkach. Taka była Wigilia polskich sportowców",
+    "summary": "Temat zgłoszony przez 4 kanały między 09:47 a 12:57. Inne nagłówki: „Wigilia z kieliszkiem. Zatrzymano ponad 150 kierowców po alkoholu” (Rzeczpospolita); „Ponad 150 pijanych kierowców. Policja podsumowała Wigilię na drogach” (RMF24); „Wigilia na polskich drogach. Policja podała bilans wypadków” (InfoSecurity24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/wypadki/art45682641-wigilia-z-kieliszkiem-zatrzymano-ponad-150-kierowcow-po-alkoholu",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-ponad-150-pijanych-kierowcow-policja-podsumowala-wigilie-na-,nIdn,1031706",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/policja/wigilia-na-polskich-drogach-policja-podala-bilans-wypadkow",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://eurosport.tvn24.pl/inne-sporty/robert-lewandowski-iga-swiatek-wilfredo-leon-i-inni-polscy-sportowcy-pokazali-jak-spedzili-wigilie-2026_sto23367523/story.shtml",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "duzy-pozar-w-bochni",
+    "dim": "S",
+    "sec": [],
+    "title": "Duży pożar w Bochni. Płonie hala magazynowa, ponad 200 strażaków w akcji",
+    "summary": "Temat zgłoszony przez 4 kanały między 07:06 a 09:01. Inne nagłówki: „Pożar hali produkcyjnej w Bochni. Trudna akcja strażaków” (Interia Fakty); „Pożar hali produkcyjnej w Bochni. Trudna akcja straży w święta” (Polsat News); „Małopolska. Pożar hali w Bochni. Trwa akcja gaśnicza” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/malopolskie/news-pozar-hali-produkcyjnej-w-bochni-trudna-akcja-strazakow,nId,23592694",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-25/pozar-hali-produkcyjnej-w-bochni-trudna-akcja-strazy-w-swieta/",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/krakow/news-duzy-pozar-w-bochni-plonie-hala-magazynowa-ponad-200-strazak,nIdn,1031682",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/krakow/malopolska-pozar-hali-w-bochni-trwa-akcja-gasnicza-st9405068",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "małopolskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie"
+    ]
+   },
+   {
+    "id": "ile-kosztuje-frank-szwajcarski",
+    "dim": "S",
+    "sec": [],
+    "title": "Ile kosztuje frank szwajcarski? Kurs franka do złotego PLN/CHF 25.12.2026",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:20 a 07:03. Inne nagłówki: „Kurs JPY/PLN 25 grudnia 2026 r.” (Business Insider Polska); „Kurs EUR/PLN 25 grudnia 2026 r.” (Business Insider Polska); „Kurs USD/PLN 25 grudnia 2026 r.” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 16 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gielda/kursy-walut/kurs-korony-dunskiej-dzisiaj-po-ile-jest-korona-25-grudnia-2026-r/3rs0rkq",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-25-12-2026-7365339293620704a.html",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-25/wyniki-lotto-na-24-grudnia-2026/",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": true,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "1-1-biliona-jenow",
+    "dim": "M",
+    "sec": [],
+    "title": "1,1 biliona jenów za obecność armii USA. Japonia ogłasza porozumienie",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:20 a 10:35. Inne nagłówki: „Japonia: Rekordowe nakłady na obecność militarną USA” (Defence24); „Japonia zwiększa wydatki na obecność amerykańskich wojsk” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/japonia-rekordowe-naklady-na-obecnosc-militarna-usa",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/ze-swiata/japonia-utrzymanie-wojsk-usa-rzad-przeznaczy-rekordowa-kwote-st9405175",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/11-biliona-jenow-za-obecnosc-armii-usa-japonia-oglasza-porozumienie-9243964.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "dojdzie-do-interwencji-militarnej",
+    "dim": "S",
+    "sec": [],
+    "title": "Dojdzie do interwencji militarnej na Kubie? Trump: w ciągu kilku tygodni ustalimy",
+    "summary": "Temat zgłoszony przez 3 kanały między 22:32 a 09:35. Inne nagłówki: „Pentagon rozważa opcje militarne wobec Kuby. Trump zapowiada decyzje” (Bankier.pl); „Trump o działaniach militarnych wobec Kuby: ustalimy, jak wygląda sytuacja” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/pentagon-rozwaza-opcje-militarne-wobec-kuby-trump-zapowiada-decyzje-9243962.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/donald-trump-kuba-jest-panstwem-upadlym-zdecydujemy-czy-istnieje-potrzeba-podjecia-dzialan-militarnych-st9405059",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-dojdzie-do-interwencji-militarnej-na-kubie-trump-w-ciagu-kil,nIdn,1031676",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "trump-zapowiada-dostawy-rakiet",
+    "dim": "M",
+    "sec": [],
+    "title": "Trump zapowiada dostawy rakiet Patriot dla Ukrainy. Zapłaci za nie NATO",
+    "summary": "Temat zgłoszony przez 3 kanały między 07:50 a 09:30. Inne nagłówki: „Trump dostarczy „trochę” Patriotów Ukrainie” (OKO.press); „Trump: dostarczymy Ukrainie pociski do systemów Patriot” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/trump-zapowiada-dostawy-rakiet-patriot-dla-ukrainy-zaplaci-za-nie-nato-9243965.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/trump-dostarczy-troche-patriotow-ukrainie",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/usa-donald-trump-dostarczymy-ukrainie-pociski-do-systemow-patriot-st9405061",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "covid-19-znow-przyspiesza",
+    "dim": "S",
+    "sec": [],
+    "title": "Covid-19 znów przyspiesza na Lubelszczyźnie. Wojewoda zwołał sztab kryzysowy",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:18 a 19:08. Inne nagłówki: „Sztab kryzysowy w Lubelskiem. \"Zachorowalność znacznie wzrosła\"” (Interia Fakty); „Kolejne zakażenia COVID-19. Wojewoda zwołał sztab kryzysowy” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/lubelskie/news-sztab-kryzysowy-w-lubelskiem-zachorowalnosc-znacznie-wzrosla,nId,23592659",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/lublin/news-covid-19-znow-przyspiesza-na-lubelszczyznie-wojewoda-zwolal-,nIdn,1031664",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-24/kolejne-zakazenia-covid-19-wojewoda-zwolal-sztab-kryzysowy/",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "lubelskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "lubelskie"
+    ]
+   },
+   {
+    "id": "byly-prezydent-niemiec-ostrzega",
+    "dim": "M",
+    "sec": [],
+    "title": "Były prezydent Niemiec ostrzega po sukcesie AfD. „Mam nadzieję, że unikniemy sytuacji, jak w Polsce”",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:00 a 17:42. Inne nagłówki: „Były oficer CIA wskazuje na jednostkę od \"mokrej roboty\". Ostrzega Polskę” (Interia Fakty); „Oficer CIA ostrzega: Rosja nasili sabotaż, Polska jest na linii frontu” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-byly-prezydent-niemiec-ostrzega-po-sukcesie-afd-mam-nadzieje,nIdn,1031661",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-byly-oficer-cia-wskazuje-na-jednostke-gru-od-mokrej-roboty-o,nId,23592646",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/oficer-cia-ostrzega-rosja-nasili-sabotaz-polska-jest-na-linii-frontu",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "papiez-leon-xiv-mowil",
+    "dim": "I",
+    "sec": [],
+    "title": "Papież Leon XIV mówił o wojnie. Wspomniał też o sztucznej inteligencji",
+    "summary": "Temat zgłoszony przez 2 kanały między 09:20 a 12:10. Inne nagłówki: „Pasterka w Watykanie. Papież Leon XIV złożył życzenia wiernym” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/kosciol/art45682561-papiez-leon-xiv-mowil-o-wojnie-wspomnial-tez-o-sztucznej-inteligencji",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/pasterka-w-watykanie-papiez-leon-xiv-zlozyl-zyczenia-swiateczne-wiernym-st9405062",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "amerykanie-opublikowali-nowa-strategie",
+    "dim": "M",
+    "sec": [],
+    "title": "Amerykanie opublikowali nową strategię Pentagonu. Nie wymieniono w niej Rosji",
+    "summary": "Temat zgłoszony przez 2 kanały między 16:40 a 11:52. Inne nagłówki: „Szwecja opublikowała swoją pierwszą Narodową Strategię Obrony Psychologicznej” (InfoSecurity24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/armia-i-sluzby/amerykanie-opublikowali-nowa-strategie-pentagonu-nie-wymieniono-w-niej-rosji",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/za-granica/szwecja-opublikowala-swoja-pierwsza-narodowa-strategie-obrony-psychologicznej",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "niemcy-boja-sie-biedy",
+    "dim": "S",
+    "sec": [],
+    "title": "Niemcy boją się biedy. Porównali polskie emerytury",
+    "summary": "Temat zgłoszony przez 2 kanały między 08:20 a 11:51. Inne nagłówki: „Niemcy boją się biedy. Porównali polskie emerytury” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/praca/emerytury/polskie-emerytury-pod-lupa-niemcow-zwrocili-uwage-na-jedna-wazna-roznice/twplpn0",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/emerytury/niemcy-boja-sie-biedy-porownali-polskie-emerytury-7365348363155936a.html",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ataki-na-tankowce-nowa",
+    "dim": "I",
+    "sec": [],
+    "title": "Ataki na tankowce. Nowa seria incydentów, które kosztują setki milionów dolarów",
+    "summary": "Temat zgłoszony przez 2 kanały między 03:16 a 11:42. Inne nagłówki: „Ataki na tankowce i napięcie wokół Iranu. Ropa znów pod presją” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/ze-swiata/irak-ataki-dronowe-na-tankowce-nowa-seria-incydentow-st9405385",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/ataki-na-tankowce-i-napiecie-wokol-iranu-ropa-znow-pod-presja-9243970.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "chaos-pogodowy-w-usa",
+    "dim": "S",
+    "sec": [],
+    "title": "Chaos pogodowy w USA. Setki tysięcy osób bez prądu, tysiące lotów opóźnionych",
+    "summary": "Temat zgłoszony przez 2 kanały między 20:21 a 11:07. Inne nagłówki: „Stan wyjątkowy w Wigilię, ewakuowani ludzie. W USA odwołano setki lotów” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/swiat/stan-wyjatkowy-w-wigilie-ewakuowani-ludzie-w-usa-odwolano-setki-lotow-st9405163",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-chaos-pogodowy-w-usa-setki-tysiecy-osob-bez-pradu-tysiace-lo,nIdn,1031671",
+      "PL"
+     ]
+    ],
+    "date": "24.12–25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "byly-minister-obrony-wielkiej",
+    "dim": "P",
+    "sec": [],
+    "title": "Były minister obrony Wielkiej Brytanii oskarżony przez Kreml. \"Muszę być po prostu ostrożny\"",
+    "summary": "Temat zgłoszony przez 2 kanały między 10:25 a 10:55. Inne nagłówki: „Rosja oskarża byłego brytyjskiego ministra o terroryzm. Dostał wezwanie” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/byly-minister-obrony-wielkiej-brytanii-oskarzony-przez-rosje-musze-byc-po-prostu-ostrozny-st9405201",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45682421-rosja-oskarza-bylego-brytyjskiego-ministra-o-terroryzm-dostal-wezwanie",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "pogoda-na-swieta-bozego",
+    "dim": "S",
+    "sec": [],
+    "title": "Pogoda na święta Bożego Narodzenia. Mgły i deszcz w wielu regionach Polski",
+    "summary": "Temat zgłoszony przez 2 kanały między 09:06 a 10:29. Inne nagłówki: „Święta bez plażowania i grilla. Mieszkańcy antypodów rozczarowani pogodą” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-swieta-bez-plazowania-i-grilla-mieszkancy-antypodow-rozczaro,nId,23592709",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-25/pogoda-na-swieta-bozego-narodzenia-mgly-i-deszcz-w-wielu-regionach-polski/",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "rzad-zaleca-zapasy-gotowki",
+    "dim": "P",
+    "sec": [],
+    "title": "Rząd zaleca zapasy gotówki na 3 dni. W części bankomatów zabrakło banknotów",
+    "summary": "Temat zgłoszony przez 2 kanały między 08:30 a 09:29. Inne nagłówki: „Po ostrzeżeniach rządu ruszyli po gotówkę. Kłopoty przy bankomatach” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/pieniadze/kanada-po-zaleceniach-rzadu-w-sprawie-cyberatakow-w-bankach-zabraklo-gotowki-st9405127",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/rzad-zaleca-zapasy-gotowki-na-3-dni-w-czesci-bankomatow-zabraklo-banknotow-9243959.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "rekordy-ciepla-we-wloskich",
+    "dim": "S",
+    "sec": [],
+    "title": "Rekordy ciepła we włoskich Alpach. Nawet ponad 20 stopni na termometrach",
+    "summary": "Temat zgłoszony przez 2 kanały między 08:14 a 09:08. Inne nagłówki: „„To rekordowe ciepło” . Majowa temperatura w Alpach” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://klimat.rp.pl/klimat-i-ludzie/art45682351-rekordy-ciepla-we-wloskich-alpach-nawet-ponad-20-stopni-na-termometrach",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-to-rekordowe-cieplo-majowa-temperatura-w-alpach,nIdn,1031684",
+      "PL"
+     ]
+    ],
+    "date": "25.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-24",
   "win": "23.12.2026 13:46 – 24.12.2026 13:46 CET",
   "stop": "24 grudnia 2026, 13:46 CET",
