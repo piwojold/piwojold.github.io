@@ -3,7 +3,7 @@ const MATERIALY = [
   {
     tytul: "OCOKA Planer",
     rodzaj: "Tool",
-    plik: "../ocoka.html", pl: true,
+    plik: "ocoka.html",
     krotko: "OCOKA Planer",
     skrot: "Terrain, MGRS, DOCX/PDF report",
     polecany: true,
