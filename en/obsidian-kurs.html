@@ -1,0 +1,1228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Obsidian for OSINT — Complete Course</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@300;400;500;600;700&family=Syne:wght@700;800&display=swap');
+:root{
+  --bg:#0b0e14;--bg2:#111622;--bg3:#181f2e;--bg4:#1a2235;
+  --border:#1e2a3a;--text:#c8d8e8;--muted:#5a7080;
+  --a1:#00d4ff;--a2:#a78bfa;--a3:#f97316;
+  --gold:#fbbf24;--green:#22c55e;--r:12px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:'Inter',sans-serif;background:var(--bg);color:var(--text);line-height:1.75;font-size:16px;}
+nav{position:sticky;top:0;z-index:100;background:rgba(11,14,20,.94);backdrop-filter:blur(14px);border-bottom:1px solid var(--border);padding:0 2rem;display:flex;align-items:center;gap:1.5rem;height:58px;}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:.95rem;color:var(--a1);letter-spacing:.08em;white-space:nowrap;}
+.nav-links{display:flex;gap:.2rem;list-style:none;flex:1;justify-content:flex-end;}
+.nav-links a{color:var(--muted);text-decoration:none;font-size:.78rem;font-weight:500;padding:.3rem .75rem;border-radius:6px;transition:all .2s;}
+.nav-links a:hover{color:var(--text);background:var(--bg3);}
+.nav-links a.b1{color:var(--a1);}.nav-links a.b2{color:var(--a2);}.nav-links a.b3{color:var(--a3);}
+#prog{position:fixed;top:58px;left:0;right:0;height:3px;z-index:99;background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3));transform-origin:left;transform:scaleX(0);transition:transform .1s;}
+.hero{min-height:90vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4rem 2rem;position:relative;overflow:hidden;}
+.hero::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 65% 55% at 15% 40%,rgba(0,212,255,.09) 0%,transparent 60%),radial-gradient(ellipse 55% 55% at 85% 60%,rgba(167,139,250,.09) 0%,transparent 60%),radial-gradient(ellipse 45% 40% at 50% 95%,rgba(249,115,22,.06) 0%,transparent 60%);pointer-events:none;}
+.eyebrow{font-family:'JetBrains Mono',monospace;font-size:.72rem;color:var(--a1);letter-spacing:.22em;text-transform:uppercase;margin-bottom:1.5rem;display:flex;align-items:center;gap:.75rem;}
+.eyebrow::before,.eyebrow::after{content:'';display:block;width:40px;height:1px;background:var(--a1);opacity:.5;}
+h1{font-family:'Syne',sans-serif;font-size:clamp(2.4rem,5.5vw,4.8rem);font-weight:800;line-height:1.05;letter-spacing:-.02em;margin-bottom:1.5rem;}
+h1 .l1{color:var(--text);}
+h1 .l2{background:linear-gradient(90deg,var(--a1),var(--a2),var(--a3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+.hero-sub{color:var(--muted);font-size:1.05rem;max-width:560px;margin:0 auto 2.5rem;}
+.hero-badges{display:flex;gap:.85rem;justify-content:center;flex-wrap:wrap;margin-bottom:3rem;}
+.badge{display:flex;align-items:center;gap:.45rem;padding:.45rem 1.1rem;border-radius:999px;font-size:.82rem;font-weight:600;border:1px solid currentColor;}
+.badge-c{color:var(--a1);background:rgba(0,212,255,.07);}
+.badge-i{color:var(--a2);background:rgba(167,139,250,.07);}
+.badge-a{color:var(--a3);background:rgba(249,115,22,.07);}
+.dot{width:6px;height:6px;border-radius:50%;background:currentColor;}
+.hgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;max-width:680px;width:100%;}
+.hstat{background:rgba(255,255,255,.03);border:1px solid var(--border);border-radius:var(--r);padding:1.25rem 1rem;text-align:center;}
+.hstat-n{font-family:'Syne',sans-serif;font-size:2rem;font-weight:800;color:var(--a1);}
+.hstat-l{font-size:.73rem;color:var(--muted);margin-top:.2rem;}
+.section{padding:5rem 2rem;}.container{max-width:960px;margin:0 auto;}
+.sec-hdr{text-align:center;margin-bottom:3.5rem;}
+.sec-tag{font-family:'JetBrains Mono',monospace;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.65rem;}
+.sec-title{font-family:'Syne',sans-serif;font-size:clamp(1.7rem,3vw,2.7rem);font-weight:800;line-height:1.1;}
+.sec-desc{color:var(--muted);margin-top:.7rem;font-size:.93rem;}
+.lcard{border:1px solid var(--border);border-radius:var(--r);margin-bottom:1.25rem;overflow:hidden;transition:border-color .2s;}
+.lcard:hover{border-color:rgba(255,255,255,.1);}
+.lhdr{padding:1.4rem 1.6rem;cursor:pointer;display:flex;align-items:flex-start;gap:1.1rem;user-select:none;}
+.lnum{font-family:'JetBrains Mono',monospace;font-size:.72rem;font-weight:700;width:34px;height:34px;border-radius:7px;display:flex;align-items:center;justify-content:center;border:1px solid currentColor;flex-shrink:0;margin-top:3px;}
+.lmeta{flex:1;}.ltitle{font-size:1rem;font-weight:700;margin-bottom:.25rem;}.ldesc{font-size:.83rem;color:var(--muted);}
+.lchev{color:var(--muted);font-size:1.1rem;transition:transform .3s;margin-top:5px;}
+.lcard.open .lchev{transform:rotate(180deg);}
+.lbody{display:none;padding:0 1.6rem 1.75rem;border-top:1px solid var(--border);}
+.lcard.open .lbody{display:block;}
+.steps{margin-top:1.4rem;}
+.step{display:flex;gap:1.1rem;}
+.sline{display:flex;flex-direction:column;align-items:center;flex-shrink:0;width:30px;}
+.snum{width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-family:'JetBrains Mono',monospace;font-size:.7rem;font-weight:700;border:1px solid currentColor;flex-shrink:0;}
+.svline{flex:1;width:1px;background:var(--border);min-height:24px;margin:5px 0 0;}
+.step:last-child .svline{display:none;}
+.scontent{flex:1;padding:3px 0 1.4rem;}
+.stitle{font-weight:700;font-size:.95rem;margin-bottom:.5rem;}
+.sbody{font-size:.875rem;color:var(--text);line-height:1.72;}
+.sbody p{margin-bottom:.65rem;}.sbody p:last-child{margin-bottom:0;}
+.box{border-radius:8px;padding:.9rem 1.1rem;margin:.85rem 0;font-size:.855rem;display:flex;gap:.65rem;align-items:flex-start;}
+.box.info{background:rgba(0,212,255,.07);border:1px solid rgba(0,212,255,.22);}
+.box.warn{background:rgba(249,115,22,.07);border:1px solid rgba(249,115,22,.22);}
+.box.ok{background:rgba(34,197,94,.07);border:1px solid rgba(34,197,94,.22);}
+.box.note{background:rgba(167,139,250,.07);border:1px solid rgba(167,139,250,.22);}
+.box-icon{font-size:1rem;flex-shrink:0;margin-top:1px;}.box strong{font-weight:700;}
+.code{background:var(--bg3);border:1px solid var(--border);border-radius:8px;padding:.9rem 1.1rem;font-family:'JetBrains Mono',monospace;font-size:.78rem;color:var(--a1);margin:.7rem 0;overflow-x:auto;line-height:1.75;white-space:pre;}
+.code .cm{color:var(--muted);}.code .kw{color:var(--a2);}.code .str{color:var(--green);}.code .tg{color:var(--a3);}
+kbd{background:var(--bg4);border:1px solid var(--border);border-bottom-width:2px;border-radius:5px;padding:.1rem .45rem;font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--gold);white-space:nowrap;}
+.ui{background:var(--bg3);border:1px solid var(--border);border-radius:4px;padding:.05rem .4rem;font-size:.8rem;color:var(--text);font-weight:600;white-space:nowrap;}
+.pill{font-family:'JetBrains Mono',monospace;font-size:.7rem;padding:.2rem .6rem;border-radius:4px;background:var(--bg3);border:1px solid var(--border);color:var(--gold);display:inline-block;margin:.15rem;}
+.obs-ui{background:#1a1a2e;border:1px solid #2d2d4e;border-radius:8px;margin:.8rem 0;overflow:hidden;font-family:'JetBrains Mono',monospace;font-size:.75rem;}
+.obs-titlebar{background:#13132b;padding:.4rem .8rem;display:flex;align-items:center;gap:.5rem;border-bottom:1px solid #2d2d4e;}
+.obs-dot{width:10px;height:10px;border-radius:50%;}.obs-dot.r{background:#ff5f57;}.obs-dot.y{background:#febc2e;}.obs-dot.g{background:#28c840;}
+.obs-title{flex:1;text-align:center;color:#5a5a8a;font-size:.68rem;}
+.obs-body{display:flex;min-height:120px;}
+.obs-sidebar{width:160px;background:#141428;border-right:1px solid #2d2d4e;padding:.5rem;color:#6a6a9a;font-size:.7rem;flex-shrink:0;}
+.obs-editor{flex:1;padding:.75rem 1rem;color:#c8d8e8;line-height:1.7;font-size:.78rem;}
+.chk{list-style:none;margin:.6rem 0;}
+.chk li{display:flex;align-items:flex-start;gap:.55rem;font-size:.875rem;margin-bottom:.4rem;}
+.chk li::before{content:'✓';color:var(--green);font-weight:700;flex-shrink:0;}
+.ov-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:1.1rem;margin-top:2.25rem;}
+.ov-card{border:1px solid var(--border);border-radius:var(--r);padding:1.4rem;background:rgba(255,255,255,.025);}
+.ov-icon{font-size:1.8rem;margin-bottom:.65rem;}
+.ov-card h3{font-size:.95rem;font-weight:700;margin-bottom:.35rem;}
+.ov-card p{font-size:.83rem;color:var(--muted);}
+.c1{color:var(--a1);}.c2{color:var(--a2);}.c3{color:var(--a3);}
+.bg1{background:rgba(0,212,255,.05);border-color:rgba(0,212,255,.18);}
+.bg2c{background:rgba(167,139,250,.05);border-color:rgba(167,139,250,.18);}
+.bg3c{background:rgba(249,115,22,.05);border-color:rgba(249,115,22,.18);}
+footer{border-top:1px solid var(--border);padding:2.5rem 2rem;text-align:center;color:var(--muted);font-size:.78rem;}
+.flogo{font-family:'Syne',sans-serif;font-size:1.15rem;font-weight:800;color:var(--a1);margin-bottom:.4rem;}
+@media(max-width:640px){.hgrid{grid-template-columns:1fr 1fr;}nav .nav-links{display:none;}.lhdr{padding:1rem;}.lbody{padding:0 1rem 1.25rem;}.obs-sidebar{display:none;}}
+</style>
+</head>
+<body>
+<div id="prog"></div>
+<nav>
+  <div class="nav-logo">⬡ OBSIDIAN &times; OSINT</div>
+  <ul class="nav-links">
+    <li><a href="#overview">Intro</a></li>
+    <li><a href="#basic" class="b1">① Basic</a></li>
+    <li><a href="#inter" class="b2">② Intermediate</a></li>
+    <li><a href="#adv" class="b3">③ Advanced</a></li>
+    <li><a href="../obsidian-kurs.html" hreflang="pl">Polski</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="eyebrow">A step-by-step course — from scratch</div>
+  <h1><div class="l1">Obsidian as a tool for</div><div class="l2">OSINT Intelligence</div></h1>
+  <p class="hero-sub">Every step is written so that you know exactly what to click, where to look and why — even if you are seeing Obsidian for the first time today. Folder names, tags and field names in the examples are in Polish; you can rename them, as long as you do it consistently.</p>
+  <div class="hero-badges">
+    <span class="badge badge-c"><span class="dot"></span>Level 1 — Basic</span>
+    <span class="badge badge-i"><span class="dot"></span>Level 2 — Intermediate</span>
+    <span class="badge badge-a"><span class="dot"></span>Level 3 — Advanced</span>
+  </div>
+  <div class="hgrid">
+    <div class="hstat"><div class="hstat-n">3</div><div class="hstat-l">Levels</div></div>
+    <div class="hstat"><div class="hstat-n" style="color:var(--a2)">12</div><div class="hstat-l">Lessons</div></div>
+    <div class="hstat"><div class="hstat-n" style="color:var(--a3)">80+</div><div class="hstat-l">Steps</div></div>
+  </div>
+</section>
+
+<!-- OVERVIEW -->
+<section class="section" id="overview" style="background:var(--bg2)">
+<div class="container">
+  <div class="sec-hdr">
+    <div class="sec-tag" style="color:var(--muted)">// What Obsidian is and why to use it for OSINT</div>
+    <h2 class="sec-title">The analyst's local “brain”</h2>
+    <p class="sec-desc">Obsidian is a Markdown note editor that works 100% locally — no server sees your data.</p>
+  </div>
+  <div class="ov-grid">
+    <div class="ov-card"><div class="ov-icon">&#128274;</div><h3>Local data</h3><p>All notes are .md files on your disk. You can encrypt the whole folder. No cloud, no vendor.</p></div>
+    <div class="ov-card"><div class="ov-icon">&#128376;</div><h3>Relationship graph</h3><p>Automatic visualisation of the relationships between people, companies and events — like Maltego, but for your notes.</p></div>
+    <div class="ov-card"><div class="ov-icon">&#9889;</div><h3>Entity templates</h3><p>You design a form for a person, company or domain once and then fill it in within seconds. Obsidian creates the links itself.</p></div>
+    <div class="ov-card"><div class="ov-icon">&#128268;</div><h3>Plugin ecosystem</h3><p>More than 1,000 free community plugins — from Kanban and SQL-like queries to automatic PDF reports.</p></div>
+    <div class="ov-card"><div class="ov-icon">&#128196;</div><h3>Markdown = durability</h3><p>Any text editor can read the .md format. Your notes will be readable in 20 years, whoever makes the software.</p></div>
+    <div class="ov-card"><div class="ov-icon">&#129302;</div><h3>Automation</h3><p>JS scripts in templates, SQL-like Dataview queries and shell commands let you generate reports with one click.</p></div>
+  </div>
+</div>
+</section>
+
+<!-- ===== BASIC ===== -->
+<section class="section" id="basic">
+<div class="container">
+  <div class="sec-hdr">
+    <div class="sec-tag c1">// Level 01 — Basic</div>
+    <h2 class="sec-title c1">Foundations of an OSINT vault</h2>
+    <p class="sec-desc">Installation, interface, folder structure, templates and documentation habits. No prior knowledge is assumed.</p>
+  </div>
+
+<!-- L1 -->
+<div class="lcard bg1" id="l1">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c1">01</div>
+  <div class="lmeta">
+    <div class="ltitle">Installing Obsidian and starting it for the first time</div>
+    <div class="ldesc">Download the app, create a vault and get to know every part of the interface — from the sidebar to the editor.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="box warn"><div class="box-icon">&#9888;&#65039;</div><div><strong>OPSEC from the start:</strong> Never sync an OSINT vault through iCloud, Google Drive, OneDrive or Dropbox. Your sources and methods should stay only on your device. If you need syncing, use a local Syncthing or an encrypted external drive.</div></div>
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c1">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Download Obsidian</div>
+<div class="sbody"><p>Go to <strong>obsidian.md</strong> and click the <span class="ui">Download</span> button. The page will detect your system automatically:</p>
+<ul class="chk">
+  <li><strong>Windows:</strong> download <code>.exe</code> (installer) or <code>.zip</code> (portable version — recommended for running from an encrypted drive)</li>
+  <li><strong>macOS:</strong> download <code>.dmg</code>, drag the icon to Applications</li>
+  <li><strong>Linux:</strong> download <code>.AppImage</code>, make it executable: <code>chmod +x Obsidian-*.AppImage</code>, then run it</li>
+</ul>
+<p>Standard installation — <span class="ui">Next &#8594; Install &#8594; Finish</span>. No account is needed for local work.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Optional: prepare an encrypted container</div>
+<div class="sbody"><p>Before you create a vault, it is worth preparing an encrypted place for your data. Options:</p>
+<ul class="chk">
+  <li><strong>Windows:</strong> turn on BitLocker for the drive (Control Panel → BitLocker Drive Encryption) or create a VeraCrypt volume (veracrypt.fr)</li>
+  <li><strong>macOS:</strong> Disk Utility → File → New Image → Image from Folder — choose AES-256 encryption</li>
+  <li><strong>Linux:</strong> <code>cryptsetup</code> + LUKS or EncFS</li>
+</ul>
+<p>You can skip this step at first and come back to it later — Obsidian works with any folder.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Create a new vault — your “data safe”</div>
+<div class="sbody"><p>On first start, Obsidian shows a welcome screen. Choose <span class="ui">Create new vault</span>.</p>
+<div class="obs-ui">
+  <div class="obs-titlebar"><div class="obs-dot r"></div><div class="obs-dot y"></div><div class="obs-dot g"></div><div class="obs-title">Obsidian &mdash; Welcome</div></div>
+  <div style="padding:1rem 1.25rem;color:#c8d8e8;font-family:'Inter',sans-serif;font-size:.82rem">
+    <div style="text-align:center;padding:.75rem 0">
+      <div style="font-size:1.05rem;font-weight:700;margin-bottom:1rem;color:#fff">Open vault</div>
+      <div style="display:flex;flex-direction:column;gap:.5rem;max-width:280px;margin:0 auto">
+        <div style="background:#00d4ff22;border:1px solid #00d4ff44;border-radius:6px;padding:.6rem 1rem;color:#00d4ff;font-weight:600">&#10133; Create new vault</div>
+        <div style="background:#1a2235;border:1px solid #1e2a3a;border-radius:6px;padding:.6rem 1rem;color:#5a7080">&#128193; Open folder as vault</div>
+        <div style="background:#1a2235;border:1px solid #1e2a3a;border-radius:6px;padding:.6rem 1rem;color:#5a7080">&#9729;&#65039; Sign in to sync</div>
+      </div>
+    </div>
+  </div>
+</div>
+<p>In the field <span class="ui">Vault name</span> type: <strong>OSINT-Vault</strong>. In the field <span class="ui">Location</span> click <span class="ui">Browse</span> and point to a folder on the encrypted partition (or any folder). Click <span class="ui">Create</span>.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">4</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Learn the interface — Obsidian's 5 areas</div>
+<div class="sbody">
+<p>Once the vault is created you will see the main window. It has 5 areas:</p>
+<div class="obs-ui">
+  <div class="obs-titlebar"><div class="obs-dot r"></div><div class="obs-dot y"></div><div class="obs-dot g"></div><div class="obs-title">OSINT-Vault &mdash; Obsidian</div></div>
+  <div class="obs-body">
+    <div style="width:26px;background:#0f0f24;border-right:1px solid #2d2d4e;display:flex;flex-direction:column;align-items:center;padding:.4rem 0;gap:.6rem;font-size:.9rem">
+      <span title="Files">&#128193;</span><span title="Search">&#128269;</span><span title="Bookmarks">&#11088;</span><span title="Graph">&#128376;</span><span style="margin-top:auto" title="Settings">&#9881;&#65039;</span>
+    </div>
+    <div class="obs-sidebar">
+      <div style="color:#00d4ff;margin-bottom:.4rem;font-size:.65rem">VAULT FILES</div>
+      <div style="padding:.15rem .3rem">📄 Welcome.md</div>
+      <div style="color:#3a3a6a;font-size:.6rem;margin-top:.6rem">← left column</div>
+    </div>
+    <div class="obs-editor">
+      <div style="color:#a78bfa;margin-bottom:.3rem"># Welcome to Obsidian</div>
+      <div style="color:#5a7080;font-size:.68rem">← middle: note editor</div>
+      <div style="margin-top:.35rem">Here you write and read notes in Markdown format.</div>
+    </div>
+    <div style="width:110px;background:#141428;border-left:1px solid #2d2d4e;padding:.5rem;font-size:.65rem;color:#3a3a6a">
+      <div style="margin-bottom:.3rem">PROPERTIES</div>
+      <div>← right column</div>
+    </div>
+  </div>
+</div>
+<ul class="chk">
+  <li><strong>Left icons (ribbon):</strong> a vertical bar — it switches views (files, search, bookmarks, graph); the ⚙️ icon at the bottom opens Settings</li>
+  <li><strong>Left column (sidebar):</strong> the file explorer — it shows your vault's folders and files, like the system file explorer</li>
+  <li><strong>Middle (editor):</strong> here you write and read notes in Markdown format — this is the main workspace</li>
+  <li><strong>Right column:</strong> note properties (YAML frontmatter), backlinks, local graph</li>
+  <li><strong>Tab bar (at the top):</strong> open notes, like tabs in a browser — you can have several open at once</li>
+</ul>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">5</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Turn off telemetry and set a dark theme</div>
+<div class="sbody">
+<p>Press <kbd>Ctrl</kbd>+<kbd>,</kbd> (comma) or click the ⚙️ icon in the bottom left corner — the Settings window opens. Go to the section <span class="ui">General</span>:</p>
+<ul class="chk"><li>Untick the option <span class="ui">Send usage statistics to Obsidian</span></li></ul>
+<p>Click <span class="ui">Appearance</span> in the left-hand Settings menu:</p>
+<ul class="chk">
+  <li><span class="ui">Base color scheme</span> → choose <strong>Dark</strong></li>
+  <li>Click <span class="ui">Manage</span> next to Themes, search for <strong>Minimal</strong> and install it — clean, professional rendering for PDF export</li>
+</ul>
+<p>Close Settings by clicking <kbd>Esc</kbd>.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">6</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Unlock community plugins</div>
+<div class="sbody">
+<p>By default Obsidian allows only its own plugins. Unlock Community plugins:</p>
+<p>Otw&#243;rz <kbd>Ctrl</kbd>+<kbd>,</kbd> → click <span class="ui">Community plugins</span> in the left-hand menu → click <span class="ui">Turn on community plugins</span> → a warning appears → click <span class="ui">Turn on</span>.</p>
+<div class="box info"><div class="box-icon">&#8505;&#65039;</div><div>Obsidian asks for permission because community plugins have access to your files. Install only plugins with many downloads and active updates — a sign that the community has tested them.</div></div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">7</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Install 4 key starter plugins</div>
+<div class="sbody">
+<p>In the section <span class="ui">Community plugins</span> click <span class="ui">Browse</span>. For each plugin: type its name, click the result, click <span class="ui">Install</span>, wait, click <span class="ui">Enable</span>:</p>
+<div style="margin:.75rem 0"><span class="pill">Templater</span><span class="pill">Dataview</span><span class="pill">Tag Wrangler</span><span class="pill">Calendar</span></div>
+<ul class="chk">
+  <li><strong>Templater</strong> — smart templates with automatically filled fields (date, title, case ID)</li>
+  <li><strong>Dataview</strong> — queries notes like an SQL database: “show me all active entities from the last 7 days”</li>
+  <li><strong>Tag Wrangler</strong> — bulk tag management: rename, merge duplicates, hide rare ones</li>
+  <li><strong>Calendar</strong> — a calendar view with daily intelligence notes</li>
+</ul>
+<p>After installing all four, close the plugin window (<kbd>Esc</kbd>).</p>
+</div></div></div>
+
+</div><!-- /steps -->
+<div class="box ok"><div class="box-icon">&#9989;</div><div><strong>Result of this lesson:</strong> You have Obsidian installed with plugins unlocked, a dark theme and telemetry switched off. You know your way around the interface.</div></div>
+</div><!-- /lbody -->
+</div><!-- /lcard -->
+
+<!-- L2 -->
+<div class="lcard bg1" id="l2">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c1">02</div>
+  <div class="lmeta">
+    <div class="ltitle">Markdown in 10 minutes — the language of OSINT notes</div>
+    <div class="ldesc">Sk&#322;adnia Markdown, wikilinki, tagi, frontmatter YAML &mdash; cztery rzeczy kt&#243;rych u&#380;ywasz codziennie.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="box note"><div class="box-icon">&#128218;</div><div><strong>What is Markdown?</strong> It is a simple way of formatting text with characters such as <code>#</code>, <code>*</code> or <code>-</code>. You write plain text and Obsidian renders it as a formatted document. You can open .md files in any editor — even Notepad.</div></div>
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c1">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Create your first note and turn on Live Preview</div>
+<div class="sbody">
+<p>Press <kbd>Ctrl</kbd>+<kbd>N</kbd> — an empty note opens in the middle panel. The title “Untitled” is editable — type: <strong>Jan Kowalski &mdash; Test</strong> and press <kbd>Enter</kbd>.</p>
+<p>By default Obsidian works in <strong>Live Preview</strong> mode — formatting appears immediately as you write. You can switch to Source mode (raw Markdown) with the ✎ icon in the top right corner of the editor, or to Reading View (clean preview) with the 👀 icon.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Basic syntax — copy out this example</div>
+<div class="sbody">
+<p>Type the text below in the open note and watch Obsidian format it live:</p>
+<div class="code"><span class="tg"># Jan Kowalski</span>        <span class="cm">← H1 heading (section title)</span>
+<span class="tg">## Identifiers</span>     <span class="cm">← H2 heading (subsection)</span>
+<span class="tg">### Analytical notes</span> <span class="cm">&#8592; nag&#322;&#243;wek H3</span>
+
+<span class="kw">**Full name:**</span> Jan Kowalski   <span class="cm">← bold</span>
+<span class="str">*Nickname:*</span> “Kowal”              <span class="cm">← italics</span>
+
+- Email: jan@example.com            <span class="cm">← bulleted list</span>
+- Telefon: nieznany
+- LinkedIn: linkedin.com/in/jkowal
+
+1. Sprawd&#378; WHOIS domeny            <span class="cm">← numbered list</span>
+2. Search social media
+3. Verify the address
+
+&gt; IMPORTANT: entity active since 2022  <span class="cm">← quote / highlighted note</span>
+
+| Platforma | Username   | Status  |  <span class="cm">← table</span>
+|-----------|------------|---------|
+| Twitter   | @jkowal    | aktywny |
+| GitHub    | jkowal-dev | aktywny |
+
+- [x] Zidentyfikowany           <span class="cm">← ticked checkbox</span>
+- [ ] Verified             <span class="cm">← a checkbox to be done</span></div>
+<p>You will need each of these constructs in your OSINT notes. Practise them until you can write them from memory.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Wikilinks — the heart of Obsidian</div>
+<div class="sbody">
+<p>A wikilink is a double square bracket <code>[[note name]]</code>. This is <strong>Obsidian's most important feature</strong> — it creates active links between notes that are visible in the graph:</p>
+<div class="code">Employer: [[Firma XYZ Sp. z o.o.]]
+Associated person: [[Anna Nowak]]
+Event: [[Phishing attack 2024-03-15]]
+With an alias: [[Anna Nowak|A. Nowak]]    <span class="cm">← the text after | is the displayed name</span></div>
+<p>If a note about “Firma XYZ” does not exist yet, the link appears in grey (unresolved). Click it and Obsidian automatically opens a new note with that name.</p>
+<div class="box info"><div class="box-icon">&#128161;</div><div>Start typing <code>[[</code> and Obsidian shows suggestions from all the notes in the vault — just like autocomplete. Type part of the name and choose with the arrow keys.</div></div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">4</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Tags — labels for quick filtering</div>
+<div class="sbody">
+<p>A tag is a word preceded by a hash: <code>#podmiot/osoba</code>. Obsidian treats <code>/</code> as a hierarchy separator:</p>
+<div class="code">#podmiot/osoba         <span class="cm">← entry type</span>
+#status/aktywny        <span class="cm">← state of the investigation</span>
+#priorytet/wysoki      <span class="cm">← urgency</span>
+#zrodlo/linkedin       <span class="cm">← where the information comes from</span></div>
+<p>Type tags directly in the note or in the frontmatter (the field <code>tagi:</code>). In the left panel, under the tag icon, you will see all tags with the number of notes.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">5</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">YAML frontmatter — note metadata as a database</div>
+<div class="sbody">
+<p>Frontmatter is a block at the very top of the note, enclosed in <code>---</code>. Obsidian treats it like database fields — you can query them later with Dataview:</p>
+<div class="code"><span class="cm">---</span>
+<span class="kw">typ:</span> <span class="str">osoba</span>
+<span class="kw">status:</span> <span class="str">aktywny</span>
+<span class="kw">narodowosc:</span> <span class="str">PL</span>
+<span class="kw">data_utworzenia:</span> <span class="str">2024-11-20</span>
+<span class="kw">tagi:</span> <span class="str">[podmiot/osoba, priorytet/wysoki]</span>
+<span class="cm">---</span>
+
+<span class="tg"># Jan Kowalski</span>
+The actual content of the note starts here.</div>
+<p><strong>Important rule:</strong> write YAML keys without Polish characters or spaces — use underscores: <code>data_urodzenia</code>, not <code>data urodzenia</code>. Capital letters in keys can cause problems with Dataview — use lower case.</p>
+</div></div></div>
+
+</div>
+<div class="box ok"><div class="box-icon">&#9989;</div><div><strong>Result:</strong> You know Markdown syntax, wikilinks, tags and frontmatter. That is 95% of what you use every day in Obsidian.</div></div>
+</div></div>
+
+<!-- L3 -->
+<div class="lcard bg1" id="l3">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c1">03</div>
+  <div class="lmeta">
+    <div class="ltitle">Folder structure — an intelligence architecture</div>
+    <div class="ldesc">Design a directory hierarchy that reflects real investigative processes, so that in a year's time you still know where everything is.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="box note"><div class="box-icon">&#128193;</div><div><strong>Why does structure matter?</strong> A chaotic structure means you will find nothing in 3 months. Invest 15 minutes now and save hours later.</div></div>
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c1">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">How to create folders in Obsidian</div>
+<div class="sbody">
+<p>In the left panel (file explorer), click <strong>right-click</strong> on an empty area → choose <span class="ui">New folder</span>. You can also click the folder icon in the explorer's top bar.</p>
+<p><strong>Trick:</strong> Obsidian sorts folders alphabetically. Numbering them (00, 01, 02…) forces a fixed order regardless of name. To create subfolders, right-click <strong>parent folder</strong> &#8594; <span class="ui">New folder</span>.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Create the complete vault structure</div>
+<div class="sbody">
+<div class="code">OSINT-Vault/
+&#9500;&#9472;&#9472; <span class="kw">00_META/</span>              <span class="cm">← templates, scripts, tag taxonomy</span>
+&#9474;   &#9500;&#9472;&#9472; Templates/
+&#9474;   &#9492;&#9472;&#9472; Scripts/
+&#9500;&#9472;&#9472; <span class="kw">01_DOCHODZENIA/</span>       <span class="cm">← active cases</span>
+&#9474;   &#9492;&#9472;&#9472; CASE_001_PRZYK&#321;AD/
+&#9500;&#9472;&#9472; <span class="kw">02_PODMIOTY/</span>          <span class="cm">← entity database</span>
+&#9474;   &#9500;&#9472;&#9472; Osoby/
+&#9474;   &#9500;&#9472;&#9472; Firmy/
+&#9474;   &#9500;&#9472;&#9472; Domeny/
+&#9474;   &#9492;&#9472;&#9472; Konta-SM/
+&#9500;&#9472;&#9472; <span class="kw">03_ZDARZENIA/</span>         <span class="cm">← dated incidents (timeline)</span>
+&#9500;&#9472;&#9472; <span class="kw">04_NARZEDZIA/</span>         <span class="cm">← notes on OSINT tools</span>
+&#9500;&#9472;&#9472; <span class="kw">05_RAPORTY/</span>           <span class="cm">← finished final reports</span>
+&#9492;&#9472;&#9472; <span class="kw">06_ARCHIWUM/</span>          <span class="cm">← closed cases in .zip</span></div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Configure the default folder and the attachment folder</div>
+<div class="sbody">
+<p>Otw&#243;rz <kbd>Ctrl</kbd>+<kbd>,</kbd> &#8594; <span class="ui">Files &amp; Links</span>:</p>
+<ul class="chk">
+  <li><span class="ui">Default location for new notes</span> &#8594; <em>In the folder specified below</em> → type: <code>01_DOCHODZENIA</code></li>
+  <li><span class="ui">Default location for new attachments</span> &#8594; <em>In subfolder under current folder</em> → type: <code>_attachments</code></li>
+</ul>
+<p>Each new note then starts in the right place, and pasted screenshots go to <code>_attachments</code> in the active case folder.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">4</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Create an INDEX file — the entry point of the investigation</div>
+<div class="sbody">
+<p>Right-click the folder <code>CASE_001_PRZYK&#321;AD</code> → <span class="ui">New note</span> → name it <strong>INDEX</strong>. Type:</p>
+<div class="code"><span class="cm">---</span>
+<span class="kw">typ:</span> <span class="str">dochodzenie-index</span>
+<span class="kw">case_id:</span> <span class="str">CASE-001</span>
+<span class="kw">cel:</span> <span class="str">"Op&#322;acono Twoim imieniu"</span>
+<span class="kw">status:</span> <span class="str">aktywny</span>
+<span class="kw">data_otwarcia:</span> <span class="str">2024-11-20</span>
+<span class="kw">priorytet:</span> <span class="str">wysoki</span>
+<span class="cm">---</span>
+
+<span class="tg"># CASE-001 — [Case name]</span>
+
+<span class="tg">## Key entities</span>
+
+- [[Person 1]]
+- [[Company ABC]]
+
+
+
+<span class="tg">## Timeline</span>
+- 2024-11-20: Case opened
+
+<span class="tg">## Task status</span>
+- [ ] Collect OSINT data
+- [ ] Verify sources
+- [ ] Write the report</div>
+</div></div></div>
+
+</div>
+<div class="box ok"><div class="box-icon">&#9989;</div><div><strong>Result:</strong> The vault has a professional structure. You start each new investigation by creating a folder and an INDEX file with a task checklist.</div></div>
+</div></div>
+
+<!-- L4 -->
+<div class="lcard bg1" id="l4">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c1">04</div>
+  <div class="lmeta">
+    <div class="ltitle">Entity templates — intelligence forms</div>
+    <div class="ldesc">Build ready-made forms for people, companies and domains. You will fill in each new entity in 30 seconds.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c1">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Configure Templater — point it to the template folder</div>
+<div class="sbody">
+<p>Otw&#243;rz <kbd>Ctrl</kbd>+<kbd>,</kbd> → click <span class="ui">Templater</span> → in the field <span class="ui">Template folder location</span> type: <strong>00_META/Templates</strong>. Turn on <span class="ui">Trigger Templater on new file creation</span>.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Create a person profile template</div>
+<div class="sbody">
+<p>Right-click the folder <code>00_META/Templates</code> → <span class="ui">New note</span> → name it: <strong>TPL_Osoba</strong>. Paste:</p>
+<div class="code"><span class="cm">---</span>
+<span class="kw">typ:</span> <span class="str">osoba</span>
+<span class="kw">imie_nazwisko:</span> <span class="str">"&lt;% tp.file.title %&gt;"</span>
+<span class="kw">pseudonimy:</span> <span class="str">[]</span>
+<span class="kw">data_urodzenia:</span> <span class="str">""</span>
+<span class="kw">narodowosc:</span> <span class="str">""</span>
+<span class="kw">lokalizacja:</span> <span class="str">""</span>
+<span class="kw">status:</span> <span class="str">aktywny</span>
+<span class="kw">wiarygodnosc:</span> <span class="str">C</span>
+<span class="kw">powiazane_firmy:</span> <span class="str">[]</span>
+<span class="kw">data_utworzenia:</span> <span class="str">&lt;% tp.date.now("YYYY-MM-DD") %&gt;</span>
+<span class="kw">tagi:</span> <span class="str">[podmiot/osoba, status/do-weryfikacji]</span>
+<span class="cm">---</span>
+
+<span class="tg"># &lt;% tp.file.title %&gt;</span>
+
+<span class="tg">## Contact identifiers</span>
+| Typ     | Warto&#347;&#263; | Status   |
+|---------|---------|----------|
+| Email   |         | nieznany |
+| Telefon |         | nieznany |
+| Adres   |         | nieznany |
+
+<span class="tg">## Online profiles</span>
+| Platforma | URL / Username | Aktywny? |
+|-----------|----------------|----------|
+| LinkedIn  |                |          |
+| Twitter/X |                |          |
+| GitHub    |                |          |
+
+<span class="tg">## Connections</span>
+- Employer: [[]]
+- Associates: [[]]
+- Related events: [[]]
+
+<span class="tg">## &#346;r&#243;d&#322;a informacji</span>
+| Date | Source | Information | Reliability |
+|------|--------|-------------|-------------|
+
+<span class="tg">## Analytical notes</span>
+&gt; Enter observations, hypotheses and conclusions here.
+
+<span class="tg">## To verify</span>
+- [ ] Confirm identity
+- [ ] Check social media
+- [ ] Verify connections</div>
+<p>The tag <code>&lt;% tp.file.title %&gt;</code> zostaje zast&#261;piony nazw&#261; pliku &mdash; notatka &#8222;Jan Kowalski&#8221; automatycznie wypelni pole <code>imie_nazwisko</code> and the heading <code>#</code>.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">How to use a template in practice</div>
+<div class="sbody">
+<p><strong>Method 1 — manual:</strong> Open a new note (<kbd>Ctrl</kbd>+<kbd>N</kbd>), give it a name (e.g. “Jan Kowalski”), press <kbd>Ctrl</kbd>+<kbd>P</kbd> → type <strong>Templater: Insert Template</strong> → choose <code>TPL_Osoba</code>.</p>
+<p><strong>Method 2 — automatic (recommended):</strong> In the Templater settings → <span class="ui">Folder Templates</span> → click <strong>+</strong> → set: Folder = <code>02_PODMIOTY/Osoby</code>, Template = <code>TPL_Osoba</code>. Every note created in this folder now gets the person template automatically.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">4</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">The reliability scale — grade sources the way intelligence services do</div>
+<div class="sbody">
+<p>The field <code>wiarygodnosc:</code> in the template uses a scale modelled on intelligence standards:</p>
+<div class="code">A — Confirmed: at least 2 independent sources
+B — Probably true: one reliable source
+C — Possible: cannot be verified, but logically consistent
+D — Doubtful: contradicts other information
+F — False: verified as untrue</div>
+<p>In the final report, cite <strong>only sources graded A and B</strong>. Class C information is a lead for further searching, never a fact.</p>
+</div></div></div>
+
+</div>
+<div class="box ok"><div class="box-icon">&#9989;</div><div><strong>Result:</strong> You document each new entity in 30 seconds. The data goes into the frontmatter, so Dataview can query it automatically later.</div></div>
+</div></div>
+
+<!-- L5 -->
+<div class="lcard bg1" id="l5">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c1">05</div>
+  <div class="lmeta">
+    <div class="ltitle">Tagging and searching — find anything in seconds</div>
+    <div class="ldesc">Build an OSINT tag taxonomy and master advanced full-text search with operators.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c1">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Design a tag hierarchy — write it down once and for all</div>
+<div class="sbody">
+<p>Create the note <code>00_META/Taksonomia-Tag&#243;w.md</code> and copy the structure below. Come back to it whenever you want to add a new tag:</p>
+<div class="code"><span class="tg">## Entity type</span>
+#podmiot/osoba      <span class="cm">← profile of a natural person</span>
+#podmiot/firma      <span class="cm">← company, organisation</span>
+#podmiot/domena     <span class="cm">← domain name, IP, infrastructure</span>
+#podmiot/konto-sm   <span class="cm">← social media account</span>
+
+<span class="tg">## Status</span>
+#status/aktywny
+#status/do-weryfikacji
+#status/zarchiwizowany
+
+<span class="tg">## Information source</span>
+#zrodlo/socialmedia  #zrodlo/whois
+#zrodlo/dns-pasywny  #zrodlo/rejestry-publiczne
+#zrodlo/web-clipper  #zrodlo/shodan
+
+<span class="tg">## Priority</span>
+#priorytet/wysoki  #priorytet/sredni  #priorytet/niski</div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Advanced search — operators</div>
+<div class="sbody">
+<p>Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> to open global search. Obsidian supports operators:</p>
+<div class="code"><span class="cm"># All active people</span>
+tag:#podmiot/osoba tag:#status/aktywny
+
+<span class="cm"># In a specific folder</span>
+path:01_DOCHODZENIA/CASE_001
+
+<span class="cm"># Exclude archived</span>
+tag:#podmiot -tag:#status/zarchiwizowany
+
+<span class="cm"># Line containing a keyword</span>
+line:(email OR telefon)
+
+<span class="cm"># By modification date</span>
+mtime:2024-11-13..2024-11-20</div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c1">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Save searches as bookmarks, and the Quick Switcher</div>
+<div class="sbody">
+<p>After typing a query, click the bookmark icon (🔖) in the top right corner of the search panel → <span class="ui">Save search</span>. To find your bookmarks, click the ⭐ icon in the left bar — one click runs the current filter.</p>
+<p><strong>Quick Switcher:</strong> press <kbd>Ctrl</kbd>+<kbd>O</kbd> — start typing part of a note's name and switch between files without the mouse. It is the fastest way to move around a large vault — practise it from day one.</p>
+</div></div></div>
+
+</div>
+<div class="box ok"><div class="box-icon">&#127919;</div><div><strong>Result of the basic level:</strong> You have a fully working vault — structure, templates, tagging, search. Time for the intermediate level: the relationship graph and automatic Dataview reports.</div></div>
+</div></div>
+
+</div><!-- /container -->
+</section><!-- /basic -->
+<!-- INTER -->
+<section class="section" id="inter" style="background:var(--bg2)">
+<div class="container">
+  <div class="sec-hdr">
+    <div class="sec-tag c2">// Poziom 02 &mdash; &Scaron;rednio-zaawansowany</div>
+    <h2 class="sec-title c2">Relationship graph, Dataview and web clipping</h2>
+    <p class="sec-desc">Visualise the network of relationships, query the vault like a database and import web pages into notes automatically.</p>
+  </div>
+
+<div class="lcard bg2c" id="l6">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c2">06</div>
+  <div class="lmeta">
+    <div class="ltitle">Graph View — a map of intelligence relationships</div>
+    <div class="ldesc">Configure the graph, colour nodes by entity type, and learn the technique of pivoting through the network.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="box note"><div class="box-icon">&#128376;</div><div><strong>What is Graph View?</strong> A visualisation of all wikilinks as nodes (notes) and edges (links). The more links a note has, the larger its node. An entity connected to many people will be a central hub.</div></div>
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c2">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Global Graph vs Local Graph</div>
+<div class="sbody">
+<ul class="chk">
+  <li><strong>Global Graph</strong> (<kbd>Ctrl</kbd>+<kbd>G</kbd>) — the whole vault. For a bird's-eye view.</li>
+  <li><strong>Local Graph</strong> (the graph icon in the top right corner) — only notes linked to the one currently open. The main analytical tool — the equivalent of "Expand" in Maltego.</li>
+</ul>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c2">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Configuring filters and Display</div>
+<div class="sbody">
+<p>The panel to the right of the graph — section <span class="ui">Filters</span>:</p>
+<ul class="chk">
+  <li>Search: <code>tag:#podmiot</code> — show entities only</li>
+  <li>Turn on <span class="ui">Tags</span> — tag nodes shown separately</li>
+  <li>Wy&#322;&#261;cz <span class="ui">Orphans</span> — hide notes without links</li>
+</ul>
+<p>Section <span class="ui">Display</span>: Node size 8, Link thickness 2, turn on <span class="ui">Arrow</span>.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c2">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Colouring nodes by entity type</div>
+<div class="sbody">
+<p>Graph panel → section <span class="ui">Groups</span> &#8594; <span class="ui">New group</span>:</p>
+<div class="code">tag:#podmiot/osoba  → colour: <span class="str">#00d4ff</span>  (blue)
+tag:#podmiot/firma  → colour: <span class="str">#a78bfa</span>  (purple)
+tag:#podmiot/domena → colour: <span class="str">#f97316</span>  (orange)
+tag:#priorytet/wysoki → colour: <span class="str">#ef4444</span> (red)</div>
+<p>The graph becomes a readable colour map — entity types and the density of links are visible at once.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c2">4</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">The pivot technique — navigating the network</div>
+<div class="sbody">
+<p>Open the Local Graph next to a person's note. Set <span class="ui">Depth</span> to 2. Click <strong>twice</strong> on a company node — Obsidian opens its note and the graph refreshes around it. You move through the network node by node, as in Maltego.</p>
+<div class="box info"><div class="box-icon">&#128161;</div><div>Put the Local Graph in a separate panel (drag the tab to the side) — editor on the left, graph on the right. As you edit notes, you see the network change live.</div></div>
+</div></div></div>
+
+</div></div></div>
+
+<!-- L7 Dataview -->
+<div class="lcard bg2c" id="l7">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c2">07</div>
+  <div class="lmeta">
+    <div class="ltitle">Dataview — SQL for your notes</div>
+    <div class="ldesc">Queries that automatically aggregate data from dozens of notes. Build live intelligence dashboards.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="box note"><div class="box-icon">&#128202;</div><div><strong>What is Dataview?</strong> A plugin that treats the vault as a database. Each frontmatter field becomes a column. You ask: "Show me all active people sorted from newest".</div></div>
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c2">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">First table — active entities</div>
+<div class="sbody">
+<p>Create the note <code>00_META/Dashboard.md</code> and copy:</p>
+<div class="code">```dataview
+TABLE imie_nazwisko, narodowosc, lokalizacja, status
+FROM "02_PODMIOTY/Osoby"
+WHERE status = "aktywny"
+SORT data_utworzenia DESC
+```</div>
+<p>Obsidian renders a live table of all notes in the Osoby (People) folder with the status aktywny (active).</p>
+<div class="box info"><div class="box-icon">&#8505;&#65039;</div><div>Fields in a query must be <strong>identical</strong> the same as the frontmatter keys in the entity notes. Dataview is sensitive to letter case and characters.</div></div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c2">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Verification list and statistics</div>
+<div class="sbody">
+<div class="code">```dataview
+LIST file.link
+FROM #status/do-weryfikacji
+SORT file.mtime ASC
+LIMIT 15
+```
+
+```dataview
+TABLE WITHOUT ID status, length(rows) AS "Count"
+FROM "02_PODMIOTY"
+WHERE status
+GROUP BY status
+```</div>
+<p>The first query lists the 15 notes that have gone longest without an update. The second summarises entities by status.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c2">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">A complete OSINT Dashboard</div>
+<div class="sbody">
+<div class="code"><span class="tg"># OSINT Dashboard</span>
+
+<span class="tg">## Statistics</span>
+```dataview
+TABLE WITHOUT ID status, length(rows) AS "Entities"
+FROM "02_PODMIOTY"
+GROUP BY status
+```
+
+<span class="tg">## Priorities — urgent</span>
+```dataview
+LIST file.link
+FROM #status/do-weryfikacji AND #priorytet/wysoki
+SORT file.mtime ASC
+```
+
+<span class="tg">## Active investigations</span>
+```dataview
+TABLE cel, status, data_otwarcia
+FROM "01_DOCHODZENIA"
+WHERE status = "aktywny"
+SORT data_otwarcia DESC
+```</div>
+<p>Save the Dashboard as a bookmark (<kbd>Ctrl</kbd>+<kbd>D</kbd>) — the start screen of every session.</p>
+</div></div></div>
+
+</div></div></div>
+
+<!-- L8 Web Clipper -->
+<div class="lcard bg2c" id="l8">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c2">08</div>
+  <div class="lmeta">
+    <div class="ltitle">Web Clipper and source archiving</div>
+    <div class="ldesc">Install the browser extension and archive pages as notes with one click.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c2">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Installing and configuring Web Clipper</div>
+<div class="sbody">
+<p>Install the official extension <strong>Obsidian Web Clipper</strong> from your browser's store (Chrome/Firefox/Edge/Brave). Click the icon → choose the vault <strong>OSINT-Vault</strong>. Obsidian must be running while you clip.</p>
+<p>In the extension's settings → <span class="ui">Templates</span> → create a template called "OSINT Source":</p>
+<div class="code"><span class="cm">---</span>
+<span class="kw">typ:</span> <span class="str">zrodlo-web</span>
+<span class="kw">url:</span> <span class="str">"{{url}}"</span>
+<span class="kw">tytul_strony:</span> <span class="str">"{{title}}"</span>
+<span class="kw">data_archiwizacji:</span> <span class="str">"{{date:YYYY-MM-DD}}"</span>
+<span class="kw">wiarygodnosc:</span> <span class="str">C</span>
+<span class="kw">tagi:</span> <span class="str">[zrodlo/web-clipper, status/do-weryfikacji]</span>
+<span class="cm">---</span>
+
+<span class="tg"># {{title}}</span>
+**URL:** {{url}}
+
+<span class="tg">## Tre&#347;&#263;</span>
+{{content}}
+
+<span class="tg">## My notes</span></div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c2">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">SingleFile — archiving a full page</div>
+<div class="sbody">
+<p>For critical evidence (social media posts, entity websites), install the extension <strong>SingleFile</strong> — it saves the complete HTML page as a single file with styles and images. Save it to <code>_attachments</code> and link it:</p>
+<div class="code">[[_attachments/linkedin-jan-kowalski-20241120.html|Profil LinkedIn &mdash; archiwum]]</div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c2">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Kanban — an investigation management board</div>
+<div class="sbody">
+<p>Install <span class="pill">obsidian-kanban</span>. Create the note <code>00_META/Kanban-Sprawy.md</code> &#8594; <kbd>Ctrl</kbd>+<kbd>P</kbd> &#8594; <span class="ui">Kanban: Create new board</span>. Columns:</p>
+<div class="code">📥 New → 🔍 OSINT active → 📝 Analysis → ✅ Report → 🗄 Closed</div>
+<p>Each card is a link to a case: <code>[[CASE_001_PRZYK&#321;AD]]</code>.</p>
+</div></div></div>
+
+</div>
+<div class="box ok"><div class="box-icon">&#9989;</div><div><strong>Result of the intermediate level:</strong> The vault has come alive — the graph visualises relationships, Dataview queries the data, Web Clipper imports evidence.</div></div>
+</div></div>
+
+</div></section>
+<!-- ADVANCED -->
+<section class="section" id="adv">
+<div class="container">
+  <div class="sec-hdr">
+    <div class="sec-tag c3">// Level 03 — Advanced</div>
+    <h2 class="sec-title c3">Automation, scripts and reporting</h2>
+    <p class="sec-desc">JavaScript scripts, the DataviewJS API, integration with OSINT tools and an automatic reporting pipeline.</p>
+  </div>
+
+<!-- L9 Templater JS -->
+<div class="lcard bg3c" id="l9">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c3">09</div>
+  <div class="lmeta">
+    <div class="ltitle">Templater — JavaScript scripts in templates</div>
+    <div class="ldesc">Generate case IDs automatically, create subfolders and build interactive menus for choosing entities.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c3">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Two kinds of Templater tags</div>
+<div class="sbody">
+<ul class="chk">
+  <li><code>&lt;% ... %&gt;</code> — insert the result of an expression (date, file title, function result)</li>
+  <li><code>&lt;%* ... *%&gt;</code> — run JavaScript code — logic, loops, file operations</li>
+</ul>
+<p>Built-in variables: <code>tp.file.title</code>, <code>tp.date.now("YYYY-MM-DD")</code>, <code>tp.system.prompt("Question")</code>, <code>tp.system.suggester(labels, values)</code>.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Case ID generator script</div>
+<div class="sbody">
+<p>Settings &#8594; Templater &#8594; <span class="ui">Script files folder location</span> → type: <code>00_META/Scripts</code>. Utw&#243;rz <code>00_META/Scripts/caseId.js</code>:</p>
+<div class="code"><span class="cm">// Generates a unique ID: CASE-202411-1234</span>
+<span class="kw">function</span> caseId() {
+  <span class="kw">const</span> now = <span class="kw">new</span> Date();
+  <span class="kw">const</span> y = now.getFullYear();
+  <span class="kw">const</span> m = String(now.getMonth() + 1).padStart(2, <span class="str">'0'</span>);
+  <span class="kw">const</span> r = Math.floor(Math.random() * 9000) + 1000;
+  <span class="kw">return</span> <span class="str">`CASE-${y}${m}-${r}`</span>;
+}
+module.exports = caseId;</div>
+<p>Calling it in a template: <code>&lt;% tp.user.caseId() %&gt;</code></p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">An interactive investigation template with an automatic folder</div>
+<div class="sbody">
+<p>Utw&#243;rz <code>00_META/Templates/TPL_Dochodzenie.md</code>:</p>
+<div class="code">&lt;%*
+<span class="kw">const</span> id = tp.user.caseId();
+<span class="kw">const</span> nazwa = <span class="kw">await</span> tp.system.prompt(<span class="str">"Case name:"</span>);
+<span class="kw">const</span> cel = <span class="kw">await</span> tp.system.prompt(<span class="str">"Objective of the investigation:"</span>);
+<span class="kw">const</span> prio = <span class="kw">await</span> tp.system.suggester(
+  [<span class="str">"High"</span>, <span class="str">"Medium"</span>, <span class="str">"Low"</span>],
+  [<span class="str">"wysoki"</span>, <span class="str">"sredni"</span>, <span class="str">"niski"</span>]
+);
+<span class="kw">const</span> folder = <span class="str">`01_DOCHODZENIA/${id}_${nazwa}`</span>;
+<span class="kw">await</span> tp.file.move(folder + <span class="str">"/INDEX"</span>);
+<span class="kw">await</span> app.vault.createFolder(folder + <span class="str">"/_attachments"</span>);
+*%&gt;
+<span class="cm">---</span>
+<span class="kw">case_id:</span> <span class="str">"&lt;% id %&gt;"</span>
+<span class="kw">cel:</span> <span class="str">"&lt;% cel %&gt;"</span>
+<span class="kw">priorytet:</span> <span class="str">&lt;% prio %&gt;</span>
+<span class="kw">status:</span> <span class="str">aktywny</span>
+<span class="kw">data_otwarcia:</span> <span class="str">&lt;% tp.date.now("YYYY-MM-DD") %&gt;</span>
+<span class="cm">---</span>
+
+<span class="tg"># &lt;% id %&gt; &mdash; &lt;% nazwa %&gt;</span>
+<span class="tg">## Tasks</span>
+- [ ] Collect OSINT data
+- [ ] Verify sources
+- [ ] Analyse relationships
+- [ ] Write the report</div>
+<p>Usage: <kbd>Ctrl</kbd>+<kbd>N</kbd> &#8594; <kbd>Ctrl</kbd>+<kbd>P</kbd> → Templater → TPL_Dochodzenie. Obsidian asks for a name and objective, creates the folder and moves the note.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">4</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Hotkeys for templates</div>
+<div class="sbody">
+<p>Settings &#8594; Templater &#8594; <span class="ui">Template Hotkeys</span> &#8594; <strong>+</strong>:</p>
+<ul class="chk">
+  <li><kbd>Alt</kbd>+<kbd>O</kbd> &#8594; TPL_Osoba</li>
+  <li><kbd>Alt</kbd>+<kbd>F</kbd> &#8594; TPL_Firma</li>
+  <li><kbd>Alt</kbd>+<kbd>D</kbd> &#8594; TPL_Dochodzenie</li>
+</ul>
+</div></div></div>
+
+</div></div></div>
+
+<!-- L10 DataviewJS -->
+<div class="lcard bg3c" id="l10">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c3">10</div>
+  <div class="lmeta">
+    <div class="ltitle">DataviewJS — advanced intelligence aggregation</div>
+    <div class="ldesc">The Dataview JavaScript API: alerts about stale data, relationship matrices and an activity heatmap.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c3">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">DQL vs DataviewJS — when to use which</div>
+<div class="sbody">
+<p>Ordinary Dataview (DQL) is enough for about 90% of tasks. DataviewJS (the block <code>```dataviewjs</code>) use it when:</p>
+<ul class="chk">
+  <li>You need <strong>calculations</strong> (e.g. how many days have passed since an update)</li>
+  <li>You want <strong>conditional formatting</strong> (underline in red if...)</li>
+  <li>You are building <strong>nested aggregations</strong> impossible in DQL</li>
+</ul>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Alert — entities without an update for &gt;7 days</div>
+<div class="sbody">
+<div class="code">```dataviewjs
+<span class="kw">const</span> DAYS = 7;
+<span class="kw">const</span> stale = dv.pages(<span class="str">'#podmiot AND #status/aktywny'</span>)
+  .where(p => (Date.now() - p.file.mtime) / 86400000 > DAYS);
+
+<span class="kw">if</span> (stale.length === 0) {
+  dv.paragraph(<span class="str">"✅ All active entities are up to date."</span>);
+} <span class="kw">else</span> {
+  dv.header(4, <span class="str">`⚠️ ${stale.length} entities without an update for &gt;${DAYS} days:`</span>);
+  dv.table([<span class="str">"Entity"</span>, <span class="str">"Last change"</span>],
+    stale.map(p => [p.file.link, p.file.mtime.toFormat(<span class="str">"dd.MM.yyyy"</span>)]));
+}
+```</div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Person → company relationship matrix</div>
+<div class="sbody">
+<div class="code">```dataviewjs
+<span class="kw">const</span> osoby = dv.pages(<span class="str">'"02_PODMIOTY/Osoby"'</span>)
+  .where(p => p.powiazane_firmy?.length > 0);
+dv.table([<span class="str">"Person"</span>, <span class="str">"Associated companies"</span>, <span class="str">"Status"</span>],
+  osoby.map(p => [
+    p.file.link,
+    dv.array(p.powiazane_firmy).join(<span class="str">", "</span>),
+    p.status
+  ])
+);
+```</div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">4</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Heatmap of data collection activity</div>
+<div class="sbody">
+<div class="code">```dataviewjs
+<span class="kw">const</span> byDay = {};
+dv.pages(<span class="str">'#zrodlo'</span>).forEach(p => {
+  <span class="kw">const</span> d = p.data_archiwizacji?.toString().slice(0,10);
+  <span class="kw">if</span>(d) byDay[d] = (byDay[d]||0)+1;
+});
+<span class="kw">const</span> sorted = Object.entries(byDay).sort().slice(-30);
+dv.table([<span class="str">"Date"</span>, <span class="str">"New sources"</span>, <span class="str">"Chart"</span>],
+  sorted.map(([d,n]) => [d, n, <span class="str">"&#9608;"</span>.repeat(Math.min(n,20))]));
+```</div>
+</div></div></div>
+
+</div></div></div>
+
+<!-- L11 Integrations -->
+<div class="lcard bg3c" id="l11">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c3">11</div>
+  <div class="lmeta">
+    <div class="ltitle">Integration with OSINT tools — Shodan, Maltego</div>
+    <div class="ldesc">Import results from external tools into the vault automatically with Python scripts and Shell Commands.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="box warn"><div class="box-icon">&#9888;&#65039;</div><div><strong>API key security:</strong> NEVER paste API keys (Shodan, VirusTotal, Censys) into files in the vault. Use environment variables: <code>os.environ['SHODAN_KEY']</code>.</div></div>
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c3">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Shell Commands — run scripts from Obsidian</div>
+<div class="sbody">
+<p>Install <span class="pill">obsidian-shellcommands</span>. Settings &#8594; Shell Commands &#8594; <span class="ui">New shell command</span>:</p>
+<div class="code"><span class="cm">Windows: a terminal in the vault</span>
+start cmd /k "cd /d {{vault_path}}"
+<span class="cm">macOS/Linux:</span>
+open -a Terminal {{vault_path}}</div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Python script — Shodan → domain note</div>
+<div class="sbody">
+<div class="code"><span class="kw">import</span> shodan, os, sys
+<span class="kw">from</span> datetime <span class="kw">import</span> datetime
+
+api = shodan.Shodan(os.environ[<span class="str">'SHODAN_KEY'</span>])
+ip, vault = sys.argv[1], sys.argv[2]
+host = api.host(ip)
+ports = [
+  <span class="str">f"- **{s['port']}/{s['transport']}** &mdash; {s.get('product','?')}"</span>
+  <span class="kw">for</span> s <span class="kw">in</span> host[<span class="str">'data'</span>]
+]
+lines = [
+  <span class="str">"---"</span>,
+  <span class="str">f"typ: infrastruktura"</span>,
+  <span class="str">f"ip: \"{host['ip_str']}\""</span>,
+  <span class="str">f"org: \"{host.get('org','?')}\""</span>,
+  <span class="str">f"kraj: \"{host.get('country_name','?')}\""</span>,
+  <span class="str">f"ostatni_skan: \"{datetime.now().strftime('%Y-%m-%d')}\""</span>,
+  <span class="str">"tagi: [podmiot/ip, zrodlo/shodan, status/do-weryfikacji]"</span>,
+  <span class="str">"---"</span>,
+  <span class="str">f"# {host['ip_str']}"</span>,
+  <span class="str">""</span>,
+  <span class="str">"## Open ports"</span>,
+] + ports + [<span class="str">""</span>, <span class="str">"## Analytical notes"</span>]
+path = <span class="str">f"{vault}/02_PODMIOTY/Domeny/{ip}.md"</span>
+open(path, <span class="str">'w'</span>, encoding=<span class="str">'utf-8'</span>).write(<span class="str">'\n'</span>.join(lines))</div>
+<p>Shell Command in Obsidian: <code>python ~/scripts/shodan.py {{prompt:IP}} {{vault_path}}</code></p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Export from Maltego CSV → Obsidian notes</div>
+<div class="sbody">
+<p>In Maltego: right-click the graph → <span class="ui">Export Graph &#8594; CSV</span>. Then:</p>
+<div class="code"><span class="kw">import</span> csv, os
+TYPE_MAP = {
+  <span class="str">'Person'</span>: (<span class="str">'02_PODMIOTY/Osoby'</span>, <span class="str">'podmiot/osoba'</span>),
+  <span class="str">'Domain'</span>: (<span class="str">'02_PODMIOTY/Domeny'</span>, <span class="str">'podmiot/domena'</span>),
+  <span class="str">'Company'</span>: (<span class="str">'02_PODMIOTY/Firmy'</span>, <span class="str">'podmiot/firma'</span>),
+}
+VAULT = <span class="str">"/sciezka/OSINT-Vault"</span>
+<span class="kw">with</span> open(<span class="str">'maltego_export.csv'</span>, encoding=<span class="str">'utf-8'</span>) <span class="kw">as</span> f:
+  <span class="kw">for</span> row <span class="kw">in</span> csv.DictReader(f):
+    folder, tag = TYPE_MAP.get(row[<span class="str">'Type'</span>], (<span class="str">'02_PODMIOTY'</span>, <span class="str">'podmiot/inne'</span>))
+    val = row[<span class="str">'Value'</span>]
+    lines = [
+      <span class="str">"---"</span>,
+      <span class="str">f"typ: {row['Type'].lower()}"</span>,
+      <span class="str">f"wartosc: \"{val}\""</span>,
+      <span class="str">f"tagi: [{tag}, zrodlo/maltego, status/do-weryfikacji]"</span>,
+      <span class="str">"---"</span>,
+      <span class="str">f"# {val}"</span>,
+      <span class="str">""</span>,
+      <span class="str">"> Imported from Maltego. Needs verification."</span>
+    ]
+    safe = val.replace(<span class="str">'/'</span>,<span class="str">'-'</span>)[:80]
+    open(<span class="str">f"{VAULT}/{folder}/{safe}.md"</span>,<span class="str">'w'</span>).write(<span class="str">'\n'</span>.join(lines))</div>
+</div></div></div>
+
+</div></div></div>
+
+<!-- L12 Reporting -->
+<div class="lcard bg3c" id="l12">
+<div class="lhdr" onclick="tog(this)">
+  <div class="lnum c3">12</div>
+  <div class="lmeta">
+    <div class="ltitle">The reporting pipeline — an OSINT report with one command</div>
+    <div class="ldesc">A report template with Dataview, PDF and DOCX export through Pandoc, archiving of closed cases.</div>
+  </div>
+  <div class="lchev">&#9662;</div>
+</div>
+<div class="lbody">
+<div class="steps">
+
+<div class="step"><div class="sline"><div class="snum c3">1</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Final report template with Dataview</div>
+<div class="sbody">
+<div class="code"><span class="cm">---</span>
+<span class="kw">typ:</span> <span class="str">report</span>
+<span class="kw">data_raportu:</span> <span class="str">&lt;% tp.date.now("YYYY-MM-DD") %&gt;</span>
+<span class="kw">klasyfikacja:</span> <span class="str">POUFNE</span>
+<span class="cm">---</span>
+
+<span class="tg"># OSINT report — &lt;% tp.file.title %&gt;</span>
+
+<span class="tg">## 1. Executive summary</span>
+&gt; Write a summary of 3-5 sentences.
+
+<span class="tg">## 2. Entities analysed</span>
+```dataview
+TABLE imie_nazwisko, narodowosc, status, wiarygodnosc
+FROM "02_PODMIOTY"
+WHERE status != "zarchiwizowany"
+SORT typ ASC
+```
+
+<span class="tg">## 3. Verified sources</span>
+```dataview
+TABLE url, data_archiwizacji, wiarygodnosc
+FROM #zrodlo/web-clipper
+WHERE wiarygodnosc != "F"
+SORT wiarygodnosc ASC
+```
+
+<span class="tg">## 4. To verify</span>
+```dataview
+LIST file.link
+FROM #status/do-weryfikacji
+```
+
+<span class="tg">## 5. Recommendations</span>
+
+<span class="tg">## 6. Limitations of the analysis</span></div>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">2</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Exporting to PDF from Obsidian</div>
+<div class="sbody">
+<p>Open the note in Reading View (the 👀 icon) → <kbd>Ctrl</kbd>+<kbd>P</kbd> → type <strong>Export to PDF</strong>. Obsidian renders Markdown and Dataview tables into one PDF file. The Minimal theme looks best.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">3</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">Exporting to DOCX through Pandoc</div>
+<div class="sbody">
+<p>Install Pandoc (pandoc.org). Shell Command:</p>
+<div class="code">pandoc "{{file_path}}" \
+  --from markdown+yaml_metadata_block \
+  --to docx \
+  --reference-doc="{{vault_path}}/00_META/raport_szablon.docx" \
+  --toc --toc-depth=2 \
+  -o "{{vault_path}}/05_RAPORTY/{{file_name}}.docx"</div>
+<p><code>raport_szablon.docx</code> is an empty Word document with your styles and logo. Pandoc applies them to the Markdown content.</p>
+</div></div></div>
+
+<div class="step"><div class="sline"><div class="snum c3">4</div><div class="svline"></div></div>
+<div class="scontent"><div class="stitle">The full workflow — from note to report</div>
+<div class="sbody">
+<div class="code"><span class="tg">1. NEW CASE</span>
+   Alt+D → Templater: name, objective, priority
+   → Auto folder CASE-202411-XXXX/
+   → INDEX.md with a checklist
+
+<span class="tg">2. DATA COLLECTION</span>
+   • Web Clipper → pages as notes
+   • Alt+O / Alt+F → entities from templates
+   • Shell Command "Shodan IP" → infrastructure
+   • SingleFile → HTML archive
+
+<span class="tg">3. ANALYSIS</span>
+   • Dashboard.md → gaps and priorities
+   • Local Graph → pivot through the network
+   • DataviewJS alert → stale entries
+
+<span class="tg">4. REPORT</span>
+   • TPL_Raport → automatic Dataview tables
+   • Export PDF or Pandoc DOCX
+
+<span class="tg">5. ARCHIVING</span>
+   • Shell Command: ZIP + delete the folder
+   • Vault clean and ready</div>
+</div></div></div>
+
+</div>
+<div class="box ok"><div class="box-icon">&#127919;</div><div><strong>Congratulations!</strong> You have a fully automated intelligence vault. From the first note to the finished PDF report — all inside one local, encrypted system.</div></div>
+</div></div>
+
+</div></section>
+
+<!-- PLUGINS REF -->
+<section class="section" style="background:var(--bg2)">
+<div class="container">
+  <div class="sec-hdr">
+    <div class="sec-tag" style="color:var(--muted)">// Ecosystem</div>
+    <h2 class="sec-title">Recommended plugins — a map of the ecosystem</h2>
+  </div>
+  <div class="ov-grid">
+    <div class="ov-card"><div style="font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--gold);margin-bottom:.65rem">DATA COLLECTION</div><ul class="chk"><li>Obsidian Web Clipper (official)</li><li>Tag Wrangler — taxonomy</li><li>Calendar — daily log</li></ul></div>
+    <div class="ov-card"><div style="font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--gold);margin-bottom:.65rem">ORGANISATION</div><ul class="chk"><li>Templater — templates with JS</li><li>Kanban — case boards</li><li>Timelines — timeline</li></ul></div>
+    <div class="ov-card"><div style="font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--gold);margin-bottom:.65rem">ANALYSIS</div><ul class="chk"><li>Dataview — SQL for notes</li><li>Graph Analysis — network metrics</li><li>Excalidraw — hand-drawn maps</li></ul></div>
+    <div class="ov-card"><div style="font-family:'JetBrains Mono',monospace;font-size:.75rem;color:var(--gold);margin-bottom:.65rem">AUTOMATION</div><ul class="chk"><li>Shell Commands — external scripts</li><li>Periodic Notes — recurring reports</li><li>Pandoc — DOCX/PDF export</li></ul></div>
+  </div>
+</div>
+</section>
+
+<footer>
+  <div class="flogo">&#11041; OBSIDIAN &times; OSINT</div>
+  <p>The course is based on best practice in open-source intelligence analysis.</p>
+  <p style="margin-top:.4rem">All techniques concern only legal, public data sources.</p>
+</footer>
+
+<script>
+function tog(hdr){hdr.closest('.lcard').classList.toggle('open');}
+window.addEventListener('scroll',()=>{
+  const t=document.body.scrollHeight-window.innerHeight;
+  document.getElementById('prog').style.transform=`scaleX(${window.scrollY/t})`;
+});
+['l1','l6','l9'].forEach(id=>{const el=document.getElementById(id);if(el)el.classList.add('open');});
+</script>
+</body>
+</html>

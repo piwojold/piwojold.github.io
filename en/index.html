@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biały Wywiad // OSINT Academy</title>
+<meta name="description" content="OSINT tools, courses and training. Everything runs in the browser, with no installation and no login.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<style>
+:root{
+  --bg:#0f1210;--panel:#171b18;--panel2:#1d221e;--ink:#e3e8e0;--muted:#8d978b;
+  --line:#2a312b;--accent:#8fb573;--tool:#8fb573;--course:#d9a441;--training:#7ea8ea;
+}
+@media (prefers-color-scheme: light){
+  :root{--bg:#eef0ec;--panel:#f8f9f6;--panel2:#ffffff;--ink:#1d221d;--muted:#5d665c;
+    --line:#cfd5cb;--accent:#3d5a3a;--tool:#3d5a3a;--course:#8a5a00;--training:#1c4f96;}
+}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 'IBM Plex Sans',system-ui,sans-serif}
+a{color:inherit}
+.wrap{max-width:1280px;margin:0 auto;padding:0 40px}
+.mono{font-family:'IBM Plex Mono',monospace;letter-spacing:.12em;text-transform:uppercase}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* nawigacja */
+.nav{border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;padding-bottom:22px}
+.brand{font-size:13px;font-weight:500;color:var(--accent);text-decoration:none}
+.nav ul{display:flex;gap:28px;margin:0;padding:0;list-style:none}
+.nav ul a{font-size:13px;letter-spacing:.06em;color:var(--muted);text-decoration:none}
+.nav ul a:hover{color:var(--ink)}
+
+/* powitanie */
+.hero{padding:104px 0 72px}
+.hello{font-size:14px;font-weight:500;color:var(--accent);margin:0}
+h1{font:700 clamp(56px,9vw,120px)/.92 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:22px 0}
+.lead{font-size:20px;line-height:1.55;color:var(--muted);max-width:680px;margin:0}
+.facts{display:flex;flex-wrap:wrap;gap:10px;margin:32px 0 0;padding:0;list-style:none}
+.facts li{font-size:12px;letter-spacing:.08em;color:var(--muted);border:1px solid var(--line);border-radius:3px;padding:8px 12px}
+
+/* nagłówki sekcji */
+.sec-h{display:flex;align-items:center;gap:16px;font-size:13px;font-weight:500;margin:0 0 24px}
+.sec-h::after{content:"";flex:1;height:1px;background:var(--line)}
+
+/* kafelki kategorii */
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:0 0 72px;padding:0;list-style:none}
+.tile{position:relative;display:flex;flex-direction:column;height:100%;background:var(--panel);border:1px solid var(--line);
+  border-top:4px solid var(--kind);border-radius:4px;padding:26px 28px;transition:background .15s,transform .15s,border-color .15s}
+.tile:hover{background:var(--panel2);transform:translateY(-3px);border-color:var(--muted);border-top-color:var(--kind)}
+.tile-top{display:flex;align-items:center;justify-content:space-between;margin-bottom:18px}
+.ico{display:grid;place-items:center;width:52px;height:52px;background:var(--panel2);border:1px solid var(--line);border-radius:4px;color:var(--kind)}
+.ico svg{width:28px;height:28px}
+.num{font-size:13px;color:var(--muted)}
+.count{font-size:12px;font-weight:500;color:var(--kind);margin:0}
+.tile h2{font:700 44px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;margin:8px 0}
+.tile h2 a{text-decoration:none}
+.tile h2 a::after{content:"";position:absolute;inset:0;z-index:0} /* cały kafelek klikalny */
+.tile p{font-size:15px;line-height:1.55;color:var(--muted);margin:0 0 18px}
+.items{list-style:none;margin:0 0 auto;padding:0;position:relative;z-index:1}
+.items li{border-top:1px solid var(--line)}
+.items a{display:flex;gap:10px;padding:9px 0;font-size:14px;font-weight:500;text-decoration:none}
+.items a::before{content:"›";font-family:'IBM Plex Mono',monospace;color:var(--kind)}
+.items a:hover{color:var(--kind)}
+.go{margin-top:22px;font-size:13px;font-weight:500;letter-spacing:.1em;color:var(--kind)}
+
+/* skróty */
+.quick{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:0 0 32px;padding:0;list-style:none}
+.q{display:block;height:100%;background:var(--panel);border:1px solid var(--line);border-left:3px solid var(--kind);border-radius:4px;
+  padding:18px 20px;text-decoration:none;transition:background .15s,transform .15s}
+.q:hover{background:var(--panel2);transform:translateY(-2px)}
+.q .kind{font-size:11px;font-weight:500;letter-spacing:.14em;color:var(--kind)}
+.q h3{font:600 24px/1.1 'Barlow Condensed',sans-serif;margin:6px 0 4px}
+.q p{font-size:13px;color:var(--muted);margin:0}
+
+.all{display:inline-block;margin:0 0 88px;font-size:13px;font-weight:500;color:var(--accent);text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:3px}
+
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;padding-top:24px;padding-bottom:40px;font:400 12px/1.6 'IBM Plex Mono',monospace;letter-spacing:.04em;color:var(--muted)}
+
+@media (max-width:1000px){.tiles{grid-template-columns:1fr 1fr}.quick{grid-template-columns:1fr 1fr}}
+@media (max-width:680px){
+  .wrap{padding:0 20px}
+  .nav ul{display:none}.brand{font-size:11px}
+  .hero{padding:48px 0 40px}.lead{font-size:17px}
+  .tiles,.quick{grid-template-columns:1fr;gap:16px}
+  .tiles{margin-bottom:48px}
+}
+@media (prefers-reduced-motion: reduce){.tile,.q{transition:none}.tile:hover,.q:hover{transform:none}}
+</style>
+</head>
+<body>
+<nav class="nav" aria-label="Main"><div class="wrap">
+  <a class="brand mono" href="./">Biały Wywiad // OSINT Academy</a>
+  <ul id="navlinks"><li><a class="mono" href="katalog.html">All materials</a></li><li><a class="mono" href="../" hreflang="pl">Polski</a></li></ul>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <p class="hello mono">// Welcome</p>
+  <h1>Biały Wywiad</h1>
+  <p class="lead">Tools, courses and training in open-source intelligence. Everything runs in the browser, with no installation and no login. Choose where to start.</p>
+  <ul class="facts mono" id="facts"></ul>
+</div></header>
+
+<main class="wrap">
+  <h2 class="sec-h mono" id="h-kierunek">Choose a direction</h2>
+  <ul class="tiles" id="tiles" aria-labelledby="h-kierunek"></ul>
+
+  <h2 class="sec-h mono" id="h-skroty">Most opened</h2>
+  <ul class="quick" id="quick" aria-labelledby="h-skroty"></ul>
+
+  <a class="all mono" href="katalog.html">All materials with search →</a>
+
+  <noscript><p><a href="katalog.html">Go to the list of all materials</a></p></noscript>
+</main>
+
+<footer><div class="wrap"><span>Biały Wywiad // OSINT Academy</span><a href="https://github.com/piwojold">github.com/piwojold</a></div></footer>
+
+<script src="materialy.js"></script>
+<script>
+const IKONY = {
+  "Tool": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/><path d="M12 1v5M12 18v5M1 12h5M18 12h5"/></svg>',
+  "Course": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5C3 4.7 3.7 4 4.5 4H10c1.1 0 2 .9 2 2v14c0-1.1-.9-2-2-2H3V5.5zM21 5.5c0-.8-.7-1.5-1.5-1.5H14c-1.1 0-2 .9-2 2v14c0-1.1.9-2 2-2h7V5.5z"/></svg>',
+  "Training": '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2M15 6l2 2 4-4"/></svg>'
+};
+function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text != null) e.textContent = text; return e; }
+function odmiana(n, f1, f2, f5){ const d = n % 10, s = n % 100; return n === 1 ? f1 : (d >= 2 && d <= 4 && (s < 12 || s > 14)) ? f2 : f5; }
+const zamek = m => (m.haslo ? "  🔒" : "") + (m.pl ? " (PL)" : "");
+
+const rodzaje = Object.keys(RODZAJE).filter(r => MATERIALY.some(m => m.rodzaj === r));
+
+// fakty pod nagłówkiem
+const facts = document.getElementById("facts");
+facts.appendChild(el("li", "", MATERIALY.length + " " + odmiana(MATERIALY.length, "item", "items", "items")));
+rodzaje.forEach(r => { const n = MATERIALY.filter(m => m.rodzaj === r).length; facts.appendChild(el("li", "", n + " " + RODZAJE[r].mnoga.toLowerCase())); });
+
+// linki w nawigacji
+const nav = document.getElementById("navlinks");
+rodzaje.slice().reverse().forEach(r => { const li = el("li"), a = el("a", "mono", RODZAJE[r].mnoga); a.href = "katalog.html?rodzaj=" + RODZAJE[r].slug; li.appendChild(a); nav.prepend(li); });
+
+// kafelki kategorii
+const tiles = document.getElementById("tiles");
+rodzaje.forEach((r, i) => {
+  const R = RODZAJE[r], lista = MATERIALY.filter(m => m.rodzaj === r), href = "katalog.html?rodzaj=" + R.slug;
+  const li = el("li"), t = el("article", "tile"); t.style.setProperty("--kind", R.kolor);
+  const top = el("div", "tile-top"), ico = el("span", "ico"); ico.innerHTML = IKONY[r] || IKONY["Tool"];
+  top.append(ico, el("span", "num mono", String(i + 1).padStart(2, "0")));
+  const h = el("h2"), a = el("a", "", R.mnoga); a.href = href; h.appendChild(a);
+  const items = el("ul", "items");
+  lista.forEach(m => { const li2 = el("li"), x = el("a", "", m.tytul + zamek(m)); x.href = m.plik; li2.appendChild(x); items.appendChild(li2); });
+  t.append(top, el("p", "count mono", lista.length + " " + odmiana(lista.length, "item", "items", "items")), h, el("p", "", R.opis), items, el("span", "go mono", "Enter →"));
+  li.appendChild(t); tiles.appendChild(li);
+});
+
+// skróty
+const quick = document.getElementById("quick");
+MATERIALY.filter(m => m.polecany).forEach(m => {
+  const li = el("li"), a = el("a", "q"); a.href = m.plik; a.style.setProperty("--kind", (RODZAJE[m.rodzaj] || {}).kolor || "var(--accent)");
+  a.append(el("span", "kind mono", m.rodzaj + (m.pl ? " · in Polish" : "") + (m.haslo ? " · 🔒" : "")), el("h3", "", m.krotko || m.tytul), el("p", "", m.skrot || ""));
+  li.appendChild(a); quick.appendChild(li);
+});
+</script>
+</body>
+</html>

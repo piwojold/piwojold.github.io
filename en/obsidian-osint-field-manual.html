@@ -1,0 +1,3237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Obsidian OSINT Field Manual</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link href="https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700;800&family=DM+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#07090e;--card:#0d1118;--side:#0a0e17;
+  --amber:#e8a000;--cyan:#00b4d8;--green:#39d353;
+  --text:#c8d0dc;--muted:#7a8899;--border:rgba(232,160,0,0.1);
+  --fh:'Exo 2',sans-serif;--fb:'DM Sans',sans-serif;--fm:'JetBrains Mono',monospace;
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--fb);min-height:100vh}
+a{color:var(--cyan);text-decoration:none}
+
+/* ── Header ── */
+.header{position:sticky;top:0;z-index:100;background:var(--side);border-bottom:1px solid var(--border);
+  display:flex;align-items:center;justify-content:space-between;padding:14px 40px;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-icon{width:34px;height:34px;background:rgba(232,160,0,0.12);border:1px solid rgba(232,160,0,0.3);
+  border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:15px}
+.logo-name{font-family:var(--fh);font-size:14px;font-weight:800;color:var(--amber);letter-spacing:.05em}
+.logo-sub{font-family:var(--fm);font-size:9px;color:var(--muted);letter-spacing:.15em;display:block;margin-top:1px}
+.search{display:flex;align-items:center;gap:8px;background:#151c27;border:1px solid rgba(255,255,255,0.06);
+  border-radius:6px;padding:6px 12px;flex:1;max-width:340px}
+.search input{background:transparent;border:none;outline:none;color:var(--text);font-family:var(--fb);font-size:13px;width:100%}
+.search input::placeholder{color:var(--muted)}
+.search-icon{color:var(--muted);font-size:13px}
+.stats-row{display:flex;gap:20px;flex-shrink:0}
+.stat{text-align:center}
+.stat strong{display:block;font-family:var(--fh);font-size:18px;color:var(--amber)}
+.stat span{font-family:var(--fm);font-size:8px;color:var(--muted);letter-spacing:.12em}
+
+/* ── Nav tabs ── */
+.nav{display:flex;gap:4px;padding:12px 40px;background:var(--side);border-bottom:1px solid rgba(255,255,255,0.04)}
+.nav-btn{font-family:var(--fh);font-size:12px;font-weight:600;padding:6px 16px;border-radius:6px;
+  border:1px solid transparent;cursor:pointer;transition:all .15s;background:transparent;color:var(--muted)}
+.nav-btn.active{background:rgba(232,160,0,0.1);color:var(--amber);border-color:rgba(232,160,0,0.25)}
+.nav-btn:hover:not(.active){color:var(--text)}
+
+/* ── Content ── */
+.content{max-width:860px;margin:0 auto;padding:32px 24px 80px}
+
+/* ── Module ── */
+.module{display:none}
+.module.visible{display:block}
+.mod-header{display:flex;align-items:center;gap:12px;margin-bottom:16px;padding:20px 24px;
+  background:var(--card);border-radius:10px;border:1px solid rgba(255,255,255,0.05)}
+.mod-badge{font-family:var(--fm);font-size:11px;font-weight:700;padding:4px 10px;
+  border-radius:4px;border:1px solid;letter-spacing:.08em}
+.mod-title{font-family:var(--fh);font-size:18px;font-weight:700;flex:1}
+.mod-count{font-family:var(--fm);font-size:11px;color:var(--muted)}
+
+/* ── Lesson ── */
+.lesson{background:var(--card);border:1px solid rgba(255,255,255,0.04);border-radius:8px;
+  margin-bottom:6px;overflow:hidden;transition:border-color .15s}
+.lesson.open{border-color:rgba(232,160,0,0.2)}
+.lesson-btn{width:100%;display:flex;align-items:center;gap:12px;padding:12px 16px;
+  background:transparent;border:none;cursor:pointer;text-align:left;color:var(--text)}
+.lesson.open .lesson-btn{background:rgba(232,160,0,0.05)}
+.lesson-num{font-family:var(--fm);font-size:10px;color:var(--muted);width:22px;text-align:right;flex-shrink:0}
+.lesson-title{font-family:var(--fh);font-size:13px;font-weight:500;flex:1;text-align:left}
+.lesson-dur{font-family:var(--fm);font-size:10px;color:var(--muted);flex-shrink:0}
+.lesson-arrow{font-size:18px;color:var(--muted);transition:transform .2s;flex-shrink:0;line-height:1}
+.lesson.open .lesson-arrow{transform:rotate(90deg)}
+.lesson-body{padding:4px 16px 20px;border-top:1px solid rgba(232,160,0,0.08)}
+
+/* ── Overview ── */
+.overview{font-size:13px;line-height:1.7;color:#9aabb8;border-left:2px solid rgba(232,160,0,0.3);
+  padding-left:12px;margin:14px 0 18px}
+
+/* ── Steps ── */
+.step{display:flex;gap:12px;margin-bottom:14px}
+.step-num{flex-shrink:0;width:22px;height:22px;border-radius:50%;background:rgba(232,160,0,0.1);
+  border:1px solid rgba(232,160,0,0.25);color:var(--amber);font-family:var(--fm);
+  font-size:10px;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:2px}
+.step-title{font-family:var(--fh);font-size:13px;font-weight:600;color:#d4dde8;margin-bottom:4px}
+.step-text{font-size:12px;line-height:1.65;color:var(--muted)}
+
+/* ── Code ── */
+.code-wrap{margin:14px 0;border-radius:6px;overflow:hidden;border:1px solid rgba(232,160,0,0.12)}
+.code-header{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;
+  background:#0a0e17;border-bottom:1px solid rgba(232,160,0,0.08)}
+.code-label{font-family:var(--fm);font-size:10px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase}
+.copy-btn{font-family:var(--fm);font-size:10px;color:var(--muted);background:rgba(255,255,255,0.04);
+  border:1px solid rgba(255,255,255,0.08);border-radius:4px;padding:2px 8px;cursor:pointer}
+.copy-btn:hover{color:var(--text)}
+.copy-btn.copied{color:var(--green)}
+.code-pre{background:#060810;padding:14px;overflow-x:auto;font-family:var(--fm);font-size:11px;
+  line-height:1.65;color:#7dd3a8;white-space:pre}
+
+/* ── Tips ── */
+.tip{display:flex;gap:8px;align-items:flex-start;border-radius:4px;padding:10px 12px;margin-top:10px;font-size:12px;line-height:1.6}
+.tip-pro{background:rgba(232,160,0,0.07);border:1px solid rgba(232,160,0,0.22)}
+.tip-warning{background:rgba(255,107,107,0.07);border:1px solid rgba(255,107,107,0.22)}
+.tip-info{background:rgba(0,180,216,0.07);border:1px solid rgba(0,180,216,0.22)}
+.tip-label{font-family:var(--fm);font-size:9px;font-weight:700;letter-spacing:.1em;white-space:nowrap;margin-top:2px}
+.tip-pro .tip-label{color:var(--amber)}
+.tip-warning .tip-label{color:#ff6b6b}
+.tip-info .tip-label{color:var(--cyan)}
+.tip-text{color:#9aabb8}
+
+/* ── Checklist ── */
+.checklist{background:rgba(57,211,83,0.05);border:1px solid rgba(57,211,83,0.15);
+  border-radius:6px;padding:12px;margin-top:12px}
+.checklist-title{font-family:var(--fm);font-size:9px;font-weight:700;color:var(--green);
+  letter-spacing:.15em;margin-bottom:8px}
+.check-item{display:flex;align-items:flex-start;gap:8px;font-size:12px;color:var(--muted);margin-bottom:6px}
+.check-icon{color:var(--green);flex-shrink:0;font-size:11px;margin-top:1px}
+
+/* ── No results ── */
+.no-results{text-align:center;padding:48px;color:var(--muted);font-size:13px}
+
+/* ── Footer ── */
+.footer{text-align:center;padding:24px;font-family:var(--fm);font-size:11px;color:var(--muted);
+  border-top:1px solid rgba(255,255,255,0.04)}
+
+/* ── Print ── */
+@media print{
+  .header,.nav{position:static}
+  .search,.copy-btn{display:none}
+  .module{display:block!important}
+  .lesson-body{display:block!important}
+  .lesson{break-inside:avoid;border:1px solid #ddd}
+  body{background:#fff;color:#111}
+  .code-pre{background:#1e1e2e;color:#7dd3a8;font-size:9pt;white-space:pre-wrap}
+  .lesson-btn{pointer-events:none}
+  @page{margin:2cm;size:A4}
+}
+</style>
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">
+    <div class="logo-icon">🔍</div>
+    <div>
+      <span class="logo-name">OBSIDIAN OSINT</span>
+      <span class="logo-sub">FIELD MANUAL</span>
+    </div>
+  </div>
+  <a href="../obsidian-osint-field-manual.html" hreflang="pl" style="color:inherit;font-size:13px;margin:0 16px">Polski</a>
+  <div class="search">
+    <span class="search-icon">⌕</span>
+    <input type="text" id="search" placeholder="Search lessons..." oninput="filterLessons(this.value)"/>
+  </div>
+  <div class="stats-row">
+    <div class="stat"><strong>3</strong><span>MODULES</span></div>
+    <div class="stat"><strong>29</strong><span>LESSONS</span></div>
+    <div class="stat"><strong>13h</strong><span>TIME</span></div>
+  </div>
+</header>
+
+<nav class="nav">
+  <button class="nav-btn active" onclick="switchModule('basics',this)" style="color:#39d353;background:#39d35312;border-color:#39d35333">01 Basics</button><button class="nav-btn" onclick="switchModule('intermediate',this)" style="">02 Intermediate</button><button class="nav-btn" onclick="switchModule('advanced',this)" style="">03 Advanced</button>
+</nav>
+
+<div class="content">
+  
+    <section class="module" id="mod-basics" data-color="#39d353">
+      <div class="mod-header">
+        <span class="mod-badge" style="color:#39d353;border-color:#39d35344;background:#39d35312">
+          01
+        </span>
+        <h2 class="mod-title">Basics</h2>
+        <span class="mod-count">8 lessons</span>
+      </div>
+      
+      <div class="lesson" data-mod="basics">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">01</span>
+          <span class="lesson-title">Installation and your first OSINT vault</span>
+          <span class="lesson-dur">15 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Obsidian is a local note editor based on Markdown files. It is ideal for OSINT work: data never leaves your computer, and you can build complex knowledge bases and visualise links between entities. No account, no cloud, full control. Folder names, tags and field names in the examples are in Polish; rename them if you like, consistently in every template and query.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Download Obsidian</div>
+            <p class="step-text">Go to obsidian.md and download the version for your system (Windows, macOS, Linux). Obsidian is free for personal and commercial use. Installation needs no administrator rights, and a portable version is available.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Create an OSINT vault</div>
+            <p class="step-text">A vault is an ordinary folder on disk. Create it in a safe place, ideally on an encrypted volume (VeraCrypt / BitLocker). Name it, for example, OSINT_Vault_2025. One vault = one project or one area of analytical work.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Get to know the interface</div>
+            <p class="step-text">Left panel: file navigator and search. Middle: editor with Live Preview. Right panel: backlinks and file properties. Ctrl+B toggles the sidebar. Top bar: file name; an asterisk means unsaved.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Initial security configuration</div>
+            <p class="step-text">Settings → About → turn off 'Send crash reports' and 'Send usage data'. Settings → Files and links → turn off 'Detect all file extensions'. Keep the vault only on a local, encrypted disk.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Recommended folder structure for an OSINT vault</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>OSINT_Vault/
+├── 00_Inbox/          ← raw data, links, screenshots
+├── 01_Podmioty/
+│   ├── Osoby/         ← POI (Person of Interest) notes
+│   ├── Firmy/         ← companies, organisations
+│   └── Grupy/         ← informal groups, circles
+├── 02_Zdarzenia/      ← incidents, meetings, transactions
+├── 03_Lokalizacje/    ← addresses, places, maps
+├── 04_Zasoby/         ← sources, tools, databases
+├── 05_Raporty/        ← final documents
+├── 06_Szablony/       ← Templater templates
+├── 07_Kanwasy/        ← .canvas files (visual maps)
+└── 07_Archiwum/       ← closed investigations</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Keep the vault in an encrypted VeraCrypt container (AES-256 + Twofish). Install Obsidian in portable mode and the whole analytical stack fits on an encrypted USB stick.</span>
+        </div>
+        <div class="tip tip-warning">
+          <span class="tip-label">⚠️ WARNING</span>
+          <span class="tip-text">Do not use Dropbox, iCloud or Google Drive for a vault with investigation data. Obsidian Sync is E2EE, but for sensitive material sync through your own server (Syncthing) or work offline.</span>
+        </div>
+          
+        <div class="checklist">
+          <div class="checklist-title">CHECKLIST</div>
+          <div class="check-item"><span class="check-icon">✓</span>Vault created on an encrypted volume</div><div class="check-item"><span class="check-icon">✓</span>Folder structure in place</div><div class="check-item"><span class="check-icon">✓</span>Telemetry switched off</div><div class="check-item"><span class="check-icon">✓</span>Live Preview active</div><div class="check-item"><span class="check-icon">✓</span>Autosave works (Ctrl+S or every 2 s)</div>
+        </div>
+        </div>
+      </div>
+      <div class="lesson" data-mod="basics">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">02</span>
+          <span class="lesson-title">Markdown — the analyst's working language</span>
+          <span class="lesson-dur">20 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Markdown is a simplified markup language stored as plain text. In Obsidian it opens up linking, embedding and searching. For OSINT the key elements are tables, checklists, headings and callouts that mark how reliable data is.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Headings and hierarchy</div>
+            <p class="step-text"># to ###### create a hierarchy. In investigations: # Entity (top level), ## Section (Contact details, History, Links), ### Subtopic. Headings create the automatic table of contents on the right.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Data tables</div>
+            <p class="step-text">Markdown tables work well for structured data: social media accounts, IP addresses, dates, sources. The Advanced Tables plugin adds column autocompletion with Tab.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">OSINT task checklists</div>
+            <p class="step-text">- [ ] for an open task, - [x] for a completed one. The Tasks plugin adds due dates, priorities and filters. Checklists in a POI note track the progress of verification.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Callouts — semantic marking of data</div>
+            <p class="step-text">Callouts (> [!TYPE]) are visual blocks that mark a type of information. Key ones for OSINT: [!INFO] confirmed fact, [!WARNING] unverified, [!DANGER] sensitive PII, [!NOTE] working hypothesis.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <div class="step-title">Inline formatting</div>
+            <p class="step-text">**bold** for key data, ==highlight== for markings (needs a plugin), `code` for identifiers (IPs, hashes, account IDs). Use formatting sparingly: too much of it destroys readability.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Basic OSINT note layout — natural person</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># Jan Kowalski — POI-2024-0042
+
+## Basic data
+
+| Field         | Value                  |
+|---------------|------------------------|
+| Full name     | Jan Kowalski           |
+| Date of birth | 1985-03-14 (age: 39)   |
+| Town          | Warsaw, Mokotów        |
+| Alias         | "jkowalski85", "JK_PL" |
+
+## Social media accounts
+
+- [ ] Facebook: https://fb.com/jkowalski.pl — to verify
+- [x] LinkedIn: https://linkedin.com/in/jankowalski85 — active
+- [ ] Twitter/X: @jkowalski_pl — account deleted c. 2023-06
+
+## Callouts OSINT
+
+&gt; [!INFO] Verified information (2 sources)
+&gt; Address: ul. Puławska 123/45 confirmed in KRS and CEIDG.
+
+&gt; [!WARNING] Needs verification
+&gt; Account @jkowalski_pl — possibly hijacked or faked.
+
+&gt; [!NOTE] Hypothesis
+&gt; The link with an entity in Luxembourg needs a register check.</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Ctrl+Shift+K inserts a link. Alt+Enter creates a new list item with the same indent, ideal for quickly transcribing data live during an interview or a source review.</span>
+        </div>
+        <div class="tip tip-info">
+          <span class="tip-label">ℹ️ INFO</span>
+          <span class="tip-text">Markdown is saved as .md, plain text that opens in any editor. Your data is never locked in a proprietary format. You can move to another tool at any time.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="basics">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">03</span>
+          <span class="lesson-title">Linking notes — building a knowledge network</span>
+          <span class="lesson-dur">20 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Obsidian's superpower is two-way links. [[Entity A]] typed in note B automatically creates a backlink B→A. For OSINT this is the basis of link maps without extra plugins: the network of relationships builds itself as you work.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Internal links [[]]</div>
+            <p class="step-text">Type [[note name]] to create a link. Obsidian suggests existing files. Link to a section: [[Jan Kowalski#Social media accounts]]. Alias: [[Jan Kowalski|main subject]] is a link with your own label.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">The backlinks panel</div>
+            <p class="step-text">Right panel → Backlinks tab. You see every note that refers to the current one, with a snippet of context. For a company, backlinks show everyone connected with it and the sentences that mention it.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Outgoing links</div>
+            <p class="step-text">The Outgoing links panel shows the links from the current note, including 'unresolved' ones (no target note). Unresolved links are your 'to investigate' list: entities that exist in the network but have not been examined yet.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Embedding notes ![[]]</div>
+            <p class="step-text">![[file]] embeds the content of another note inline. ![[Jan Kowalski#Basic data]] pulls in only one section. Ideal for dynamic reports built from fragments of many entity notes.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <div class="step-title">Links to headings and blocks</div>
+            <p class="step-text">[[Company ABC#Ownership structure]] links to a specific section. [[Note^block-id]] links to a specific paragraph (marked ^id in the target file). Precise links = precise analysis.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">A dense web of links — sample POI note</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># Jan Kowalski
+
+Managing director of [[Firma ABC Sp. z o.o.]] since [[2019-01-15]].
+Previously at [[TechCorp Polska]], where he met [[Marek Nowak]].
+Lives at [[Warszawa/Mokotów/ul. Puławska 123]].
+Property registered to [[Jan Kowalski Fundacja]].
+
+## Corporate links
+
+| Entity                   | Role        | Since      | Status |
+|--------------------------|-------------|------------|--------|
+| [[Firma ABC Sp. z o.o.]] | President   | 2019-01-15 | active |
+| [[XYZ Holdings Ltd]]     | Shareholder | 2021-03    | active |
+| [[Projekt Alfa]]         | Beneficiary | 2020-06    | closed |
+
+## Key events
+
+- [[Zdarzenie 2023-04]] — registered address changed in KRS
+- [[Konferencja Fintech 2022]] — speaker, recording online</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Create empty node notes for key entities before you investigate them. Backlinks will start to collect automatically. The graph builds itself, and the list of unresolved links becomes your task queue.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="basics">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">04</span>
+          <span class="lesson-title">Tags and advanced search</span>
+          <span class="lesson-dur">15 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Tags and search are the two pillars of navigation in large OSINT vaults. Tags categorise notes across folders: one entity can be #osoba, #zweryfikowany and #priorytet-wysoki at once. Search with operators gives you database-like precision.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">An OSINT tag taxonomy</div>
+            <p class="step-text">Design the taxonomy before the project starts. Recommended groups: entity type (#podmiot/osoba), status (#status/zweryfikowany), priority (#prio/1), source (#zrodlo/krs). Renaming a tag later means editing every file.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Hierarchical tags</div>
+            <p class="step-text">Obsidian supports #podmiot/osoba/polityk, that is, nested tags. The tag panel in the left sidebar shows the tree and counts. Click a tag → a list of all notes marked with it.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Searching with operators</div>
+            <p class="step-text">Ctrl+Shift+F opens search. Syntax: tag:#zweryfikowany AND file:Osoby/ finds confirmed people. path: filters folders, content: searches the text, line:() searches within a line. The NOT operator excludes.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Saved queries (query blocks)</div>
+            <p class="step-text">A `query` block in a note renders search results inline: a dynamic list of entities without manual filtering. Ideal for an investigation dashboard.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Full tag taxonomy for an OSINT project</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># Tag taxonomy — OSINT Vault
+
+## Entity type
+#podmiot/osoba
+#podmiot/firma
+#podmiot/organizacja
+#podmiot/lokalizacja
+#podmiot/konto-online
+#podmiot/dokument
+#podmiot/zdarzenie
+
+## Verification status
+#status/potwierdzony     ← 2+ independent sources
+#status/prawdopodobny    ← 1 reliable source
+#status/niezweryfikowany ← only 1 source, needs checking
+#status/sprzeczny        ← sources give conflicting data
+#status/obalony          ← incorrect information
+
+## Investigation priority
+#prio/1-krytyczny
+#prio/2-wysoki
+#prio/3-normalny
+#prio/4-niski
+
+## Information sources
+#zrodlo/krs
+#zrodlo/ceidg
+#zrodlo/regon
+#zrodlo/media-spolecznosciowe
+#zrodlo/rejestr-publiczny
+#zrodlo/dokument-sadowy
+#zrodlo/wywiad-otwarty
+#zrodlo/baza-wycieki
+#zrodlo/dark-web
+#zrodlo/geoint           ← satellite images, maps
+
+## Operational status
+#inbox                   ← to process
+#aktywny
+#zawieszony
+#zamkniety</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Search blocks in the project Dashboard</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>## 🚨 For immediate action
+
+```query
+tag:#prio/1-krytyczny AND tag:#status/niezweryfikowany
+```
+
+## 📥 Inbox to process
+
+```query
+tag:#inbox
+```
+
+## ✅ Confirmed today
+
+```query
+tag:#status/potwierdzony path:01_Podmioty
+```</code></pre>
+        </div>
+          
+        <div class="tip tip-info">
+          <span class="tip-label">ℹ️ INFO</span>
+          <span class="tip-text">The tag panel (left sidebar → # icon) shows all tags with the number of uses. Unused tags disappear automatically, so the vault tidies itself.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="basics">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">05</span>
+          <span class="lesson-title">Files, attachments and screenshots</span>
+          <span class="lesson-dur">15 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Obsidian supports attachments: images, PDF, audio, video. For OSINT this is essential: profile screenshots, document copies, recordings. Everything is stored locally in the vault and linked to entity notes.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Pasting screenshots</div>
+            <p class="step-text">Press Ctrl+V or drag an image into the editor. Obsidian saves the file in the attachments folder and inserts the link ![[screenshot.png]]. Set the folder in: Settings → Files and links → Default location for new attachments.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Organising attachment folders</div>
+            <p class="step-text">Create attachment subfolders per entity: 01_Podmioty/Osoby/Jan Kowalski/_załączniki/. In the settings choose 'In the folder specified below' and point to the subdirectory. Avoid one shared folder for everything: it is chaos after 100+ files.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Embedding PDFs</div>
+            <p class="step-text">![[document.pdf]] embeds a PDF preview inline. ![[document.pdf#page=3]] opens a specific page. For large documents a link without ! is better, as it opens in an external reader.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Naming convention</div>
+            <p class="step-text">File name = date + entity + description: 2024-11-15_JanKowalski_profil-linkedin.png. Avoid spaces and Polish characters in file names, for compatibility between systems.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <div class="step-title">EXIF metadata</div>
+            <p class="step-text">Before attaching photos, strip the EXIF: ExifTool -all= photo.jpg. Photo metadata can reveal GPS position, device and time. macOS/Windows screenshots also contain system metadata.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Evidence section in a POI note</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>## Evidence and source material
+
+### LinkedIn profile — captured 2024-11-15
+
+![[2024-11-15_JanKowalski_linkedin-profil.png]]
+
+*Screenshot: public profile, captured 2024-11-15 15:42 UTC*
+*Hash SHA256: a3f8c2d1e9b7...*
+
+### KRS extract 2024-10-01
+
+![[2024-10-01_FirmaABC_KRS-odpis.pdf#page=1]]
+
+[Full document](_załączniki/2024-10-01_FirmaABC_KRS-odpis.pdf)
+
+**Source:** https://ekrs.ms.gov.pl
+**Date retrieved:** 2024-10-01
+**Verification:** [[Jan Kowalski#Corporate links]]</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Add a SHA256 hash to every key attachment. It verifies that the evidence is authentic and unchanged. Linux/macOS: sha256sum file. Windows: certutil -hashfile file SHA256.</span>
+        </div>
+        <div class="tip tip-warning">
+          <span class="tip-label">⚠️ WARNING</span>
+          <span class="tip-text">Screenshots of social media profiles have limited evidential value without further verification, as accounts can be faked or deleted. Always note the URL and the date of capture.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="basics">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">06</span>
+          <span class="lesson-title">Keyboard shortcuts and productivity</span>
+          <span class="lesson-dur">10 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Obsidian has more than 200 commands available through the command palette and assignable to shortcuts. Mastering 20 key shortcuts doubles your pace: time on the keyboard instead of the mouse is time to think about the investigation.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Command palette — Ctrl+P</div>
+            <p class="step-text">Type part of any command's name. Obsidian searches all actions and plugins. It is faster than hunting through menus, so learn this shortcut first.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Lightning navigation</div>
+            <p class="step-text">Ctrl+O: quick file open (fuzzy search). Ctrl+Shift+F: search the vault. Alt+Arrow: back/forward in navigation history, as in a browser. Ctrl+click a link: opens in a split pane.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Editing and formatting</div>
+            <p class="step-text">Ctrl+B: bold, Ctrl+I: italic, Ctrl+K: insert link, Ctrl+]: indent, Ctrl+[: outdent. Ctrl+D: delete line. Alt+Up/Down arrow: move a line without copying.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Your own shortcuts</div>
+            <p class="step-text">Settings → Hotkeys → find a command and assign a combination. Reserve Ctrl+Shift+1/2/3 for QuickAdd (new entity/company/event).</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Map of key shortcuts for an OSINT analyst</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># Keyboard shortcuts — Obsidian OSINT cheatsheet
+
+## Navigation
+Ctrl+O          → Quick open (fuzzy file search)
+Ctrl+Shift+F    → Global vault search
+Ctrl+G          → Graph view (global)
+Ctrl+Shift+G    → Graph view (local — current note)
+Alt+←/→         → Back/forward in navigation history
+Ctrl+click      → Open link in a split pane
+
+## Creating and editing
+Ctrl+N          → New note (current folder)
+Ctrl+Shift+T    → Insert template (Templates)
+Ctrl+Shift+A    → QuickAdd — OSINT macro menu
+Ctrl+D          → Delete current line
+Alt+↑/↓         → Move line up/down
+Ctrl+Shift+K    → Insert internal link [[]]
+
+## Formatting
+Ctrl+B          → Bold
+Ctrl+I          → Italic
+Ctrl+]          → Increase indent
+Ctrl+[          → Decrease indent
+Ctrl+Enter      → Toggle checkbox [ ] / [x]
+
+## View
+Ctrl+B          → Toggle left sidebar
+Ctrl+Shift+B    → Toggle right sidebar
+Ctrl+E          → Toggle edit/preview mode
+F11             → Full screen
+Ctrl+P          → Palette of all commands</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Create a cheatsheet.md file in the vault with your own shortcut map and pin it with right-click → 'Pin' on the first tab. It is then always one click away.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="basics">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">07</span>
+          <span class="lesson-title">Syncing and backing up the vault</span>
+          <span class="lesson-dur">15 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Losing an OSINT vault means losing months of work. Backup has to be built into your routine, not remembered ad hoc. Learn the options: local, network and E2EE, with the security requirements in mind.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Local backup — the minimum</div>
+            <p class="step-text">Back up the vault regularly to an encrypted external drive. The 3-2-1 strategy: 3 copies, on 2 different media, 1 off-site. Automate it with a script or Time Machine / Windows Backup.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Git as a backup with history</div>
+            <p class="step-text">A vault is a folder of text files, ideal for Git. Run git init in the vault folder. The 'Obsidian Git' plugin commits changes automatically every N minutes. git log gives you the history of every note.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Syncthing — P2P without the cloud</div>
+            <p class="step-text">Syncthing syncs between your own devices without external servers. TLS encryption, zero data on other people's servers. Ideal if you work on a laptop and a desktop in parallel.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Obsidian Sync (E2EE)</div>
+            <p class="step-text">Obsidian's official sync with end-to-end encryption: only you hold the key. USD 4 per month. 12 months of version history. Not recommended for material covered by professional secrecy.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Automatic backup script (Linux/macOS)</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>#!/bin/bash
+# backup-vault.sh — run from cron every 6 hours
+
+VAULT_PATH="$HOME/OSINT_Vault"
+BACKUP_DIR="/mnt/encrypted-backup/obsidian-backups"
+DATE=$(date +%Y%m%d_%H%M)
+
+# GPG compression and encryption
+tar -czf - "$VAULT_PATH" | \
+  gpg --symmetric --cipher-algo AES256 \
+      --output "$BACKUP_DIR/vault_$DATE.tar.gz.gpg"
+
+# Keep only the last 30 backups
+ls -t "$BACKUP_DIR"/vault_*.gpg | tail -n +31 | xargs rm -f
+
+echo "Backup complete: vault_$DATE.tar.gz.gpg"
+
+# Crontab: every 6 hours
+# 0 */6 * * * /home/user/backup-vault.sh &gt;&gt; /var/log/vault-backup.log 2&gt;&1</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Obsidian Git configuration (.obsidian/plugins/obsidian-git/data.json)</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>{
+  "commitMessage": "vault: auto-backup {{date}}",
+  "autoCommitMessage": "vault: auto-save {{date}}",
+  "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
+  "autoSaveInterval": 10,
+  "autoPullInterval": 30,
+  "autoPushOnCommit": false,
+  "pullBeforePush": true,
+  "disablePush": true,
+  "syncMethod": "merge",
+  "gitPath": "",
+  "showStatusBar": true
+}</code></pre>
+        </div>
+          
+        <div class="tip tip-warning">
+          <span class="tip-label">⚠️ WARNING</span>
+          <span class="tip-text">Git backed up to GitHub/GitLab = data on other people's servers. Use a private repository and consider git-crypt to encrypt sensitive files before pushing.</span>
+        </div>
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Add a .gitignore file to the vault and exclude: .obsidian/workspace*, **/node_modules, attachments > 10 MB (store them separately). The Git repository should contain only .md files and configuration.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="basics">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">08</span>
+          <span class="lesson-title">Daily workflow — Daily Notes</span>
+          <span class="lesson-dur">15 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">The Daily Note is a daily operations log, the central hub of every OSINT session. It captures new information, tracks tasks, records analytical decisions and gives you an invaluable chronological archive of the investigation.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Turn on Daily Notes</div>
+            <p class="step-text">Settings → Core plugins → Daily notes → turn on. Set: name format (YYYY-MM-DD), folder (00_Dziennik/), template. Ctrl+Shift+D opens today's note.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Structure of a Daily Note for OSINT</div>
+            <p class="step-text">A heading with the date, priorities for today (checklists), an inbox of collected data, a table of new information (entity + data + source + reliability), observations and hypotheses, a plan for tomorrow.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Retroactive linking</div>
+            <p class="step-text">In the Daily Note, link the [[entity]] at every mention. After a week the entity's backlinks show a chronological history of all events: an automatic timeline with no extra effort.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Weekly Review</div>
+            <p class="step-text">Once a week: go through the daily notes, pull out recurring patterns, update entity priorities, clear the inbox. The Periodic Notes plugin adds weekly and monthly review templates.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Daily Note template for an OSINT analyst</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>---
+date: {{date:YYYY-MM-DD}}
+dzien-tygodnia: {{date:dddd}}
+projekt:
+tags: [dziennik]
+---
+
+# {{date:YYYY-MM-DD, dddd}}
+
+## Priorities for today
+
+- [ ]
+- [ ]
+- [ ]
+
+## 📥 New information
+
+| Time  | Entity | Date / observation | Source | Rel. |
+|-------|--------|--------------------|--------|------|
+| 09:15 |        |                    |        | ★★★  |
+|       |        |                    |        |      |
+
+## 🔍 Inbox to process
+
+- [ ]
+
+## 💡 Observations and hypotheses
+
+## 🔗 Links discovered today
+
+## ⚠️ Anomalies / inconsistencies
+
+## 📋 Plan for tomorrow
+
+---
+*Work session: {{time:HH:mm}} — {{time:HH:mm}}*</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">The Calendar plugin (left sidebar) shows a small calendar with dots on days that have notes. One click opens any day. Priceless when reconstructing the chronology of an investigation.</span>
+        </div>
+          
+        </div>
+      </div>
+    </section>
+    <section class="module" id="mod-intermediate" data-color="#00b4d8">
+      <div class="mod-header">
+        <span class="mod-badge" style="color:#00b4d8;border-color:#00b4d844;background:#00b4d812">
+          02
+        </span>
+        <h2 class="mod-title">Intermediate</h2>
+        <span class="mod-count">9 lessons</span>
+      </div>
+      
+      <div class="lesson" data-mod="intermediate">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">01</span>
+          <span class="lesson-title">OSINT entity templates (Templater)</span>
+          <span class="lesson-dur">25 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Templates remove repetition and keep data consistent. Every new entity starts with a full set of fields, and even empty ones enforce method. Templater (a community plugin) replaces the core Templates and offers JavaScript.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Installing Templater</div>
+            <p class="step-text">Settings → Community plugins → Browse → 'Templater' (SilentVoid13) → Install. Point it to the template folder: 06_Szablony/. Turn on 'Trigger Templater on new file creation'.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Natural person template (POI)</div>
+            <p class="step-text">A POI template must include: identification data (first name, surname, date of birth, PESEL national ID), online accounts, addresses, links, history, sources and metadata (operator, date, verification status).</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Company/organisation template</div>
+            <p class="step-text">For legal entities: registration data (KRS/NIP/REGON, the Polish company, tax and statistical numbers), owners, shareholding structure, registered address, history of changes, connected people, assets.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Event template</div>
+            <p class="step-text">Events: date, place, participants (POI links), description, significance for the investigation, evidence, sources. The date-start/date-end fields in YAML create a timeline through Dataview.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <div class="step-title">An interactive form at creation</div>
+            <p class="step-text">tp.system.prompt() asks for a value when the note is created. tp.system.suggester() gives a list to choose from. Together they build the frontmatter from your answers, and the note is ready in 30 seconds.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Templater template — natural person (POI) with a form</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>&lt;%*
+const imie = await tp.system.prompt("Full name:");
+const priorytet = await tp.system.suggester(
+  ["🔴 Critical (1)", "🟠 High (2)", "🟡 Normal (3)", "⚪ Low (4)"],
+  [1, 2, 3, 4]
+);
+const projekt = await tp.system.prompt("Project:", "Projekt-Alfa");
+await tp.file.rename(imie);
+await tp.file.move("/01_Podmioty/Osoby/" + imie);
+-%&gt;
+---
+type: osoba
+id: POI-&lt;% tp.date.now("YYYY") %&gt;-&lt;% Math.floor(Math.random()*9000+1000) %&gt;
+status: aktywny
+weryfikacja: niezweryfikowany
+priorytet: &lt;% priorytet %&gt;
+projekt: "&lt;% projekt %&gt;"
+data-utworzenia: &lt;% tp.date.now("YYYY-MM-DD") %&gt;
+operator: analityk
+tags: [podmiot/osoba, status/niezweryfikowany]
+---
+
+# &lt;% imie %&gt;
+
+## Identification data
+
+| Field         | Value |
+|---------------|-------|
+| Full name     |       |
+| Date of birth |       |
+| PESEL         |       |
+| Citizenship   |       |
+| Nicknames     |       |
+
+## Addresses
+
+| Type           | Address | From | To | Source |
+|----------------|---------|------|----|--------|
+| Registered     |         |      |    |        |
+| Correspondence |         |      |    |        |
+
+## Online accounts
+
+| Platform  | Nick/URL | Status | Notes |
+|-----------|----------|--------|-------|
+| Facebook  |          |        |       |
+| LinkedIn  |          |        |       |
+| Twitter/X |          |        |       |
+| Instagram |          |        |       |
+
+## Links
+
+- **People:**
+- **Companies:**
+- **Events:**
+
+## History
+
+## Sources and evidence
+
+## Operator's notes</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Template — company</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>---
+type: firma
+status: aktywny
+weryfikacja: niezweryfikowany
+data-utworzenia: {{date:YYYY-MM-DD}}
+tags: [podmiot/firma, status/niezweryfikowany]
+---
+
+# {{title}}
+
+## Registration data
+
+| Field      | Value  |
+|------------|--------|
+| Full name  |        |
+| Legal form |        |
+| KRS        |        |
+| NIP        |        |
+| REGON      |        |
+| Reg. date  |        |
+| Status     | active |
+
+## Registered address
+
+## Ownership structure
+
+| Entity | Share % | From | To |
+|--------|---------|------|----|
+|        |         |      |    |
+
+## Officers (KRS)
+
+| Surname | Position | Period |
+|---------|----------|--------|
+|         |          |        |
+
+## Connected entities
+
+## Assets and activity</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Use the variable tp.date.now('YYYY') in the entity ID. The ID will be unique across projects and chronologically readable: POI-2024-4821.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="intermediate">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">02</span>
+          <span class="lesson-title">YAML frontmatter and note properties</span>
+          <span class="lesson-dur">20 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">YAML frontmatter is a metadata section at the start of an .md file. Obsidian 1.4+ shows it as a 'Properties' form. For OSINT it is a key mechanism: filtering and sorting entities by status, priority, date and project.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Syntax and data types</div>
+            <p class="step-text">text: string, number: a number, date: YYYY-MM-DD (renders a calendar), list: a list of values, checkbox: boolean. Obsidian recognises the type automatically. Invalid YAML syntax = properties do not work.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Standard OSINT fields</div>
+            <p class="step-text">Agree consistent field names for the whole project. Renaming a field (e.g. 'priorytet' → 'priority') means editing every file. Do it with the MetaEdit plugin or a Python script on the .md files.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Properties as an interface</div>
+            <p class="step-text">The properties view (right panel → Properties) shows the frontmatter as a form. Click a value to edit it without touching raw YAML. A faster way to update entity statuses.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Bulk metadata editing</div>
+            <p class="step-text">The MetaEdit plugin lets you change YAML values in many notes at once, for example moving all entities from 'Projekt-Alfa' to 'Projekt-Beta'. Essential when you reorganise an investigation.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Complete OSINT frontmatter — natural person</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>---
+# === IDENTIFICATION ===
+type: osoba
+id: "POI-2024-0042"
+nazwa: "Jan Kowalski"
+
+# === INVESTIGATION STATUS ===
+status: aktywny              # active | suspended | closed
+weryfikacja: niezweryfikowany
+priorytet: 2                 # 1=critical, 2=high, 3=normal
+projekt: "Projekt-Alfa"
+operator: "analityk-01"
+
+# === DATES ===
+data-utworzenia: 2024-11-15
+data-modyfikacji: 2024-11-20
+data-ostatni-kontakt:        # when the entity was last active online
+
+# === LOCATION ===
+miasto: Warszawa
+kraj: PL
+
+# === CLASSIFICATION ===
+tags:
+  - podmiot/osoba
+  - status/niezweryfikowany
+  - prio/2-wysoki
+  - zrodlo/media-spolecznosciowe
+  - zrodlo/krs
+
+# === LINKS (for Dataview) ===
+powiazane-firmy:
+  - "[[Firma ABC Sp. z o.o.]]"
+powiazane-osoby:
+  - "[[Maria Kowalska]]"
+
+# === PRIMARY SOURCES ===
+zrodla-weryfikacji:
+  - "KRS 2024-01-15"
+  - "LinkedIn profil 2024-11-10"
+---</code></pre>
+        </div>
+          
+        <div class="tip tip-info">
+          <span class="tip-label">ℹ️ INFO</span>
+          <span class="tip-text">An 'id' field with a unique identifier (POI-2024-0042) keeps systems consistent: Obsidian, spreadsheets, external reports. A Python script can generate IDs and check for duplicates.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="intermediate">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">03</span>
+          <span class="lesson-title">Graph View — visualising the network of links</span>
+          <span class="lesson-dur">25 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">The graph view is one of Obsidian's strongest features for analysts. Every note is a node, every link an edge. You can visualise the whole network, filter by tags, group by colour and identify hubs.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Global vs Local Graph</div>
+            <p class="step-text">Ctrl+G: Global Graph, all notes. Ctrl+Shift+G: Local Graph, the current note's links up to N levels. For everyday work use the Local Graph with depth 2-3: it shows the entity's surroundings without noise.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Filters and cleaning up the graph</div>
+            <p class="step-text">Filter panel → type path:01_Podmioty/ to show only entities. Filter out templates: -path:06_Szablony. With 500+ notes, filter aggressively and show only relevant nodes.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Grouping by colour</div>
+            <p class="step-text">Graph settings → Groups → add colour groups. path:Osoby/ → red, path:Firmy/ → blue, tag:#prio/1-krytyczny → yellow. The network immediately makes visual sense.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Identifying patterns</div>
+            <p class="step-text">Look for: hub nodes (many edges = key entity), isolated clusters (a separate network), bridges (a node linking clusters = a critical person), 'orphans' (isolated notes without links).</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <div class="step-title">Saving the graph view</div>
+            <p class="step-text">Graph settings are saved automatically per vault. You can create separate canvases for different perspectives; it does not have to be the Global Graph.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Configuration of graph colour groups (graph.json)</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>{
+  "colorGroups": [
+    {
+      "query": "path:01_Podmioty/Osoby",
+      "color": { "a": 1, "rgb": 16724787 }
+    },
+    {
+      "query": "path:01_Podmioty/Firmy",
+      "color": { "a": 1, "rgb": 4093695 }
+    },
+    {
+      "query": "path:02_Zdarzenia",
+      "color": { "a": 1, "rgb": 16776960 }
+    },
+    {
+      "query": "tag:#prio/1-krytyczny",
+      "color": { "a": 1, "rgb": 16750848 }
+    },
+    {
+      "query": "tag:#status/potwierdzony",
+      "color": { "a": 1, "rgb": 3854419 }
+    },
+    {
+      "query": "tag:#status/obalony",
+      "color": { "a": 0.5, "rgb": 8421504 }
+    }
+  ],
+  "showAttachments": false,
+  "hideUnresolved": false,
+  "repelStrength": 12,
+  "linkStrength": 0.8,
+  "centerStrength": 0.52,
+  "dagOrientation": "TB"
+}</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">The Local Graph for an entity with depth=2 is your everyday operational view. Depth=1 shows direct links, depth=2 reveals 'friends of friends', which is often where indirect links hide.</span>
+        </div>
+        <div class="tip tip-info">
+          <span class="tip-label">ℹ️ INFO</span>
+          <span class="tip-text">The graph will not replace Maltego or Gephi for hundreds of entities, but for investigations of up to 300 nodes it works well with no extra installation.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="intermediate">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">04</span>
+          <span class="lesson-title">The Dataview plugin — an OSINT database</span>
+          <span class="lesson-dur">35 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Dataview turns Obsidian into a relational database. Every note with frontmatter becomes a record. DQL (Dataview Query Language) or JavaScript queries render tables, lists and calendars directly in notes.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Installation and configuration</div>
+            <p class="step-text">Community plugins → 'Dataview' (mgmeyers) → Install. In the Dataview settings turn on: Enable JavaScript Queries, Enable Inline Dataview, Inline Query Prefix ($).</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">TABLE queries</div>
+            <p class="step-text">A ```dataview``` block with DQL. SELECT-like: TABLE fields FROM source WHERE conditions SORT column ORDER LIMIT n. FROM accepts: a folder in quotation marks, a #tag, AND/OR combinations.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">LIST and TASK queries</div>
+            <p class="step-text">LIST returns links to matching notes. TASK aggregates checklists from all files: a view of every open task in the project without opening each note.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">DataviewJS — JavaScript</div>
+            <p class="step-text">```dataviewjs``` is full JS. dv.pages() returns all notes as an object. You can aggregate, count and build custom views. Ideal for investigation statistics and executive reports.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Main dashboard — all key queries</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># 📊 Dashboard — Project Alfa
+
+## Active entities to investigate
+
+```dataview
+TABLE
+  priorytet AS "Prio",
+  weryfikacja AS "Status",
+  miasto AS "City",
+  data-modyfikacji AS "Last change"
+FROM "01_Podmioty"
+WHERE status = "aktywny" AND weryfikacja != "potwierdzony"
+SORT priorytet ASC, data-modyfikacji DESC
+```
+
+## 🚨 Critical — unverified
+
+```dataview
+LIST
+FROM #prio/1-krytyczny
+WHERE weryfikacja = "niezweryfikowany"
+```
+
+## Events in the last 30 days
+
+```dataview
+TABLE date-start AS "Date", lokalizacja AS "Place", wynik AS "Outcome"
+FROM "02_Zdarzenia"
+WHERE date(today) - date(date-start) &lt;= dur(30 days)
+SORT date-start DESC
+```
+
+## 📋 Open OSINT tasks
+
+```dataview
+TASK
+FROM "01_Podmioty"
+WHERE !completed AND contains(text, "weryfik")
+GROUP BY file.link
+```</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">DataviewJS — investigation statistics and analysis</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>```dataviewjs
+const pages = dv.pages('"01_Podmioty"');
+
+// Overall statistics
+const stats = {
+  total: pages.length,
+  osoby: pages.where(p =&gt; p.type === "osoba").length,
+  firmy: pages.where(p =&gt; p.type === "firma").length,
+  aktywne: pages.where(p =&gt; p.status === "aktywny").length,
+  potwierdzone: pages.where(p =&gt; p.weryfikacja === "potwierdzony").length,
+  krytyczne: pages.where(p =&gt; p.priorytet === 1).length,
+};
+
+// Percentages
+const pctPotw = Math.round(stats.potwierdzone / stats.total * 100) || 0;
+
+dv.header(3, "Investigation summary");
+dv.table(
+  ["Metric", "Value", "Info"],
+  [
+    ["Total entities", stats.total, ""],
+    ["People", stats.osoby, "${Math.round(stats.osoby/stats.total*100)}%"],
+    ["Companies", stats.firmy, "${Math.round(stats.firmy/stats.total*100)}%"],
+    ["Active", stats.aktywne, ""],
+    ["Confirmed", stats.potwierdzone, "${pctPotw}% coverage"],
+    ["Critical", stats.krytyczne, "🔴 priority 1"],
+  ]
+);
+```</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Dataview is read-only and never modifies your files. Results are recalculated each time you open the note. Experiment without risking data loss.</span>
+        </div>
+        <div class="tip tip-warning">
+          <span class="tip-label">⚠️ WARNING</span>
+          <span class="tip-text">In a vault of 1000+ files the first Dataview run can take 20-30 seconds to build the index. This is normal; the index is then kept up to date.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="intermediate">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">05</span>
+          <span class="lesson-title">Canvas — interactive link maps</span>
+          <span class="lesson-dur">20 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Canvas is Obsidian's built-in infinite whiteboard. You lay out notes, images, links and shapes in 2D space. For OSINT: link mapping, org charts, timelines, a space for 'thinking with cards' without leaving the vault.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Creating an OSINT canvas</div>
+            <p class="step-text">New file → Canvas. A .canvas file is saved as JSON. Themed canvases: a company org chart, a geographical map, a project timeline, a diagram of money flows.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Embedding entity notes</div>
+            <p class="step-text">Drag an .md note from the explorer onto the canvas and it appears as a card with a content preview. You can edit it directly on the canvas. Changes sync with the .md file.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Edges with relationship labels</div>
+            <p class="step-text">Connect cards by dragging from an edge. Double-click the line → add a label: 'owner', 'spouse', 'transaction PLN 2.4M'. Line colour = type of relationship.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Groups and visual clusters</div>
+            <p class="step-text">Select several cards → right-click → 'Create group'. Groups are visual containers: a separate group for each organisation, family or criminal network. Labels stay visible from a distance.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <div class="step-title">Presenting on a canvas</div>
+            <p class="step-text">Canvas in full screen (F11) and zoomed out shows the whole network. You can present an investigation to a client without exporting to PowerPoint: clicking a card opens the full note.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Canvas layout — JSON file structure</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>{
+  "nodes": [
+    {
+      "id": "hub-kowalski",
+      "type": "file",
+      "file": "01_Podmioty/Osoby/Jan Kowalski.md",
+      "x": 0, "y": 0,
+      "width": 320, "height": 240,
+      "color": "1"
+    },
+    {
+      "id": "hub-firma-abc",
+      "type": "file",
+      "file": "01_Podmioty/Firmy/Firma ABC Sp. z o.o..md",
+      "x": 450, "y": -80,
+      "width": 300, "height": 180,
+      "color": "4"
+    },
+    {
+      "id": "note-1",
+      "type": "text",
+      "text": "## Link network\n**Project Alfa** — as of 2024-11-20",
+      "x": -380, "y": -160,
+      "width": 320, "height": 100
+    }
+  ],
+  "edges": [
+    {
+      "id": "edge-wlasciciel",
+      "fromNode": "hub-kowalski",
+      "toNode": "hub-firma-abc",
+      "label": "President, 85% of shares (since 2019)",
+      "color": "6",
+      "fromEnd": "arrow",
+      "toEnd": "none"
+    }
+  ]
+}</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Canvas + Excalidraw (plugin) = two different tools for different purposes. Canvas for structured maps of notes, Excalidraw for free sketches, hand-drawn schemes and flow diagrams.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="intermediate">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">06</span>
+          <span class="lesson-title">The Tasks plugin — managing investigation tasks</span>
+          <span class="lesson-dur">20 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">The Tasks plugin turns Obsidian's ordinary checklists into a full task system: due dates, priorities, recurrence, filters. Ideal for tracking analytical tasks scattered over hundreds of entity notes.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Installation and basics</div>
+            <p class="step-text">Community plugins → 'Tasks' (Martin Schenk / obsidian-tasks-group). A task with a date: - [ ] Verify KRS address 📅 2024-11-25. Ticking [x] automatically adds the completion date ✅ 2024-11-22.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Priorities and emoji</div>
+            <p class="step-text">🔺 critical, ⬆️ high, 🔼 medium, ⬇️ low. Add them to a task: - [ ] Check links with Luxembourg ⬆️ 📅 2024-11-30. Filter and sort by priority in queries.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Recurring tasks</div>
+            <p class="step-text">- [ ] Monitor the LinkedIn profile 🔁 every week 📅 2024-11-25. 🔁 every day / every week / every month. The next instance is created automatically when you tick it.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Global Tasks queries</div>
+            <p class="step-text">A ```tasks``` block renders a list from all notes in the vault. Filters: not done, due before tomorrow, priority is high, path includes Podmioty/. Build a daily task dashboard.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">OSINT task dashboard (Tasks query)</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># 📋 OSINT tasks — Dashboard
+
+## 🚨 Overdue
+
+```tasks
+not done
+due before today
+sort by priority
+sort by due
+```
+
+## ⏰ For today
+
+```tasks
+not done
+due today
+sort by priority
+```
+
+## 📅 This week
+
+```tasks
+not done
+due after today
+due before in 7 days
+path includes 01_Podmioty
+sort by due
+sort by priority
+group by path
+```
+
+## ✅ Done today
+
+```tasks
+done today
+```</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Combine Tasks with Daily Notes: every daily note contains a Tasks query block filtered by 'due today'. Your morning routine starts with the list of analytical tasks, with no manual searching of the vault.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="intermediate">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">07</span>
+          <span class="lesson-title">Excalidraw — hand-drawn schemes and diagrams</span>
+          <span class="lesson-dur">20 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Excalidraw is a whiteboard inside Obsidian with a 'hand-drawn' style. Great for free sketches during analysis: org charts, flow schemes, mind maps. The .excalidraw file is saved in the vault like a note.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Installing and starting</div>
+            <p class="step-text">Community plugins → 'Excalidraw' (Zsolt Viczian). New file → choose Excalidraw. Or Ctrl+P → 'Excalidraw: Create new drawing'. An .md file with embedded Excalidraw.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Elements for OSINT</div>
+            <p class="step-text">Rectangles for entities, ellipses for locations, labelled arrows for relationships. Use layers (stack icon) to organise. Red = suspicious, green = verified, grey = inactive.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Embedding notes in a drawing</div>
+            <p class="step-text">In Excalidraw, dragging and dropping an .md file creates an interactive entity card. Clicking the card opens the note. The drawing and the notes stay in sync.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Exporting for presentations</div>
+            <p class="step-text">Excalidraw → Export → PNG/SVG. Useful for PDF reports and presentations when you need a static image without Obsidian. SVG keeps full resolution.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Colour convention in Excalidraw schemes for OSINT</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># Colour convention — Excalidraw OSINT
+
+## Nodes (entity)
+Red (#e05252)        → suspicious entity / linked to the activity
+Blue (#00b4d8)       → company / legal entity
+Green (#39d353)      → verified / innocent entity
+Yellow (#e8a000)     → entity key to the investigation
+Grey (#7a8899)       → inactive / historical entity
+
+## Edges (relationship)
+Solid arrow →        → direct relationship (owner, director)
+Dashed ---&gt;          → indirect relationship (partner's partner)
+Two-way &lt;-&gt;          → mutual relationship (partners)
+
+## Line thickness
+Thin (1px)           → weak link / unconfirmed
+Medium (2px)         → standard link
+Thick (4px)          → strong / key link
+
+## Icons (built into Excalidraw)
+💰 → money flow
+🏠 → property
+📱 → online account
+⚖️ → court case</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Excalidraw supports Markdown in text cards, so you can put lists and headings directly in a drawing. Ideal for adding key facts next to nodes.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="intermediate">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">08</span>
+          <span class="lesson-title">Advanced Tables — professional data tables</span>
+          <span class="lesson-dur">15 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Markdown tables are tedious to maintain without help. The Advanced Tables plugin adds autocompletion, sorting, alignment and keyboard navigation. For OSINT with dozens of data tables this saves a great deal of time.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Installation and automatic formatting</div>
+            <p class="step-text">Community plugins → 'Advanced Tables' (Tony Grosinger). Once installed, Tab in a table moves to the next cell and formats the columns. Enter adds a new row.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Sorting and alignment</div>
+            <p class="step-text">Command palette → 'Advanced Tables: Sort table ascending/descending'. Ctrl+P → 'Table: Set alignment' for left/right/centre. Sort by any column with one command.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Formulas in tables</div>
+            <p class="step-text">Advanced Tables supports formulas: <!-- TBLFM: @>$2=sum(@2..@-1) --> below the table sums a column. Limited, but useful for basic aggregation of numbers.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Creating tables quickly</div>
+            <p class="step-text">Command palette → 'Advanced Tables: Spreadsheet Mode' for spreadsheet mode. Type | col1 | col2 | and press Tab, and the table is ready.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Formatted data tables — OSINT examples</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>## Financial transactions — Jan Kowalski (2023)
+
+| Date       | From             | To                 | Amount (PLN)  | Description      |
+|------------|------------------|--------------------|--------------:|------------------|
+| 2023-02-14 | [[Jan Kowalski]] | [[Firma ABC]]      | 250 000       | Loan to partners |
+| 2023-05-30 | [[Firma ABC]]    | [[XYZ Holdings]]   | 1 200 000     | Dividend         |
+| 2023-08-15 | [[XYZ Holdings]] | [[account CH-xxx]] | 980 000       | Transfer         |
+|            |                  | **TOTAL:**         | **2 430 000** |                  |
+&lt;!-- TBLFM: @&gt;$4=sum(@2..@-1) --&gt;
+
+## Bank accounts
+
+| Bank       | Account no. (part) | Country | Status  |
+|------------|--------------------|---------|---------|
+| PKO BP     | PL61 .... 7890     | PL      | active  |
+| ING        | PL24 .... 1234     | PL      | closed  |
+| UBS Zurich | CH56 .... 5678     | CH      | unknown |</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Advanced Tables together with Dataview: keep raw data in Markdown tables in the entity note and let Dataview aggregate it from many notes. The best of both approaches.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="intermediate">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">09</span>
+          <span class="lesson-title">Omnisearch and semantic search</span>
+          <span class="lesson-dur">15 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Obsidian's native search is good but limited. Omnisearch is a full-text search plugin with relevance ranking, result previews and search inside PDF attachments. For a large OSINT vault it is a game changer.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Installing Omnisearch</div>
+            <p class="step-text">Community plugins → 'Omnisearch' (Simon Cambier). Once installed, Ctrl+Shift+O (configurable) opens the search window. It indexes the whole vault automatically at startup.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Full-text search</div>
+            <p class="step-text">Omnisearch ranks results by relevance, not just by match. Type part of a sentence and it finds the best note even without an exact match of words.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Searching in PDFs</div>
+            <p class="step-text">Omnisearch indexes the content of PDFs attached to the vault (with OCR once Tesseract is installed). Search for a phrase from a KRS document without opening each PDF.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Filtering in Omnisearch</div>
+            <p class="step-text">The prefix ext:pdf filters PDFs only, ext:png images. Combine with text: judgment ext:pdf. Type folder-name/ to narrow the search to a folder.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Search strategies in a large OSINT vault</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># Search techniques — cheatsheet
+
+## Native search (Ctrl+Shift+F)
+tag:#status/niezweryfikowany AND path:01_Podmioty/
+file:Jan Kowalski tag:#prio/1-krytyczny
+content:"ul. Puławska" path:Osoby/
+line:(kowalski AND krs)
+
+## Omnisearch (Ctrl+Shift+O)
+Jan Kowalski Mokotów LinkedIn
+court judgment 2023 ext:pdf
+share agreement 2021 ext:md
+
+## Dataview — searching by metadata
+```dataview
+LIST
+FROM "01_Podmioty"
+WHERE contains(zrodla-weryfikacji, "KRS")
+AND priorytet &lt;= 2
+```
+
+## Combination — verification workflow
+1. Omnisearch: "PESEL 85031" → find all mentions
+2. Dataview: WHERE id = "POI-2024-0042" → find the entity record
+3. Backlinks → who else refers to this entity
+4. Local Graph depth 2 → the entity's link network</code></pre>
+        </div>
+          
+        <div class="tip tip-info">
+          <span class="tip-label">ℹ️ INFO</span>
+          <span class="tip-text">Omnisearch keeps its index in memory, so a large vault (1000+ files, many PDFs) uses more RAM. On weaker hardware consider indexing only the OSINT folders without the archive.</span>
+        </div>
+          
+        </div>
+      </div>
+    </section>
+    <section class="module" id="mod-advanced" data-color="#e8a000">
+      <div class="mod-header">
+        <span class="mod-badge" style="color:#e8a000;border-color:#e8a00044;background:#e8a00012">
+          03
+        </span>
+        <h2 class="mod-title">Advanced</h2>
+        <span class="mod-count">12 lessons</span>
+      </div>
+      
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">01</span>
+          <span class="lesson-title">The full OSINT workflow — 5 phases</span>
+          <span class="lesson-dur">45 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">A professional OSINT workflow in Obsidian has 5 phases: Collection → Processing → Analysis → Synthesis → Report. Obsidian handles each phase differently. Learn a pipeline that removes chaos and duplicated work.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Phase 1: Collection — Inbox Zero</div>
+            <p class="step-text">Everything goes into 00_Inbox/: links, screenshots, raw text, exports from tools. Obsidian Web Clipper (a browser extension) saves a page with metadata in one click. Quick capture through QuickAdd works without opening Obsidian.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Phase 2: Processing — 30 minutes a day</div>
+            <p class="step-text">For each Inbox item → create or update an entity note, add frontmatter, tags and links. Remove it from the Inbox. Rule: always fewer than 20 items in the Inbox. Once a day, no less often.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Phase 3: Analysis — graph and Dataview</div>
+            <p class="step-text">Open the Local Graph for a key entity (depth 2). Go through the Dataview dashboard to see what needs verification. Ask: who is the hub? What links the clusters? Where are the blank spots?</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Phase 4: Synthesis — Canvas and hypotheses</div>
+            <p class="step-text">Create a Canvas for the main thread. Lay out the key notes and connect them with labels. Add text nodes with hypotheses and open questions. The Canvas is a thinking space, not the end product.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">5</div>
+          <div class="step-body">
+            <div class="step-title">Phase 5: Report — embeds and export</div>
+            <p class="step-text">The report note in 05_Raporty/. ![[embeds]] pull in entity sections. Dataview generates tables automatically. Export: Pandoc → DOCX/PDF, or Better Export PDF for a finished document.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Final OSINT report template</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>---
+type: raport
+projekt: Projekt-Alfa
+data: {{date:YYYY-MM-DD}}
+status: roboczy
+klasyfikacja: POUFNE
+operator: analityk-01
+tags: [raport]
+---
+
+# OSINT report: [title]
+
+**Date:** {{date:YYYY-MM-DD}} | **Operator:** [initials]
+**Classification:** CONFIDENTIAL | **Distribution:** [list]
+
+---
+
+## Executive summary
+
+&gt; Key findings in 3-5 sentences.
+
+## Methodology
+
+Tools and sources used in the investigation:
+- Obsidian (knowledge base)
+- KRS / CEIDG / REGON registers
+- [...]
+
+## Key entities
+
+### [[Jan Kowalski]]
+
+![[Jan Kowalski#Identification data]]
+![[Jan Kowalski#Corporate links]]
+
+## Link network
+
+![[07_Kanwasy/Projekt Alfa — org-chart.canvas]]
+
+## Chronology of events
+
+```dataview
+TABLE date-start AS "Date", wynik AS "Event"
+FROM "02_Zdarzenia"
+WHERE projekt = "Projekt-Alfa"
+SORT date-start ASC
+```
+
+## Conclusions and recommendations
+
+## Sources
+
+## Legal disclaimers</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">One project = one vault, or one folder with Dashboard.md as the entry point. The dashboard filters Dataview by the 'projekt' field, which isolates projects within a shared vault.</span>
+        </div>
+        <div class="tip tip-warning">
+          <span class="tip-label">⚠️ WARNING</span>
+          <span class="tip-text">Never put raw passwords from leaks or biometric data in unencrypted notes. Use the Meld Encrypt plugin for individual notes with very sensitive data.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">02</span>
+          <span class="lesson-title">Link analysis and entity mapping</span>
+          <span class="lesson-dur">40 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Advanced link analysis is the heart of OSINT work. Obsidian with Graph Analysis lets you apply network algorithms: shortest path, betweenness centrality, co-citations. They reveal structures that are invisible at the level of single facts.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">The semantics of link context</div>
+            <p class="step-text">The text around a link [[Company ABC]] is the context of the relationship, shown in the backlinks panel. Instead of a bare link write: 'Jan Kowalski as owner of [[Company ABC]] since 2019'. The context is then archived automatically.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Relation notes</div>
+            <p class="step-text">For complex relationships create a separate note: [[Kowalski — CompanyABC — RELATION]]. It contains the type, dates, supporting documents, transaction values and legal context. Both sides link to this note.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">The Graph Analysis plugin</div>
+            <p class="step-text">Community plugins → 'Graph Analysis'. It provides: Shortest Path (between entities), Co-Citations (who is often cited together = indirect links), Betweenness Centrality (bridges in the network).</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Export to Gephi</div>
+            <p class="step-text">The 'Obsidian to Graph' plugin exports the vault to GEXF/GraphML for Gephi. Gephi offers Force Atlas 2, modularity detection (automatic cluster detection) and Eigenvector Centrality. For investigations with more than 200 entities.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Relation note — full layout</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>---
+type: relacja
+podmiot-a: "[[Jan Kowalski]]"
+podmiot-b: "[[Firma ABC Sp. z o.o.]]"
+typ-relacji: właściciel-udziałowiec
+kierunek: a-do-b         # a-to-b | b-to-a | mutual
+data-od: 2019-01-15
+data-do:                 # empty = ongoing
+udzial-procent: 85
+wartosc-pln:
+weryfikacja: potwierdzony
+zrodla:
+  - "KRS wpis 2019-01-15"
+  - "Akt not. Rep.A Nr 1234/2019"
+tags: [relacja/korporacyjna, status/potwierdzony]
+---
+
+# Jan Kowalski ↔ Firma ABC | Ownership relation
+
+## Relationship details
+
+Jan Kowalski holds **85% of the shares** in Firma ABC Sp. z o.o.
+since 15 January 2019. The other 15% belongs to [[Maria Kowalska]].
+
+The link follows from the original articles of 15.01.2019
+(notarial deed Rep. A No. 1234/2019, notary: [[Kancelaria XYZ]]).
+
+## History of shareholding
+
+| Date       | Kowalski | M. Kowalska | Change          |
+|------------|----------|-------------|-----------------|
+| 2019-01-15 | 100%     | 0%          | Company founded |
+| 2021-06-01 | 85%      | 15%         | Gift of 15%     |
+
+## Documents
+
+- [[_załączniki/KRS_FirmaABC_wydruk_20240101.pdf]]
+- [[_załączniki/AktNotarialny_1234_2019.pdf]]</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Dataviewjs — ranking of central nodes (hubs)</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>## Centrality analysis — top 20 nodes
+
+```dataviewjs
+const podmioty = dv.pages('"01_Podmioty"');
+
+const ranked = podmioty
+  .map(p =&gt; ({
+    link: p.file.link,
+    typ: p.type || "—",
+    wychodzace: p.file.outlinks.length,
+    przychodzace: p.file.inlinks.length,
+    suma: p.file.outlinks.length + p.file.inlinks.length,
+    weryfikacja: p.weryfikacja || "—",
+  }))
+  .sort((a, b) =&gt; b.suma - a.suma)
+  .slice(0, 20);
+
+dv.table(
+  ["Entity", "Type", "→ Links", "← Backlinks", "Total", "Status"],
+  ranked.map(r =&gt; [
+    r.link, r.typ, r.wychodzace, r.przychodzace, r.suma, r.weryfikacja
+  ])
+);
+```</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Betweenness Centrality in Graph Analysis points to 'bridges', people who connect separate clusters. In financial investigations these are typically lawyers, tax advisers or straw men.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">03</span>
+          <span class="lesson-title">Automation — Templater and QuickAdd</span>
+          <span class="lesson-dur">35 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Templater is a template engine with JavaScript. QuickAdd creates macros and forms. Together they cut the time to add an entity from 5 minutes to 30 seconds and remove errors in new notes.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Templater — dynamic scripts</div>
+            <p class="step-text"><%* ... -%> blocks run JavaScript when a template is inserted. tp.system.prompt() asks a question, tp.system.suggester() offers a list, tp.file.move() moves the file to a folder.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">A form when creating a note</div>
+            <p class="step-text">A sequence of tp.system.prompt() calls for each frontmatter field. Enter the entity → automatic file name, move to the right folder, completed frontmatter. Zero manual formatting.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">QuickAdd — macros with one shortcut</div>
+            <p class="step-text">QuickAdd defines flows: Capture (quick save to Inbox), Template (create from a template), Macro (a series of commands). Global shortcut Ctrl+Shift+1 = new POI, Ctrl+Shift+2 = new company.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Auto-rename and auto-move</div>
+            <p class="step-text">await tp.file.move('/01_Podmioty/Osoby/' + imie) moves the file once the form is complete. Files land in the right folder without dragging, so the vault tidies itself.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Full Templater template — POI with a JS form</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>&lt;%*
+// === POI CREATION FORM ===
+const imie = await tp.system.prompt("📋 Entity's full name:");
+if (!imie) { new Notice("Cancelled."); return; }
+
+const typ = await tp.system.suggester(
+  ["👤 Natural person", "🏢 Company", "🏛 Organisation", "🌐 Online account"],
+  ["osoba", "firma", "organizacja", "konto-online"]
+);
+
+const priorytet = await tp.system.suggester(
+  ["🔴 1 — Critical", "🟠 2 — High", "🟡 3 — Normal", "⚪ 4 — Low"],
+  [1, 2, 3, 4]
+);
+
+const projekt = await tp.system.prompt("📁 Project:", "Projekt-Alfa");
+const operator = await tp.system.prompt("👤 Operator:", "analityk");
+
+// Auto-ID with a random suffix
+const rok = tp.date.now("YYYY");
+const id = `POI-${rok}-${Math.floor(Math.random()*9000+1000)}`;
+
+// Auto-rename and auto-move
+await tp.file.rename(imie);
+const folderMap = {
+  osoba: "/01_Podmioty/Osoby/",
+  firma: "/01_Podmioty/Firmy/",
+  organizacja: "/01_Podmioty/Grupy/",
+  "konto-online": "/01_Podmioty/",
+};
+await tp.file.move(folderMap[typ] + imie);
+-%&gt;
+---
+type: &lt;% typ %&gt;
+id: "&lt;% id %&gt;"
+status: aktywny
+weryfikacja: niezweryfikowany
+priorytet: &lt;% priorytet %&gt;
+projekt: "&lt;% projekt %&gt;"
+data-utworzenia: &lt;% tp.date.now("YYYY-MM-DD") %&gt;
+operator: &lt;% operator %&gt;
+tags:
+  - podmiot/&lt;% typ %&gt;
+  - status/niezweryfikowany
+  - prio/&lt;% priorytet %&gt;-&lt;% ["","krytyczny","wysoki","normalny","niski"][priorytet] %&gt;
+---
+
+# &lt;% imie %&gt;
+
+## Basic data
+
+## Online accounts
+
+## Links
+
+## History
+
+## Sources and evidence
+
+## Operator's notes</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">QuickAdd Capture appended to the Daily Note = an instant inbox. One shortcut, type a URL or a fact, Enter. It appears in the daily note with a timestamp. No distraction while collecting.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">04</span>
+          <span class="lesson-title">Temporal analysis and timelines</span>
+          <span class="lesson-dur">30 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Time analysis is a fundamental OSINT technique: the order of events, correlations in online activity, how an organisation evolves. Obsidian with Dataview and Timelines builds precise timelines without external tools.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Events as notes with YAML dates</div>
+            <p class="step-text">Each event = a note with date-start and date-end in YAML (YYYY-MM-DD). Dataview sorts and filters. Links to participants create automatic backlinks, so every entity 'remembers' its events.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">The Timelines plugin</div>
+            <p class="step-text">Community plugins → 'Obsidian Timelines'. The #timeline tag in an event note plus a date field. A ```timeline``` block in a dedicated note renders an interactive timeline of all tagged events.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">CALENDAR in Dataview</div>
+            <p class="step-text">CALENDAR date-start FROM #zdarzenie gives a calendar view of activity. It identifies patterns (regular meetings), gaps (suspended activity) and anomalies (sudden spikes).</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Pattern analysis</div>
+            <p class="step-text">Look for: regularity (meetings every 2 weeks = planned), antecedents (what came before the key event), coincidence (two entities active at the same time and place), gaps (who disappears from the data in a suspicious period).</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Event note — full layout</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>---
+type: zdarzenie
+date-start: 2024-09-15
+date-end: 2024-09-17
+lokalizacja: "[[Warszawa/Centrum konferencyjne Hotel Sheraton]]"
+uczestnicy:
+  - "[[Jan Kowalski]]"
+  - "[[Maria Nowak]]"
+  - "[[Firma XYZ Ltd]]"
+wynik: "Letter of intent signed — value PLN 2.4M"
+typ: spotkanie-biznesowe
+projekt: Projekt-Alfa
+weryfikacja: potwierdzony
+zrodla:
+  - media/artykul-biznes.pl-2024-09-16
+  - zdjecie/konferencja-foto-id-123
+tags: [zdarzenie, timeline, projekt/alfa, status/potwierdzony]
+---
+
+# Fintech Warsaw 2024 conference
+
+## Participation of entities
+
+On 15-17 September 2024 [[Jan Kowalski]] took part as a speaker
+in the panel "Alternative investments" (→ [[Nagranie panel fintech YT]]).
+Evening of 16 September: a documented meeting with [[Maria Nowak]]
+(photograph → [[_załączniki/konferencja-foto-123.jpg]]).
+
+**Significance:** the first documented Kowalski-Nowak meeting.
+Three weeks later an agreement was signed → [[Umowa XYZ 2024-10-08]].
+
+## Sources
+
+- [Biznes.pl article](https://biznes.pl/...) — mentions Kowalski
+- Conference photograph (reference no.: 123)</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">An entity's timeline — Dataview</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>## Chronology — Jan Kowalski
+
+```dataview
+TABLE
+  date-start AS "Date",
+  lokalizacja AS "Place",
+  wynik AS "Outcome",
+  weryfikacja AS "Ver."
+FROM #zdarzenie
+WHERE contains(uczestnicy, "[[Jan Kowalski]]")
+SORT date-start ASC
+```
+
+## Activity calendar
+
+```dataview
+CALENDAR date-start
+FROM #zdarzenie
+WHERE contains(uczestnicy, "[[Jan Kowalski]]")
+```
+
+## Overlapping events (same time)
+
+```dataview
+TABLE date-start, uczestnicy
+FROM #zdarzenie
+WHERE date-start &gt;= date(2024-09-01)
+  AND date-start &lt;= date(2024-09-30)
+SORT date-start ASC
+```</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Compare the timelines of several entities in one Dataview table. Coincidences (both active at the same time and place) and gaps (who disappears together) are analytically very telling.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">05</span>
+          <span class="lesson-title">Financial analysis and money flows</span>
+          <span class="lesson-dur">40 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Tracing money is one of the hardest OSINT techniques. Obsidian lets you build a structured database of transactions linked to entities, dates and source documents, without specialist software.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Transaction notes</div>
+            <p class="step-text">Each transaction as a separate note or a row in the entity's table. Fields: date, sender, recipient, amount, currency, bank, description, source documents, verification status.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Tracing the flow of funds</div>
+            <p class="step-text">Link transactions: [[Transaction A]] → [[Transaction B]] creates a flow chain. Dataview adds up the totals. The graph visualises the direction and volume of flows between entities.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Corporate structures and hidden ownership</div>
+            <p class="step-text">Build ownership chains: Kowalski (85%) → Company ABC → XYZ Holdings (Jersey) → Luxembourg trust. Each level = a relation note with documents. The ultimate beneficial owner is the goal of the analysis.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Comparison with public registers</div>
+            <p class="step-text">Verify transactions in: property registers (purchase prices), KRS (contributions to companies), court documents (amounts claimed), media (disclosed contract values). Discrepancies = a red flag.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Financial analysis layout — transaction note</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>---
+type: transakcja
+data: 2023-08-15
+nadawca: "[[Firma ABC Sp. z o.o.]]"
+odbiorca: "[[XYZ Holdings Ltd]]"
+kwota-pln: 980000
+waluta: PLN
+bank-nadawcy: PKO BP
+bank-odbiorcy: UBS Zurich
+opis: Transfer — "licence fee"
+weryfikacja: prawdopodobny
+zrodla:
+  - sprawozdanie-finansowe-2023
+  - przelew-wyciag-pkobp-08-2023
+tags: [transakcja, projekt/alfa, status/prawdopodobny]
+---
+
+# Transaction: Firma ABC → XYZ Holdings | 980 000 PLN
+
+&gt; [!WARNING] Needs verification
+&gt; The amount on the bank statement does not match the item in
+&gt; the financial statement (difference: PLN 20,000).
+
+## Flow chain
+
+[[Jan Kowalski]] → [[Firma ABC Sp. z o.o.]] → **here** →
+[[XYZ Holdings Ltd]] → [[Konto CH-xxx (unknown)]]
+
+## Documents
+
+- [[_załączniki/wyciag-pkobp-2023-08.pdf#page=3]]
+- [[_załączniki/sprawozdanie-ABC-2023.pdf#page=12]]</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Aggregating transactions — Dataview</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>## Money flows — Project Alfa
+
+```dataview
+TABLE
+  date AS "Date",
+  nadawca AS "From",
+  odbiorca AS "To",
+  kwota-pln AS "Amount (PLN)",
+  weryfikacja AS "Status"
+FROM #transakcja
+WHERE projekt = "Projekt-Alfa"
+SORT date ASC
+```
+
+## Totals per entity (DataviewJS)
+
+```dataviewjs
+const tx = dv.pages("#transakcja").where(p =&gt; p.projekt === "Projekt-Alfa");
+
+// Aggregate amounts per recipient
+const sumy = {};
+for (const t of tx) {
+  const key = String(t.odbiorca);
+  sumy[key] = (sumy[key] || 0) + (t["kwota-pln"] || 0);
+}
+
+dv.table(
+  ["Recipient", "Total (PLN)"],
+  Object.entries(sumy)
+    .sort((a, b) =&gt; b[1] - a[1])
+    .map(([k, v]) =&gt; [k, v.toLocaleString("en-GB")])
+);
+```</code></pre>
+        </div>
+          
+        <div class="tip tip-warning">
+          <span class="tip-label">⚠️ WARNING</span>
+          <span class="tip-text">Financial data from leaks, the dark web or unofficial sources must be clearly marked and treated with the greatest caution. Never present it as confirmed without independent verification.</span>
+        </div>
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Combine financial analysis with a Timeline: correlate transaction dates with events (meetings, changes in KRS). A transaction the day after a meeting is a pattern worth noting.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">06</span>
+          <span class="lesson-title">Geolocation and spatial analysis</span>
+          <span class="lesson-dur">30 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Geolocation in OSINT is more than addresses. It covers satellite imagery, GPS metadata, movement patterns and physical links between entities and places. Obsidian organises spatial information and links it to entities.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Location notes</div>
+            <p class="step-text">Every important location = a separate note in 03_Lokalizacje/. Address, GPS coordinates, satellite images (a Google Maps screenshot), connected entities. The Map View plugin puts Leaflet maps directly in the vault.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">The Map View plugin</div>
+            <p class="step-text">Community plugins → 'Map View'. Notes with 'location: [lat, lon]' in YAML appear as pins on an interactive Leaflet map. Filter pins by tags and YAML properties.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Verifying geolocation with EXIF</div>
+            <p class="step-text">Phone photos contain GPS in EXIF: ExifTool -GPS* photo.jpg. Check the location against what the subject claims. Inconsistent GPS = a false alibi or a doctored photo.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Satellite analysis</div>
+            <p class="step-text">Google Earth Pro (free) exports historical snapshots. SunCalc.org verifies shadow angles in photos (dating). What3Words and Plus Codes give precise geolocation without an address.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Location note with YAML for Map View</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>---
+type: lokalizacja
+location: [52.2297, 21.0122]
+adres: "ul. Puławska 123/45, 02-595 Warszawa"
+dzielnica: Mokotów
+miasto: Warszawa
+kraj: PL
+kategoria: nieruchomość-mieszkalna
+podmiot-powiazany: "[[Jan Kowalski]]"
+weryfikacja: potwierdzony
+zrodla:
+  - KRS wpis 2023
+  - Google Maps Street View 2024-03
+tags: [lokalizacja, podmiot/lokalizacja, status/potwierdzony]
+---
+
+# ul. Puławska 123/45, Warszawa
+
+## Connected entities
+
+- **Owner:** [[Jan Kowalski]] (since 2019, → [[Akt not. 5678/2019]])
+- **Registered resident:** [[Maria Kowalska]]
+
+## Description of the location
+
+Flat of 78 m², 4th floor, pre-war tenement.
+Visible in satellite images (→ ![[satelita-puławska-2024.png]]).
+
+## History of use
+
+| Period    | Entity          | Role      |
+|-----------|-----------------|-----------|
+| 2019–now  | Jan Kowalski    | Owner     |
+| 2015–2019 | Inwestycja Alfa | Developer |
+
+## Geolocation notes
+
+GPS coordinates verified against a satellite image
+and Statistics Poland address data.</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Map View with tag filters is a powerful tool: you can show a map of only the entities tagged #powiazany-z-projektem. Geographical visualisation reveals clusters of locations that are invisible in text.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">07</span>
+          <span class="lesson-title">Social Media OSINT — workflow</span>
+          <span class="lesson-dur">40 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Social media OSINT needs a systematic approach: collection → archiving → verification → analysis. Obsidian organises data from dozens of platforms, tracks profile changes and builds a full picture of an entity's digital presence.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Account inventory</div>
+            <p class="step-text">Collect all the entity's accounts: username, URL, platform, registration date (if visible), activity (last post), number of followers. Use tools such as Sherlock, Maigret and WhatsMyName to search by username.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Archiving profiles</div>
+            <p class="step-text">Archive before you analyse: Wayback Machine (site:twitter.com/nick), archive.today (save URL), Web Clipper + screenshot. Accounts can disappear. Archive in 00_Inbox/ with a timestamp.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Analysing connections in social media</div>
+            <p class="step-text">Who follows whom, mutual friends, photo tags, mentions (@), comments. Link these connections to entity notes. Obsidian's graph visualises the social media network.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Tracking profile changes</div>
+            <p class="step-text">Record changes of avatar, bio, username and number of friends in the note as a timeline. A sudden deletion or rename is a warning sign. Check active profiles every 1-2 weeks.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Social Media section in a POI note</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>## Digital presence — Jan Kowalski
+
+### Verified accounts
+
+| Platform  | Nick/URL                         | Status   | Verification  |
+|-----------|----------------------------------|----------|---------------|
+| LinkedIn  | linkedin.com/in/jankowalski85    | active   | ✅ confirmed   |
+| Twitter/X | @jkowalski_pl (deleted ~2023-06) | inactive | ✅ archived    |
+| Facebook  | fb.com/jankowalski.pl            | active   | ⚠️ needs ver. |
+| GitHub    | github.com/jkowalski85           | active   | ✅ confirmed   |
+
+### Past usernames
+
+| Nick           | Platform  | Period       | Source            |
+|----------------|-----------|--------------|-------------------|
+| jkowalski85    | Twitter   | 2015–2023-06 | Archive.today     |
+| jan.kowalski85 | Instagram | 2018–2020    | Wayback Machine   |
+| j_kowalski     | Reddit    | 2019–?       | r/finanse profile |
+
+### Profile archive
+
+- [[_załączniki/2024-11-15_linkedin-kowalski-snapshot.png]]
+- [Twitter archive (archive.today)](https://archive.ph/xxxx)
+- [[_załączniki/2023-06-01_twitter-kowalski-ostatni-post.png]]
+
+### Activity analysis
+
+&gt; [!NOTE] Activity pattern
+&gt; LinkedIn: posts mostly Tuesday-Wednesday 10:00-12:00 (Polish time).
+&gt; Twitter: active until the account was deleted, last post 2023-06-01.
+&gt; No activity on TikTok or Snapchat (aged 35+?).</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Tracking profile changes — log</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>## Profile change log — monitoring
+
+| Date       | Platform | Change                             | Notes        |
+|------------|----------|------------------------------------|--------------|
+| 2024-11-15 | LinkedIn | Baseline — 1240 connections, CTO   | First obs.   |
+| 2024-11-22 | LinkedIn | Title change: "CTO" → "Consultant" | 🔴 Signal!    |
+| 2024-11-22 | LinkedIn | Firma ABC removed from experience  | Linked to... |
+| 2024-12-01 | LinkedIn | Avatar changed                     |              |
+
+&gt; [!WARNING] LinkedIn status change
+&gt; The subject changed title from CTO → Consultant on 2024-11-22 —
+&gt; the same day KRS recorded a resignation from the board of Firma ABC.
+&gt; Correlation confirmed → [[Zdarzenie 2024-11-22]].</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Sherlock (github.com/sherlock-project/sherlock) searches for a username on 300+ platforms at once. You can paste the CSV results into Obsidian: one username = dozens of potential accounts to verify.</span>
+        </div>
+        <div class="tip tip-warning">
+          <span class="tip-label">⚠️ WARNING</span>
+          <span class="tip-text">Verify accounts before you decide they belong to the subject. 'jankowalski85' may be someone else. Require at least a match of username + content + links with other confirmed accounts.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">08</span>
+          <span class="lesson-title">Dark web and threat monitoring</span>
+          <span class="lesson-dur">35 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">Dark web monitoring in OSINT is a legal technique for gathering information on data leaks, trade in stolen data and threats. Obsidian organises results from monitoring tools and builds a database of incidents.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Legal and ethical context</div>
+            <p class="step-text">Dark web monitoring is legal when we collect publicly available information, do not buy or sell data, and do not enter forums that require proof of criminal activity. OSINT = passive observation, not active infiltration.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Dark web monitoring tools</div>
+            <p class="step-text">Dedicated platforms: Have I Been Pwned (hibp.com), IntelX.io, DeHashed, Leakix. They monitor leaks without visiting .onion sites. Import the results into Obsidian as incidents with metadata.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Incident notes</div>
+            <p class="step-text">Each leak as an incident note: date of the leak, source (name of the leak), type of data, connected entities, operational risk. Link to entities from the POI note.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Integration with entity profiles</div>
+            <p class="step-text">A 'Leaks and incidents' section in the POI template. Dataview aggregates incidents per entity. A subject with 5 e-mail leaks = a different risk profile from one with no traces.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Incident note — data leak</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>---
+type: incydent
+kategoria: wyciek-danych
+data-wycieku: 2023-11-01
+data-odkrycia: 2024-01-15
+zrodlo-wycieku: "Collection #5 (2023)"
+typ-danych:
+  - email
+  - haslo-hash-bcrypt
+  - numer-telefonu
+podmiot-powiazany: "[[Jan Kowalski]]"
+ryzyko: wysokie
+status: odnotowany
+weryfikacja: potwierdzony
+zrodlo-info: "HaveIBeenPwned.com API"
+tags: [incydent, wyciek, podmiot/osoba]
+---
+
+# Leak: jan.kowalski@gmail.com — Collection #5
+
+&gt; [!DANGER] Sensitive data — restricted access
+&gt; This note contains information about stolen personal data.
+
+## Details
+
+Email **jan.kowalski@gmail.com** (→ [[Jan Kowalski]]) appeared
+in the Collection #5 leak of November 2023.
+
+| Field         | Value                  |
+|---------------|------------------------|
+| Email         | jan.kowalski@gmail.com |
+| Password hash | bcrypt (irreversible)  |
+| Phone         | +48 xxx xxx 890        |
+| Leak source   | Hacker forum (2023)    |
+
+## Operational implications
+
+E-mail potentially compromised. The subject may be unaware.
+Phone number matches KRS data → identity confirmed.
+
+## Related incidents
+
+- [[Incydent 2021-Adobe]] — same e-mail in the 2021 Adobe leak</code></pre>
+        </div>
+          
+        <div class="tip tip-warning">
+          <span class="tip-label">⚠️ WARNING</span>
+          <span class="tip-text">Never store full leaked data in Obsidian (passwords, card numbers, full PESEL numbers from databases). Store only references and metadata that confirm the leak happened.</span>
+        </div>
+        <div class="tip tip-info">
+          <span class="tip-label">ℹ️ INFO</span>
+          <span class="tip-text">HaveIBeenPwned offers a free API for 1 domain/e-mail per day. IntelX.io and DeHashed have paid plans with more features, worth considering for regular monitoring.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">09</span>
+          <span class="lesson-title">Export, reporting and Pandoc</span>
+          <span class="lesson-dur">30 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">The final step of every investigation is the report. Obsidian exports natively to PDF, but Pandoc gives full control over the format: DOCX, LaTeX, HTML, ePub. Learn both routes and how to build professional reports from embedded content.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Native PDF export</div>
+            <p class="step-text">Ctrl+P → 'Export to PDF'. Renders Markdown with the vault's CSS theme. Limitations: no control over header/footer, no page numbers (without custom CSS). Good for quick working printouts.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Better Export PDF (plugin)</div>
+            <p class="step-text">The 'Better Export PDF' plugin adds custom CSS, a header/footer with page numbers, PDF bookmarks and export of many notes at once. Install it for formal reports.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Pandoc — professional export</div>
+            <p class="step-text">The 'Obsidian Pandoc' plugin + Pandoc installed locally. Converts .md → DOCX (Word), LaTeX/PDF, HTML, ePub. Supports BibTeX citations. pandoc raport.md -o raport.docx --reference-doc=szablon.docx.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Reports built from embeds</div>
+            <p class="step-text">A report note made of ![[sections]] embedded from entity notes. Export flattens the embeds into one file. A dynamic report that updates with its source notes.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Pandoc — export commands for different formats</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># Pandoc — OSINT export commands
+
+## Installing Pandoc
+# Ubuntu/Debian
+sudo apt install pandoc
+
+# macOS
+brew install pandoc
+
+# Windows
+winget install JohnMacFarlane.Pandoc
+
+## Export to DOCX (with a corporate template)
+pandoc "05_Raporty/Raport Alfa.md" \
+  --output="raport_alfa_$(date +%Y%m%d).docx" \
+  --reference-doc="06_Szablony/szablon-korporacyjny.docx" \
+  --from=markdown+smart \
+  --toc --toc-depth=3
+
+## Export to PDF (through LaTeX)
+pandoc "05_Raporty/Raport Alfa.md" \
+  --output="raport_alfa.pdf" \
+  --pdf-engine=xelatex \
+  --variable geometry:margin=2.5cm \
+  --variable fontsize=11pt \
+  --toc
+
+## HTML export (standalone, with CSS)
+pandoc "05_Raporty/Raport Alfa.md" \
+  --output="raport_alfa.html" \
+  --standalone \
+  --css="styl-raport.css" \
+  --self-contained
+
+## Flatten embeds before export (Python script)
+# python flatten-obsidian.py "Raport Alfa.md" &gt; "Raport Alfa Flat.md"</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Python script — flattening embedded notes</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>#!/usr/bin/env python3
+"""flatten-obsidian.py — flattens ![[embeds]] for Pandoc export"""
+
+import re
+import sys
+from pathlib import Path
+
+VAULT_PATH = Path("/home/user/OSINT_Vault")
+
+def flatten(file_path: Path, depth=0, visited=None) -&gt; str:
+    if visited is None:
+        visited = set()
+    if file_path in visited or depth &gt; 10:
+        return f"[CIRCULAR REF: {file_path.name}]"
+    visited.add(file_path)
+
+    try:
+        content = file_path.read_text(encoding="utf-8")
+    except FileNotFoundError:
+        return f"[MISSING: {file_path.name}]"
+
+    # Replace ![[file#section]] with its content
+    def replace_embed(match):
+        embed_name = match.group(1).split("#")[0].strip()
+        candidates = list(VAULT_PATH.rglob(f"{embed_name}.md"))
+        if not candidates:
+            return f"[NOT FOUND: {embed_name}]"
+        return flatten(candidates[0], depth + 1, visited)
+
+    return re.sub(r"![[([^]]+)]]", replace_embed, content)
+
+if __name__ == "__main__":
+    input_file = Path(sys.argv[1])
+    print(flatten(input_file))</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Pandoc + a corporate DOCX template = reports that look as if they came from a legal department. Create a template once with a header, footer and heading styles and use it for every report.</span>
+        </div>
+          
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">10</span>
+          <span class="lesson-title">OPSEC and operational security</span>
+          <span class="lesson-dur">30 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">An OSINT vault contains sensitive data about entities, methods and open investigations. Operational security (OPSEC) is not an option but a requirement. Define a threat model and choose proportionate measures.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Threat modelling</div>
+            <p class="step-text">Identify: what you are protecting (entity data, the analyst's identity, methods), from whom (the subject, competitors, hackers, device theft), and how strongly (in proportion to the sensitivity of the material and the risk).</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Encrypting the vault — layers</div>
+            <p class="step-text">Layer 1: FDE (Full Disk Encryption): BitLocker/FileVault/LUKS. Layer 2: the vault in a VeraCrypt container (AES-256 + Serpent), mounted only while you work. Password: 24+ characters, a passphrase.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Operational isolation</div>
+            <p class="step-text">For high risk: Obsidian on an isolated VM (Qubes OS, Whonix). Network: Tor Browser or a VPN for data collection (not for the vault itself, which works offline). A separate device for the most sensitive material.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Managing data after the project</div>
+            <p class="step-text">Retention policy: how long. Secure deletion: shred -n 3 (Linux), sdelete (Windows), Secure Empty Trash (macOS). Archiving: encrypted .zip, delete the working vault. Audit who has what and where.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Project security policy — template</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>---
+type: polityka-bezpieczenstwa
+projekt: Projekt-Alfa
+data-przeglądu: 2025-06-01
+klasyfikacja: WEWNĘTRZNE
+---
+
+# OPSEC policy — Project Alfa
+
+## Data classification
+
+| Category     | Examples                        | Required protection         |
+|--------------|---------------------------------|-----------------------------|
+| CRITICAL     | PESEL, passwords, biometrics    | Encryption + limited access |
+| CONFIDENTIAL | Addresses, phones, transactions | Vault VeraCrypt             |
+| INTERNAL     | Methods, tools, report          | Standard FDE                |
+| OPEN         | Date from public registers      | Standard                    |
+
+## Active protection measures
+
+- [x] FDE: BitLocker/FileVault active
+- [x] Vault: VeraCrypt container AES-256+Serpent
+- [x] Vault password: 24-character passphrase
+- [x] Screen-lock: 3 minutes
+- [ ] Isolated VM for material rated CRITICAL
+- [ ] Access audit: a log of who opened the vault
+
+## Project closing procedure
+
+1. Export the final report (encrypted ZIP + password)
+2. Archive the vault: gpg --symmetric vault.tar.gz
+3. Secure deletion: shred -n 3 -v OSINT_Vault/
+4. Check: nothing left in Trash or temp
+5. Documentation: project closing log</code></pre>
+        </div>
+          
+        <div class="tip tip-warning">
+          <span class="tip-label">⚠️ WARNING</span>
+          <span class="tip-text">File metadata (.md, photos, PDF) reveals the author, date and device. Run ExifTool -all= file before sharing. macOS screenshots contain the system name in EXIF.</span>
+        </div>
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">The Meld Encrypt plugin encrypts selected notes with a password inside the vault. For notes with PII or intelligence methods that must stay in the vault but need an extra layer of protection.</span>
+        </div>
+          
+        <div class="checklist">
+          <div class="checklist-title">CHECKLIST</div>
+          <div class="check-item"><span class="check-icon">✓</span>Threat model documented and approved</div><div class="check-item"><span class="check-icon">✓</span>FDE active on every device with the vault</div><div class="check-item"><span class="check-icon">✓</span>Vault in a VeraCrypt container</div><div class="check-item"><span class="check-icon">✓</span>Password of at least 20 characters (passphrase)</div><div class="check-item"><span class="check-icon">✓</span>Automatic screen lock after 3 minutes</div><div class="check-item"><span class="check-icon">✓</span>Retention policy defined</div><div class="check-item"><span class="check-icon">✓</span>Project closing procedure tested</div><div class="check-item"><span class="check-icon">✓</span>EXIF stripped before sharing material</div>
+        </div>
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">11</span>
+          <span class="lesson-title">Masterclass: the plugin stack and configuration</span>
+          <span class="lesson-dur">50 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">An optimal plugin set for a professional OSINT analyst: 15 plugins that together form a complete working environment. Each has a specific role. An installation and configuration strategy for best performance.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Core stack — the essential 5</div>
+            <p class="step-text">Dataview (database), Templater (templates with JS), QuickAdd (macros), Obsidian Web Clipper (web collection), Omnisearch (search). This is the minimum viable stack, so install these first.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Analysis and visualisation — the next 5</div>
+            <p class="step-text">Graph Analysis (network algorithms), Excalidraw (schemes), Map View (geographical maps), Obsidian Timelines (timeline), Canvas (native whiteboard, no installation).</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">Productivity — 5 supporting plugins</div>
+            <p class="step-text">Tasks (task management), Periodic Notes (logs), Advanced Tables (tables), Calendar (calendar sidebar), Hotkeys++ (extra keyboard shortcuts).</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Security and export — 3 specialised plugins</div>
+            <p class="step-text">Meld Encrypt (note encryption), Better Export PDF (professional PDF), Pandoc Plugin (Word, LaTeX, HTML). Install only if you need them.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Full list of plugins to install (Obsidian Community Plugins)</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># CORE STACK — install in this order
+✅ Dataview              (mgmeyers)         — database
+✅ Templater             (SilentVoid13)     — JS templates
+✅ QuickAdd              (chhoumann)        — macros and capture
+✅ Obsidian Web Clipper  (Obsidian team)    — web collection
+✅ Omnisearch            (scambier)         — search
+
+# ANALYSIS AND VISUALISATION
+✅ Graph Analysis        (SkepticMystic)    — network algorithms
+✅ Excalidraw            (phibr0)           — hand-drawn schemes
+✅ Map View              (esm7)             — Leaflet maps
+✅ Obsidian Timelines    (Darakah)          — timeline
+[Canvas — built in, no installation]
+
+# PRODUCTIVITY
+✅ Tasks                 (obsidian-tasks-group) — tasks
+✅ Periodic Notes        (liamcain)         — logs
+✅ Advanced Tables       (tgrosinger)       — tables
+✅ Calendar              (liamcain)         — calendar sidebar
+✅ Hotkeys++             (argenos)          — shortcuts
+
+# SECURITY AND EXPORT
+✅ Meld Encrypt          (meld-cp)          — note encryption
+✅ Better Export PDF     (l1xnan)           — professional PDF
+✅ Obsidian Pandoc       (OliverBalfour)    — multi-format export
+
+# OPTIONAL — for advanced users
+✅ Obsidian Git          (Vinzent03)        — backup + versioning
+✅ MetaEdit              (chhoumann)        — bulk YAML editing
+✅ Linter                (platers)          — .md auto-formatting
+✅ Kanban                (mgmeyers)         — Kanban boards in the vault</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">OSINT_SETTINGS.json — recommended vault configuration</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code>// .obsidian/app.json — OSINT vault configuration
+
+{
+  "promptDelete": false,
+  "defaultViewMode": "source",
+  "livePreview": true,
+  "foldHeading": true,
+  "foldIndent": true,
+  "showLineNumber": true,
+  "readableLineLength": true,
+  "strictLineBreaks": false,
+  "showFrontmatter": true,
+  "allowIframesByDefault": false,
+  "newFileLocation": "current",
+  "attachmentFolderPath": "./_załączniki",
+  "spellcheck": false,
+  "spellcheckLanguages": ["en-GB"],
+  "tabSize": 2,
+  "useTab": false,
+  "autoConvertHtml": false,
+  "autoPairBrackets": true,
+  "vimMode": false,
+  "editorStatus": true
+}</code></pre>
+        </div>
+          
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">Install one plugin a week and learn it thoroughly. A stack of 18 plugins installed at once = cognitive overload and conflicts. The optimum is 10-12 active plugins.</span>
+        </div>
+        <div class="tip tip-warning">
+          <span class="tip-label">⚠️ WARNING</span>
+          <span class="tip-text">Every plugin is third-party code with access to your vault files. Before installing, check the author's reputation, GitHub stars and the last commit. For a vault with sensitive data, use trusted sources only.</span>
+        </div>
+          
+        <div class="checklist">
+          <div class="checklist-title">CHECKLIST</div>
+          <div class="check-item"><span class="check-icon">✓</span>Core 5 plugins installed and configured</div><div class="check-item"><span class="check-icon">✓</span>QuickAdd with POI/company/event/capture macros</div><div class="check-item"><span class="check-icon">✓</span>Templater with interactive forms</div><div class="check-item"><span class="check-icon">✓</span>Graph Analysis — centrality tests work</div><div class="check-item"><span class="check-icon">✓</span>Map View — location pins visible</div><div class="check-item"><span class="check-icon">✓</span>Tasks — daily task dashboard works</div><div class="check-item"><span class="check-icon">✓</span>Automatic backup configured (Git or a script)</div><div class="check-item"><span class="check-icon">✓</span>PDF export tested on a sample report</div>
+        </div>
+        </div>
+      </div>
+      <div class="lesson" data-mod="advanced">
+        <button class="lesson-btn" onclick="toggleLesson(this)">
+          <span class="lesson-num">12</span>
+          <span class="lesson-title">Teamwork and multiple analysts</span>
+          <span class="lesson-dur">30 min</span>
+          <span class="lesson-arrow">›</span>
+        </button>
+        <div class="lesson-body" hidden>
+          <div class="overview">OSINT in a team needs coordination: who works on what, how to avoid overwriting data, how to merge findings from different analysts. Obsidian has no native collaboration, but there are proven strategies.</div>
+          
+        <div class="step">
+          <div class="step-num">1</div>
+          <div class="step-body">
+            <div class="step-title">Git as a collaboration platform</div>
+            <p class="step-text">A shared Git repository (private, encrypted with git-crypt). Each analyst works on their own branch. A pull request = a review of findings before merging into the main branch. Commit history = an audit trail of who added what.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <div class="step-body">
+            <div class="step-title">Division of responsibility (vault splits)</div>
+            <p class="step-text">Each analyst has their own branch of folders: 01_Podmioty/JK/ (analyst 1), 01_Podmioty/AK/ (analyst 2). Merge through Git. Shared files (Dashboard.md, tag taxonomy, templates) change only through a PR.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <div class="step-body">
+            <div class="step-title">A note standard for teams</div>
+            <p class="step-text">The 'operator' field in the frontmatter identifies the author. An 'Operator's notes' section at the end of each file carries a signature and date. Never edit someone else's section without a merge; leave a comment as a new note.</p>
+          </div>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <div class="step-body">
+            <div class="step-title">Review and cross-validation</div>
+            <p class="step-text">Two analysts verify key findings independently. The 'Review' plugin adds annotations to notes. Dataview: WHERE weryfikacja != 'potwierdzony' AND operator != 'your-nick' gives your review list.</p>
+          </div>
+        </div>
+          
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Git workflow for an OSINT team</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># Workflow Git — team OSINT
+
+## Repository setup (once)
+git init OSINT_Vault
+cd OSINT_Vault
+git-crypt init                        # encrypt sensitive files
+git-crypt add-gpg-user &lt;GPG_KEY_ID&gt;   # add the analysts' GPG keys
+
+# .gitattributes — what to encrypt
+*.md filter=git-crypt diff=git-crypt
+_załączniki/** filter=git-crypt diff=git-crypt
+
+## The analyst's daily workflow
+git checkout -b analityk-jan          # your own branch
+# ... work: creating and editing notes ...
+git add -p                            # add selectively (never -A)
+git commit -m "person: Jan Kowalski — KRS data, LinkedIn"
+git push origin analityk-jan
+
+## Merge into main (after review)
+git checkout main
+git pull origin main
+git merge --no-ff analityk-jan
+git push origin main
+
+## Resolving conflicts in .md
+# Conflict: two people edited the same section
+# Use: git mergetool or review the diff by hand
+# Rule: merge content (do not overwrite)</code></pre>
+        </div>
+        <div class="code-wrap">
+          <div class="code-header">
+            <span class="code-label">Team note standard — audit section</span>
+            <button class="copy-btn" onclick="copyCode(this)">Copy</button>
+          </div>
+          <pre class="code-pre"><code># Jan Kowalski
+
+[... note content ...]
+
+---
+
+## 📋 Change log — audit trail
+
+| Date       | Operator    | Change                           |
+|------------|-------------|----------------------------------|
+| 2024-11-15 | analityk-01 | Note created, basic data         |
+| 2024-11-18 | analityk-02 | KRS data and company links added |
+| 2024-11-20 | analityk-01 | Address verified — confirmed     |
+| 2024-11-22 | analityk-03 | Review and LinkedIn cross-check  |
+
+## ⚠️ Open issues (for the team)
+
+- [ ] @analityk-02: verify the 2023-08 transaction (account number)
+- [ ] @analityk-03: check the alias "JK_PL" on Reddit/Wykop
+- [ ] TEAM: decide on the status — confirmed or probable?</code></pre>
+        </div>
+          
+        <div class="tip tip-info">
+          <span class="tip-label">ℹ️ INFO</span>
+          <span class="tip-text">Obsidian Publish is NOT suitable for collaborating on sensitive material. It is a public hosting platform. For private collaboration: Git + your own server (Gitea, Forgejo) or an encrypted private repository.</span>
+        </div>
+        <div class="tip tip-pro">
+          <span class="tip-label">💡 PRO TIP</span>
+          <span class="tip-text">For a small team (2-3 people) and less sensitive projects: Syncthing + your own sync server. Each analyst has a local copy, and changes sync P2P without the cloud.</span>
+        </div>
+          
+        </div>
+      </div>
+    </section>
+  <div class="no-results" id="no-results" hidden>No search results</div>
+</div>
+
+<footer class="footer">Obsidian OSINT Field Manual — educational material · 23.06.2026</footer>
+
+<script>
+// ── Module switching ───────────────────────────────────────────────
+function switchModule(id, btn) {
+  document.querySelectorAll('.module').forEach(m => m.classList.remove('visible'));
+  document.querySelectorAll('.nav-btn').forEach(b => {
+    b.classList.remove('active');
+    b.style.cssText = '';
+  });
+  const mod = document.getElementById('mod-' + id);
+  if (mod) {
+    mod.classList.add('visible');
+    const color = mod.dataset.color;
+    btn.classList.add('active');
+    btn.style.color = color;
+    btn.style.background = color + '12';
+    btn.style.borderColor = color + '33';
+  }
+}
+
+// ── Lesson toggle ───────────────────────────────────────────────────
+function toggleLesson(btn) {
+  const lesson = btn.closest('.lesson');
+  const body = lesson.querySelector('.lesson-body');
+  const open = !body.hidden;
+  body.hidden = open;
+  lesson.classList.toggle('open', !open);
+}
+
+// ── Search ─────────────────────────────────────────────────────────
+function filterLessons(q) {
+  const term = q.toLowerCase().trim();
+  let anyVisible = false;
+  document.querySelectorAll('.lesson').forEach(l => {
+    const text = l.textContent.toLowerCase();
+    const show = !term || text.includes(term);
+    l.style.display = show ? '' : 'none';
+    if (show) anyVisible = true;
+    // Auto-open matching lessons
+    if (term && show) {
+      l.querySelector('.lesson-body').hidden = false;
+      l.classList.add('open');
+    } else if (!term) {
+      l.querySelector('.lesson-body').hidden = true;
+      l.classList.remove('open');
+    }
+  });
+  document.getElementById('no-results').hidden = anyVisible || !term;
+}
+
+// ── Copy code ──────────────────────────────────────────────────────
+function copyCode(btn) {
+  const code = btn.closest('.code-wrap').querySelector('code').textContent;
+  navigator.clipboard.writeText(code).then(() => {
+    btn.textContent = '✓ Skopiowano';
+    btn.classList.add('copied');
+    setTimeout(() => { btn.textContent = "Copy"; btn.classList.remove('copied'); }, 1800);
+  });
+}
+
+// ── Init: show first module ────────────────────────────────────────
+document.querySelector('.module').classList.add('visible');
+</script>
+</body>
+</html>
