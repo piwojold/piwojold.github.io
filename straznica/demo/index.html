@@ -1,0 +1,36 @@
+<!doctype html><html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Strażnica – konsola</title>
+<link rel="icon" href="./p/ikona.svg"><link rel="stylesheet" href="./s/leaflet.css"><link rel="stylesheet" href="./s/maplibre-gl.css"><link rel="stylesheet" href="./s/baza.css"><link rel="stylesheet" href="./p/konsola.css"></head><body>
+<div class="demo" id="demo" hidden>Pokaz: lot i meldunki są zmyślone, czas biegnie 8 razy szybciej</div>
+<div id="mapa"></div>
+<header id="gora"><div class="nz"><a href="../../straznica.html" style="color:inherit;text-decoration:none">← Strażnica</a> <a href="../../en/straznica/demo/" style="font-size:12.5px;margin-left:8px">English</a></div>
+<div class="st"><div class="skala" id="skala" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div><h1 id="poz">Łączenie…</h1><p id="powod"></p></div></div>
+<dl class="fakty" id="fakty"></dl>
+<div class="dok" id="dok" role="toolbar" aria-label="Okna"></div>
+<div class="zd"><span id="zegar"></span><button type="button" id="zrodla" title="Pokaż źródła"></button></div></header>
+<div id="ramka" aria-hidden="true"></div>
+<div id="rso" role="alert" hidden></div>
+<section class="lewa"><div class="okno" data-okno="warstwy" data-tytul="Warstwy"><div class="tresc">
+<fieldset><legend>Strefy lotnicze</legend>
+<label style="--k:#6fd3ff"><input type="checkbox" data-s="zakaz"> Zakazane i ograniczone (P, R)</label><label style="--k:#a99bff"><input type="checkbox" data-s="wojsko"> Wojskowe i niebezpieczne (D, TSA, TRA)</label><label style="--k:#58c7b6"><input type="checkbox" data-s="adiz"> ADIZ</label><label style="--k:#7f9fd6"><input type="checkbox" data-s="lotnisko"> Lotniska kontrolowane (CTR, TMA)</label><label class="pod"><input type="checkbox" id="w-pla"> Pokaż też zaplanowane na później</label></fieldset>
+<fieldset><legend>Niebo</legend><label><input type="checkbox" id="w-ala" checked> Alarmy w obwodach Ukrainy</label><label><input type="checkbox" id="w-lot"> Samoloty (ADS-B)</label><label><input type="checkbox" id="w-gps"> Zakłócenia GPS</label><label><input type="checkbox" id="w-chm"> Chmury (Meteosat)</label><label><input type="checkbox" id="w-pog"> Pogoda po kliknięciu</label><label><input type="checkbox" id="w-osm"> Podkład OSM</label><label><input type="checkbox" id="w-ani" checked> Animacje</label></fieldset>
+<p id="w-info"></p><p class="umow">Wysokość dronów jest umowna, bo kanały jej nie podają. Pułap stref i samolotów jest prawdziwy, powiększony dwukrotnie.</p></div></div>
+<div class="okno" data-okno="modele" data-tytul="Modele" data-start="zwin"><div class="tresc" id="legenda"></div></div></section>
+<div class="narz" id="narz" role="toolbar" aria-label="Mapa"></div>
+<div class="okno" id="w-obiekt" data-okno="obiekt" data-tytul="Obiekt" data-start="zamk"><div class="tresc"><div class="scena"><canvas id="mod3d" aria-label="Model obiektu, przeciągnij, żeby obrócić"></canvas><span class="c">Przeciągnij, żeby obrócić</span></div><div id="obiekt"></div></div></div>
+<aside class="okno" data-okno="panel" data-tytul="Analiza" data-szer="1"><nav role="tablist"><button role="tab" data-k="trasy" aria-selected="true">Trasy</button><button role="tab" data-k="meld">Meldunki</button><button role="tab" data-k="stre">Strefy</button><button role="tab" data-k="zrod">Źródła</button><button role="tab" data-k="epiz">Epizody</button><button role="tab" data-k="wste">Test</button><button role="tab" data-k="zglo" class="pub">Zgłoszenia<span id="nzgl"></span></button><button role="tab" data-k="ust">Ustawienia</button></nav>
+<div id="trasy" class="k"></div><div id="meld" class="k" hidden></div><div id="stre" class="k" hidden></div><div id="zrod" class="k" hidden><div class="zg"><div id="zr-st"></div><form id="zr-dod"><input type="text" id="zr-n" placeholder="Nazwa kanału lub adres t.me" aria-label="Nazwa kanału Telegram"><button class="glowny">Dodaj</button></form><p id="zr-i" aria-live="polite"></p><div class="filtry" id="zr-f"></div></div><div id="zr-l"></div></div><div id="epiz" class="k" hidden></div><div id="wste" class="k" hidden><p class="c w">Sprawdź, co system pokazałby w przeszłości. Pobiera komunikaty z wybranego okna i liczy je tym samym silnikiem. Wynik obejrzysz na mapie.</p>
+<div class="dwa"><label>Od<input type="datetime-local" id="wod"></label><label>Do<input type="datetime-local" id="wdo"></label></div><button id="w-start" class="glowny">Uruchom test</button><p id="w-st" class="c" aria-live="polite"></p>
+<h3>Znane alarmy w Polsce</h3><div id="w-zn"></div><div id="w-wy"></div></div>
+<div id="zglo" class="k" hidden></div>
+<div id="ust" class="k" hidden>
+<h2>Powiadomienia dla mnie</h2><p class="c">Na tym komputerze, gdy konsola jest otwarta w przeglądarce, także w tle.</p><label class="li"><input type="checkbox" id="lok"> Powiadamiaj i odtwarzaj dźwięk</label><label>Od poziomu<select id="lok-p"><option value="1">Pierwszy sygnał</option><option value="2">Podwyższona czujność</option><option value="3">Obiekt przy granicy</option><option value="4">Meldunki o wlocie</option></select></label><p id="lok-s" class="c"></p>
+<p class="c" id="zaw-s"></p><button id="zaw-t">Wyślij próbne na telefon</button>
+<div class="pub"><h2>Powiadomienia publiczne</h2><p class="c" id="push-s"></p><button id="push-z"></button>
+<h2>Źródła w serwisie publicznym</h2><p class="c">Nazwy kanałów i odnośniki do wpisów przy każdej trasie. Treść meldunków nie jest tam pokazywana.</p><button id="jaw-z"></button>
+<h2>Zgłoszenia od ludzi</h2><p class="c">Po włączeniu serwis publiczny przyjmuje zgłoszenia (powiat, rodzaj, opis). Trafiają tylko tutaj i nie wpływają na poziom.</p><button id="zgl-z"></button></div>
+<h2>Sprawdź parser</h2><p class="c">Wklej komunikat i zobacz, jak zostanie zrozumiany. Nic nie trafia do systemu.</p><textarea id="tst" rows="4" aria-label="Komunikat do sprawdzenia"></textarea><button id="tst-z">Sprawdź komunikat</button><div id="tst-w"></div>
+<h2>Eksport tras</h2><div class="dwa"><label>Od<input type="datetime-local" id="eod"></label><label>Do<input type="datetime-local" id="edo"></label></div><button data-e="csv">Pobierz CSV</button> <button data-e="geojson">Pobierz GeoJSON</button>
+</div></aside>
+<footer class="okno" data-okno="os" data-tytul="Granica od północy na południe"><svg id="pasek" role="img" aria-label="Odległość obiektów od granicy, od Kuźnicy po Krościenko"></svg>
+<div class="czas"><button id="gra">Odtwórz 12 godzin</button><input type="range" id="os" min="0" max="1" value="1" aria-label="Czas"><output id="os-t">na żywo</output><button id="zywo" hidden>Wróć na żywo</button></div></footer>
+<script>const BAZA="./"</script><script src="./pokaz.js"></script><script src="./s/leaflet.js"></script><script src="./s/mapa.js"></script><script src="./s/modele.js"></script><script src="./s/warstwa.js"></script><script src="./s/mapa3d.js"></script><script src="./p/okna.js"></script><script src="./p/konsola.js"></script></body></html>

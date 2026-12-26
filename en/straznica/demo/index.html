@@ -1,0 +1,36 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Strażnica – console</title>
+<link rel="icon" href="../../../straznica/demo/p/ikona.svg"><link rel="stylesheet" href="../../../straznica/demo/s/leaflet.css"><link rel="stylesheet" href="../../../straznica/demo/s/maplibre-gl.css"><link rel="stylesheet" href="../../../straznica/demo/s/baza.css"><link rel="stylesheet" href="../../../straznica/demo/p/konsola.css"></head><body>
+<div class="demo" id="demo" hidden>Demo: the flight and reports are made up, time runs 8 times faster</div>
+<div id="mapa"></div>
+<header id="gora"><div class="nz"><a href="../../straznica.html" style="color:inherit;text-decoration:none">← Strażnica</a> <a href="../../../straznica/demo/" style="font-size:12.5px;margin-left:8px">Polski</a></div>
+<div class="st"><div class="skala" id="skala" aria-hidden="true"><i></i><i></i><i></i><i></i></div><div><h1 id="poz">Connecting…</h1><p id="powod"></p></div></div>
+<dl class="fakty" id="fakty"></dl>
+<div class="dok" id="dok" role="toolbar" aria-label="Windows"></div>
+<div class="zd"><span id="zegar"></span><button type="button" id="zrodla" title="Show sources"></button></div></header>
+<div id="ramka" aria-hidden="true"></div>
+<div id="rso" role="alert" hidden></div>
+<section class="lewa"><div class="okno" data-okno="warstwy" data-tytul="Layers"><div class="tresc">
+<fieldset><legend>Airspace zones</legend>
+<label style="--k:#6fd3ff"><input type="checkbox" data-s="zakaz"> Prohibited and restricted (P, R)</label><label style="--k:#a99bff"><input type="checkbox" data-s="wojsko"> Military and danger (D, TSA, TRA)</label><label style="--k:#58c7b6"><input type="checkbox" data-s="adiz"> ADIZ</label><label style="--k:#7f9fd6"><input type="checkbox" data-s="lotnisko"> Controlled airports (CTR, TMA)</label><label class="pod"><input type="checkbox" id="w-pla"> Also show those planned for later</label></fieldset>
+<fieldset><legend>Sky</legend><label><input type="checkbox" id="w-ala" checked> Air-raid alerts by Ukrainian oblast</label><label><input type="checkbox" id="w-lot"> Aircraft (ADS-B)</label><label><input type="checkbox" id="w-gps"> GPS interference</label><label><input type="checkbox" id="w-chm"> Clouds (Meteosat)</label><label><input type="checkbox" id="w-pog"> Weather on click</label><label><input type="checkbox" id="w-osm"> OSM basemap</label><label><input type="checkbox" id="w-ani" checked> Animations</label></fieldset>
+<p id="w-info"></p><p class="umow">Drone altitude is notional, because the channels do not report it. The limits of zones and aircraft are real, exaggerated twofold.</p></div></div>
+<div class="okno" data-okno="modele" data-tytul="Models" data-start="zwin"><div class="tresc" id="legenda"></div></div></section>
+<div class="narz" id="narz" role="toolbar" aria-label="Map"></div>
+<div class="okno" id="w-obiekt" data-okno="obiekt" data-tytul="Object" data-start="zamk"><div class="tresc"><div class="scena"><canvas id="mod3d" aria-label="Object model, drag to rotate"></canvas><span class="c">Drag to rotate</span></div><div id="obiekt"></div></div></div>
+<aside class="okno" data-okno="panel" data-tytul="Analysis" data-szer="1"><nav role="tablist"><button role="tab" data-k="trasy" aria-selected="true">Tracks</button><button role="tab" data-k="meld">Reports</button><button role="tab" data-k="stre">Zones</button><button role="tab" data-k="zrod">Sources</button><button role="tab" data-k="epiz">Episodes</button><button role="tab" data-k="wste">Back-test</button><button role="tab" data-k="zglo" class="pub">Submissions<span id="nzgl"></span></button><button role="tab" data-k="ust">Settings</button></nav>
+<div id="trasy" class="k"></div><div id="meld" class="k" hidden></div><div id="stre" class="k" hidden></div><div id="zrod" class="k" hidden><div class="zg"><div id="zr-st"></div><form id="zr-dod"><input type="text" id="zr-n" placeholder="Channel name or t.me address" aria-label="Telegram channel name"><button class="glowny">Add</button></form><p id="zr-i" aria-live="polite"></p><div class="filtry" id="zr-f"></div></div><div id="zr-l"></div></div><div id="epiz" class="k" hidden></div><div id="wste" class="k" hidden><p class="c w">See what the system would have shown in the past. It downloads the messages from a chosen window and runs them through the same engine. You can watch the result on the map.</p>
+<div class="dwa"><label>From<input type="datetime-local" id="wod"></label><label>To<input type="datetime-local" id="wdo"></label></div><button id="w-start" class="glowny">Run test</button><p id="w-st" class="c" aria-live="polite"></p>
+<h3>Known alerts in Poland</h3><div id="w-zn"></div><div id="w-wy"></div></div>
+<div id="zglo" class="k" hidden></div>
+<div id="ust" class="k" hidden>
+<h2>Notifications for me</h2><p class="c">On this computer, while the console is open in the browser, including in the background.</p><label class="li"><input type="checkbox" id="lok"> Notify me and play a sound</label><label>From level<select id="lok-p"><option value="1">First signal</option><option value="2">Heightened vigilance</option><option value="3">Object near the border</option><option value="4">Reports of entry</option></select></label><p id="lok-s" class="c"></p>
+<p class="c" id="zaw-s"></p><button id="zaw-t">Send a test to my phone</button>
+<div class="pub"><h2>Public notifications</h2><p class="c" id="push-s"></p><button id="push-z"></button>
+<h2>Sources in the public service</h2><p class="c">Channel names and links to posts for each track. The text of the reports is not shown there.</p><button id="jaw-z"></button>
+<h2>Submissions from the public</h2><p class="c">When enabled, the public service accepts submissions (county, type, description). They come only here and do not affect the level.</p><button id="zgl-z"></button></div>
+<h2>Test the parser</h2><p class="c">Paste a message and see how it is understood. Nothing enters the system.</p><textarea id="tst" rows="4" aria-label="Message to check"></textarea><button id="tst-z">Check message</button><div id="tst-w"></div>
+<h2>Export tracks</h2><div class="dwa"><label>From<input type="datetime-local" id="eod"></label><label>To<input type="datetime-local" id="edo"></label></div><button data-e="csv">Download CSV</button> <button data-e="geojson">Download GeoJSON</button>
+</div></aside>
+<footer class="okno" data-okno="os" data-tytul="The border from north to south"><svg id="pasek" role="img" aria-label="Distance of objects from the border, from Kuźnica to Krościenko"></svg>
+<div class="czas"><button id="gra">Replay 12 hours</button><input type="range" id="os" min="0" max="1" value="1" aria-label="Time"><output id="os-t">live</output><button id="zywo" hidden>Back to live</button></div></footer>
+<script>const BAZA="../../../straznica/demo/"</script><script src="../../../straznica/demo/pokaz.js"></script><script src="../../../straznica/demo/s/leaflet.js"></script><script src="s/jezyk.js"></script><script src="s/mapa.js"></script><script src="s/modele.js"></script><script src="../../../straznica/demo/s/warstwa.js"></script><script src="s/mapa3d.js"></script><script src="p/okna.js"></script><script src="p/konsola.js"></script></body></html>

@@ -1,0 +1,17 @@
+KOD: Strażnica została napisana od zera. Możesz ją zmieniać i rozpowszechniać.
+DANE I BIBLIOTEKI W PACZCE
+- Granice Polski i obwodów: OpenStreetMap przez geoBoundaries, ODbL 1.0. Dane pochodne (data/woj, pow, obl, polska, granica, pasma) są na tej samej licencji.
+- Państwa sąsiednie: Natural Earth, domena publiczna.
+- Miejscowości: GeoNames, CC BY 4.0 (nazwy przetworzone na polską pisownię). Z tych samych danych pochodzą światła miast (data/swiatla.json).
+- Rzeźba terenu: Terrain Tiles (Tilezen/Mapzen, AWS Open Data), kafelki przetworzone. SRTM i GMTED2010: U.S. Geological Survey. ETOPO1: U.S. National Oceanic and Atmospheric Administration. EU-DEM: Produced using Copernicus data and information funded by the European Union.
+- MapLibre GL JS: BSD-3. Leaflet: BSD-2. Krój Overpass: OFL 1.1. Teksty licencji są w web/shared.
+DANE POBIERANE W TRAKCIE PRACY (nie ma ich w paczce)
+- Komunikaty: publiczne podglądy kanałów Telegram. Prawa do treści mają ich autorzy, dlatego serwis publiczny pokazuje tylko nazwę kanału, godzinę i odnośnik do wpisu.
+- Samoloty: adsb.lol, ODbL 1.0. Tylko w konsoli.
+- Pogoda: MET Norway, CC BY 4.0. Wymaga podania danych kontaktowych w zapytaniu (KONTAKT w ustawieniach).
+- Komunikaty RSO: komunikaty.tvp.pl. Nie znalazłem regulaminu ponownego użycia; przed sprzedażą potwierdź go u wydawcy.
+- Strefy lotnicze: mapa PAŻP, airspace.pansa.pl. Nie znalazłem regulaminu ponownego użycia; do sprzedaży potrzebna zgoda PAŻP. Dane informacyjne, wiążące są NOTAM i AUP/UUP.
+- Alarmy w obwodach Ukrainy: ubilling.net.ua/aerialalerts, bez klucza. Nie znalazłem regulaminu; wyłączysz je w zakładce Źródła.
+- Chmury (domyślnie wyłączone): © EUMETSAT. Zasady zależą od świeżości danych i celu użycia; przed użyciem komercyjnym sprawdź EUMETSAT Data Policy.
+- Podkład OSM (domyślnie wyłączony): © autorzy OpenStreetMap.
+Zachowaj podpisy źródeł widoczne na mapie.

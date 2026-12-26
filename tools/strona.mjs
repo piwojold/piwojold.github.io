@@ -39,7 +39,7 @@ const ZNACZNIK = "bw-brama-witryny";
 const DANE = ["dobowy-brief-data.js", "materialy.js"];
 // Strony i dane świadomie jawne: publiczna wersja briefu, dostępna bez hasła.
 // Nie są szyfrowane, nie trafiają do zrodla/ i nie są zgłaszane przez "sprawdz".
-const JAWNE = new Set(["dobowy-brief.html", "brief.html", "brief-data.js"]);
+const JAWNE = new Set(["dobowy-brief.html", "brief.html", "brief-data.js", "straznica.html", "straznica/demo/index.html", "en/straznica.html", "en/straznica/demo/index.html", "en/dobowy-brief.html"]);
 const POMIN_KATALOGI = new Set([".git", "node_modules", "zrodla", "tests", "tools", ".github", "test-results", "playwright-report"]);
 
 function klucz() {
