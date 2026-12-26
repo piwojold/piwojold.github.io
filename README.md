@@ -2,9 +2,9 @@
 
 Witryna **Biały Wywiad // Akademia OSINT**. Strony są jawne, wersje angielskie leżą w `en/`.
 
-Hasłem witryny są nadal zamknięte: `rozpoznanie-obszaru.html`, `platforma-osint.html`, `tgmon.html`,
-`trening-osint.html`, `trening-slp-2222.html` i `trening-slp-3333.html` (lista `ZAMKNIETE` w `tools/strona.mjs`;
-AES-256-GCM, klucz z hasła przez PBKDF2-SHA256, 600 000 iteracji). Część z nich ma też własne, osobne hasła.
+Hasłem witryny jest nadal zamknięta `rozpoznanie-obszaru.html` (lista `ZAMKNIETE` w `tools/strona.mjs`;
+AES-256-GCM, klucz z hasła przez PBKDF2-SHA256, 600 000 iteracji). Własne hasła mają: `platforma-osint.html`,
+`tgmon.html`, `trening-osint.html`, `trening-slp-2222.html` i `trening-slp-3333.html`.
 
 Nowa strona jawna: dodaj plik `.html` i wpis w `materialy.js`.
 

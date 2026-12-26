@@ -37,7 +37,7 @@ const ZNACZNIK = "bw-brama-witryny";
 // a bramka wstawia je do strony po odszyfrowaniu.
 const DANE = ["dobowy-brief-data.js"];
 // Strony nadal zaszyfrowane hasłem witryny. Wszystkie pozostałe są jawne i edytuje się je wprost.
-const ZAMKNIETE = new Set(["rozpoznanie-obszaru.html", "platforma-osint.html", "tgmon.html", "trening-osint.html", "trening-slp-2222.html", "trening-slp-3333.html"]);
+const ZAMKNIETE = new Set(["rozpoznanie-obszaru.html"]);
 const POMIN_KATALOGI = new Set([".git", "node_modules", "zrodla", "tests", "tools", ".github", "test-results", "playwright-report"]);
 
 function klucz() {
