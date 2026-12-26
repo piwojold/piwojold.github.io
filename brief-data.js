@@ -1,5 +1,862 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-26",
+  "win": "25.12.2026 12:55 – 26.12.2026 12:55 CET",
+  "stop": "26 grudnia 2026, 12:55 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 27, i zebrał 285 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 190 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: wojsko i bezpieczeństwo: 10, społeczeństwo: 10, infrastruktura: 2, gospodarka: 2, informacja i cyber: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 2 kanałów: IMGW, Polsat News."
+  ],
+  "events": [
+   {
+    "id": "finlandia-zestrzelila-rosyjski-pocisk",
+    "dim": "M",
+    "sec": [],
+    "title": "Finlandia zestrzeliła rosyjski pocisk nad swoim terytorium. Prezydent ostrzega przed ryzykiem eskalacji",
+    "summary": "Temat zgłoszony przez 8 kanałów między 13:10 a 12:32. Inne nagłówki: „Rosyjski samolot naruszył przestrzeń powietrzną Finlandii. Wszczęto śledztwo” (Rzeczpospolita); „Rosyjski pocisk nad Finlandią. Eksperci ostrzegają przed kolejnym krajem” (Bankier.pl); „Rosyjski samolot naruszył fińską przestrzeń powietrzną? Oświadczenie resortu” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 12 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45683641-rosyjski-samolot-naruszyl-przestrzen-powietrzna-finlandii-wszczeto-sledztwo",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/rosyjski-pocisk-nad-finlandia-eksperci-ostrzegaja-przed-kolejnym-krajem-9243985.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-finlandia-rosyjska-rakieta-leciala-w-kierunku-obiektow-wojsk,nIdn,1031730",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-nowe-doniesienia-po-incydencie-w-finlandii-rosjanie-nas-ostr,nId,23592782",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, Bankier.pl, RMF24, Interia Fakty."
+   },
+   {
+    "id": "pozar-zakladu-w-bochni",
+    "dim": "S",
+    "sec": [],
+    "title": "Pożar zakładu w Bochni. Napływają deklaracje pomocy, firma dziękuje za wsparcie",
+    "summary": "Temat zgłoszony przez 6 kanałów między 19:39 a 10:13. Inne nagłówki: „Strażacy dogaszają pożar hali w Bochni” (TVN24); „Pożar hali w Bochni opanowany. To jednak nie koniec akcji” (Rzeczpospolita); „Groźny pożar w Bochni. Zmiana sytuacji, strażacy mają nowe informacje” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/biznes/pozar-zakladu-contimax-w-bochni-mieszkancy-i-przedsiebiorcy-ruszyli-z-pomoca/1t51ppf",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/krakow/bochnia-pozar-w-zakladzie-produkcyjnym-strazacy-dogaszaja-ogien-st9405901",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/wypadki/art45683401-pozar-hali-w-bochni-opanowany-to-jednak-nie-koniec-akcji",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/malopolskie/news-setki-strazakow-walcza-z-pozarem-hali-w-bochni-caly-czas-pod,nId,23592812",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Business Insider Polska, TVN24, Rzeczpospolita, Interia Fakty."
+   },
+   {
+    "id": "rozejm-w-ukrainie-dobiega",
+    "dim": "M",
+    "sec": [],
+    "title": "Rozejm w Ukrainie dobiega końca. Były naruszenia na froncie, ale w miastach spokój",
+    "summary": "Temat zgłoszony przez 5 kanałów między 12:56 a 10:15. Inne nagłówki: „Już po rozejmie. Rosja znowu atakuje Ukrainę” (Defence24); „Bożonarodzeniowy rozejm skończony. Rosja już zabija” (OKO.press); „Koniec świątecznego rozejmu w Ukrainie. Rosja wznowiła ataki, są ofiary” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 11 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/kijow-buduje-alternatywe-dla-tomahawkow-nowa-era-ukrainskich-rakiet",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/bozonarodzeniowy-rozejm-skonczony-rosja-juz-zabija",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/ukraina-swiateczny-rozejm-dobiega-konca-byly-naruszenia-na-froncie-ale-w-miastach-spokoj-st9405811",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-kreml-mowi-o-3556-naruszeniach-rozejmu-ukraincy-o-ataku-piec,nId,23592737",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Defence24, OKO.press, TVN24, Interia Fakty."
+   },
+   {
+    "id": "tragiczny-wypadek-na-a1",
+    "dim": "M",
+    "sec": [],
+    "title": "Tragiczny wypadek na A1, wśród ofiar dziecko. \"Auto stało w poprzek drogi\"",
+    "summary": "Temat zgłoszony przez 5 kanałów między 13:00 a 12:37. Inne nagłówki: „Tragiczny wypadek na A1 pod Toruniem. Zmarła trzecia osoba” (RMF24); „Tragiczny wypadek na A1. Dwie osoby zginęły” (TVN24); „Tragiczny wypadek na A1 koło Torunia. Zginęła kobieta i 10-letni chłopiec” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-tragiczny-wypadek-na-a1-kolo-torunia-zginela-kobieta-i-10-le,nIdn,1031726",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kujawsko-pomorskie/news-tragiczny-wypadek-na-a1-wsrod-ofiar-dziecko-auto-stalo-w-pop,nId,23592823",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/kujawsko-pomorskie/kamionki-male-tragiczny-wypadek-na-autostradzie-a1-dwie-osoby-zginely-st9405806",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/dwie-osoby-zginely-w-rosyjskich-atakach-na-ukraine-w-wigilie",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "kujawsko-pomorskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "kujawsko-pomorskie"
+    ],
+    "pts": [
+     [
+      53.01,
+      18.6,
+      "Toruń"
+     ]
+    ],
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: RMF24, Interia Fakty, TVN24, OKO.press."
+   },
+   {
+    "id": "bialoruski-dysydent-mieszkajacy-w",
+    "dim": "M",
+    "sec": [],
+    "title": "Białoruski dysydent mieszkający w Polsce odebrał sobie życie. To drugi taki przypadek w ciągu miesiąca",
+    "summary": "Temat zgłoszony przez 5 kanałów między 18:45 a 12:51. Inne nagłówki: „Walczył za Rosję, został pojmany przez Ukraińców. Pierwszy taki przypadek” (Interia Fakty); „Ojciec przeciwko synowi. Pierwszy taki mecz” (TVN24); „Historyczny moment w NBA. LeBron James zagrał przeciwko synowi” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-walczyl-za-rosje-zostal-pojmany-przez-ukraincow-pierwszy-tak,nId,23592894",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/bialoruski-dysydent-mieszkajacy-w-polsce-odebral-sobie-zycie/2mhrkpc",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://eurosport.tvn24.pl/koszykowka/nba/2026-2027/ojciec-kontra-syn-w-lidze-nba.-lebron-james-zagral-przeciwko-bronnyemu-jamesowi-w-meczu-los-angeles-lakers-philadelphia-76ers_sto23367623/story.shtml",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/sport/news-historyczny-moment-w-nba-lebron-james-zagral-przeciwko-synow,nIdn,1031753",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: Interia Fakty, Onet Wiadomości, TVN24, RMF24."
+   },
+   {
+    "id": "czy-rosja-szykuje-cos",
+    "dim": "M",
+    "sec": [],
+    "title": "Czy Rosja szykuje „coś” w Królewcu? Były oficer wywiadu: nie patrzymy tam, gdzie trzeba",
+    "summary": "Temat zgłoszony przez 4 kanały między 13:00 a 07:22. Inne nagłówki: „Rosja szykuje się na kolejny rok wojny, Putin podpisał dekret. \"Wzrośnie\"” (Interia Fakty); „Więcej rekrutów i całoroczny pobór. Putin podpisał dekret” (Defence24); „Rosja zwiększa pobór do armii. Putin podpisał dekret o mobilizacji” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-rosja-szykuje-sie-na-kolejny-rok-wojny-putin-podpisal-dekret,nId,23592832",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/wiecej-rekrutow-i-caloroczny-pobor-putin-podpisal-dekret",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-beda-przynajmniej-kolejne-dwa-lata-wojny-putin-pozbawia-zlud,nIdn,1031713",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/wladimir-putin-podwazyl-wladze-ukrainy-radoslaw-sikorski-odpowiedzial-mu-jednym-zdaniem-st9405443",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "rosjanie-wznawiaja-ataki-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Rosjanie wznawiają ataki na Kijów, Polak uratowany w Alpach. Czytaj podsumowanie nocy",
+    "summary": "Temat zgłoszony przez 4 kanały między 05:46 a 09:00. Inne nagłówki: „Koniec 48-godzinnego rozejmu i natychmiastowy alarm. Kijów zaatakowany” (Bankier.pl); „Koniec zawieszenia broni. Rosja wznowiła ostrzały, rakiety spadły na Kijów” (Rzeczpospolita); „Pierwsze godziny po rozejmie i atak na Kijów. Polak uratowany we włoskich Alpach” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/koniec-48-godzinnego-rozejmu-i-natychmiastowy-alarm-kijow-zaatakowany-9244022.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/przeglad-wydarzen-z-nocy/art45683291-pierwsze-godziny-po-rozejmie-i-atak-na-kijow-polak-uratowany-we-wloskich-alpach",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-syreny-w-kijowie-atak-tuz-po-zakonczeniu-zawieszenia-broni,nIdn,1031736",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/rosjanie-wznawiaja-ataki-na-kijow-polak-uratowany-w-alpach-czytaj-podsumowanie-nocy/2ss38g6",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "paraliz-swiateczny-w-usa",
+    "dim": "X",
+    "sec": [],
+    "title": "Paraliż świąteczny w USA. Ponad 2,7 tysiąca lotów zostało odwołanych lub opóźnionych",
+    "summary": "Temat zgłoszony przez 4 kanały między 21:07 a 11:38. Inne nagłówki: „Setki tysięcy domów bez prądu, odwołane loty. Za nimi trudne święta” (TVN24); „Potężny atak zimy w Japonii. Odwołane połączenia kolejowe i loty” (RMF24); „Setki lotów odwołanych, około 200 tysięcy domów bez prądu. Paraliż w USA” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/swiat/pogoda-w-usa-burze-sniezne-opoznione-loty-i-zagrozenie-powodziowe-tysiace-domow-bez-pradu-st9405840",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-potezny-atak-zimy-w-japonii-odwolane-polaczenia-kolejowe-i-l,nIdn,1031766",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-setki-lotow-odwolanych-okolo-200-tysiecy-domow-bez-pradu-par,nId,23592831",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/paraliz-swiateczny-w-usa-ponad-27-tysiaca-lotow-zostalo-odwolanych-lub-opoznionych-9243984.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "kim-dzong-un-otworzyl",
+    "dim": "S",
+    "sec": [],
+    "title": "Kim Dzong Un otworzył resort narciarski. Chce zapewnić narodowi „poziom cywilizowanego życia”",
+    "summary": "Temat zgłoszony przez 4 kanały między 07:24 a 11:36. Inne nagłówki: „Kim Dzong Un na otwarciu nowego resortu narciarskiego. Towarzyszyła mu córka” (TVN24); „Kim Dzong Un otworzył luksusowy ośrodek narciarski. Uwagę przyciągnęła jego córka” (Rzeczpospolita); „Kim Dzong Un otworzył resort narciarski. Slalom w wykonaniu córki” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/przywodca-korei-polnocnej-kim-dzong-un-na-otwarciu-nowego-resortu-narciarskiego-towarzyszyla-mu-corka-st9405913",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/biznes/art45683381-kim-dzong-un-otworzyl-luksusowy-osrodek-narciarski-uwage-przyciagnela-jego-corka",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/kim-dzong-un-otworzyl-resort-narciarski-chce-zapewnic-narodowi-poziom-cywilizowanego-zycia-9244024.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-kim-dzong-un-otworzyl-resort-narciarski-slalom-w-wykonaniu-c,nIdn,1031739",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "tysiace-policjantow-na-drogach",
+    "dim": "M",
+    "sec": [],
+    "title": "Tysiące policjantów na drogach. W pierwszy dzień świąt zatrzymano 191 kierowców po alkoholu",
+    "summary": "Temat zgłoszony przez 4 kanały między 15:12 a 10:55. Inne nagłówki: „Alkohol, pośpiech i zmrok. Trudny bilans pierwszego dnia świąt na polskich drogach” (Bankier.pl); „Boże Narodzenie na drogach. Pięć osób zginęło, blisko 200 kierowców po alkoholu” (InfoSecurity24); „Papież Leon XIV z ważnym apelem na Boże Narodzenie. \"Przebudźmy się\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/alkohol-pospiech-i-zmrok-trudny-bilans-pierwszego-dnia-swiat-na-polskich-drogach-9244042.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/przestepczosc/art45683371-tysiace-policjantow-na-drogach-w-pierwszy-dzien-swiat-zatrzymano-191-kierowcow-po-alkoholu",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/policja/boze-narodzenie-na-drogach-piec-osob-zginelo-blisko-200-kierowcow-po-alkoholu",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-papiez-leon-xiv-z-waznym-apelem-na-boze-narodzenie-przebudzm,nId,23592770",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "amerykanski-okret-wojenny-u",
+    "dim": "S",
+    "sec": [],
+    "title": "Amerykański okręt wojenny u wybrzeży Kuby. Nagrali go pasażerowie wycieczkowca",
+    "summary": "Temat zgłoszony przez 4 kanały między 07:01 a 09:00. Inne nagłówki: „Amerykański okręt u wybrzeży Kuby. Opublikowano nagranie” (TVN24); „Zauważyli amerykański okręt wojenny. Na wyspie obawiają się ataku” (Interia Fakty); „Amerykański okręt wojenny u wybrzeży Kuby. Śmigłowce na pokładzie” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/amerykanski-okret-wojenny-u-wybrzezy-kuby-nagrali-go-pasazerowie-wycieczkowca-9244025.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/amerykanski-okret-u-wybrzezy-kuby-opublikowano-nagranie-st9405858",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-zauwazyli-amerykanski-okret-wojenny-na-wyspie-obawiaja-sie-a,nId,23592836",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-amerykanski-okret-wojenny-u-wybrzezy-kuby-smiglowce-na-pokla,nIdn,1031738",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "religijna-mapa-zamoznosci-wyznawcom",
+    "dim": "E",
+    "sec": [],
+    "title": "Religijna mapa zamożności. Wyznawcom tej wiary żyje się na świecie najlepiej",
+    "summary": "Temat zgłoszony przez 3 kanały między 13:24 a 09:18. Inne nagłówki: „Tu żyje się najlepiej w Polsce. Małe miasto znów pokonało metropolie” (RMF24); „Nie żyje znany miliarder. W Polsce zostawił wielomilionową inwestycję” (Business Insider Polska); „Nie żyje Romain Zaleski. Przedsiębiorca i inwestor Alior Banku miał 93 lata” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/nie-zyje-miliarder-zainwestowal-420-mln-euro-w-alior-bank/h1y8sw1",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-tu-zyje-sie-najlepiej-w-polsce-male-miasto-znow-pokonalo-met,nIdn,1031512",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/ze-swiata/nie-zyje-romain-zaleski-przedsiebiorca-i-inwestor-alior-banku-mial-93-lata-st9405478",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "krwawy-atak-boko-haram",
+    "dim": "M",
+    "sec": [],
+    "title": "Krwawy atak Boko Haram w Czadzie. Setki ofiar walki z wojskiem",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:28 a 12:46. Inne nagłówki: „Bilans walk z Boko Haram: Ponad 250 zabitych w Czadzie” (Defence24); „Ponad 150 kierowców po alkoholu. Policja podała bilans Wigilii” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/krwawy-atak-boko-haram-w-czadzie-setki-ofiar-walki-z-wojskiem/hf38rxw",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/bilans-walk-z-boko-haram-ponad-250-zabitych-w-czadzie",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/swiateczne-kontrole-na-drogach-policja-ponad-150-kierujacych-po-spozyciu-alkoholu-zatrzymanych-w-wigilie-st9405784",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polskie-skarby-z-potopu",
+    "dim": "S",
+    "sec": [],
+    "title": "Polskie skarby z potopu szwedzkiego znikną z wystawy. Sztokholm zamyka muzeum",
+    "summary": "Temat zgłoszony przez 3 kanały między 10:46 a 11:38. Inne nagłówki: „Zamykają muzeum z łupami wywiezionymi z Polski” (RMF24); „Czynsz zmiótł muzeum. Znikną trofea z potopu szwedzkiego?” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/spoleczenstwo/art45683561-polskie-skarby-z-potopu-szwedzkiego-znikna-z-wystawy-sztokholm-zamyka-muzeum",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-zamykaja-muzeum-z-lupami-wywiezionymi-z-polski,nIdn,1031765",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/czynsz-zmiotl-muzeum-znikna-trofea-z-potopu-szwedzkiego-9244046.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "polacy-maja-ceche-ktorej",
+    "dim": "E",
+    "sec": [],
+    "title": "Polacy mają cechę, której zazdroszczą nam na Zachodzie. Borejza: jesteśmy mistrzami świata",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:20 a 11:14. Inne nagłówki: „Chiny mają nowe źródło energii. Zostawiły resztę świata w tyle” (WNP.pl); „Legenda schodzi ze sceny. Żegna się mistrzostwem świata” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/tech/chiny-maja-nowe-zrodlo-energii-zostawily-reszte-swiata-w-tyle,1133382.html",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/najwieksze-zagrozenia-dla-polski-tomasz-borejza-wymienia-dwa/tb0by5z",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://eurosport.tvn24.pl/sporty-motorowe/hiszpan-marc-marquez-zakonczyl-kariere-w-motogp_sto23367552/story.shtml",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "awaria-na-stoku-24",
+    "dim": "S",
+    "sec": [],
+    "title": "Awaria na stoku. 24 osoby utknęły na wyciągu krzesełkowym w Białce Tatrzańskiej",
+    "summary": "Temat zgłoszony przez 3 kanały między 22:36 a 09:00. Inne nagłówki: „Awaria wyciągu krzesełkowego w Tatrach. Strażacy i TOPR ewakuowali narciarzy” (Bankier.pl); „Straż pożarna ewakuowała ludzi z wyciągu krzesełkowego w Białce Tatrzańskiej” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/awaria-wyciagu-krzeselkowego-w-tatrach-strazacy-i-topr-ewakuowali-narciarzy-9244023.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/podhale-ewakuacja-24-osob-z-wyciagu-krzeselkowego-w-bialce-tatrzanskiej-st9405859",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/zakopane/news-awaria-na-stoku-24-osoby-utknely-na-wyciagu-krzeselkowym-w-b,nIdn,1031733",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "big-techy-kontra-wydawcy",
+    "dim": "M",
+    "sec": [],
+    "title": "Big techy kontra wydawcy. Polskie urzędy wymieniają się informacjami o Google",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:31 a 08:35. Inne nagłówki: „Najważniejsze orzeczenia wydane w 2026 r. w sprawach pracowniczych i ZUS” (Rzeczpospolita); „10 najważniejszych kontraktów dla Wojska Polskiego w 2026 roku” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://pro.rp.pl/orzecznictwo/art45659491-najwazniejsze-orzeczenia-wydane-w-2026-r-w-sprawach-pracowniczych-i-zus",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/10-najwazniejszych-kontraktow-dla-wojska-polskiego-w-2026-roku",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/prawo/google-pod-lupa-dwoch-polskich-urzedow-chodzi-o-wysokosc-wynagrodzen-wydawcow-prasy-st9405466",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "akcja-ratunkowa-polaka-w",
+    "dim": "S",
+    "sec": [],
+    "title": "Akcja ratunkowa Polaka w Alpach. \"Nie przetrwałby kolejnej nocy na tej wysokości\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:38 a 08:24. Inne nagłówki: „Utknął w Wigilię na wysokości 3700 metrów. Akcja ratunkowa Polaka” (Interia Fakty); „Grań Lwa uwięziła Polaka. Wielogodzinna akcja w ekstremalnych warunkach” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/polak-uratowany-we-wloskich-alpach-akcja-ratunkowa-przeprowadzona-w-ekstremalnych-warunkach-st9405871",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-utknal-w-wigilie-na-wysokosci-3700-metrow-akcja-ratunkowa-po,nId,23592839",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-gran-lwa-uwiezila-polaka-wielogodzinna-akcja-w-ekstremalnych,nIdn,1031737",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "hakerski-atak-na-koscielne",
+    "dim": "I",
+    "sec": [],
+    "title": "Hakerski atak na kościelne strony w Wigilię. Cyberprzestępcy zażądali okupu",
+    "summary": "Temat zgłoszony przez 3 kanały między 15:02 a 19:19. Inne nagłówki: „Hakerzy zaatakowali kościelne strony, kilkadziesiąt celów. Mają żądania” (Interia Fakty); „Atak hakerski na kościelne strony i żądanie zapłaty w bitcoinach” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-hakerzy-zaatakowali-koscielne-strony-kilkadziesiat-celow-maj,nId,23592810",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-hakerski-atak-na-koscielne-strony-w-wigilie-cyberprzestepcy-,nIdn,1031718",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/katowice/slaskie-atak-hakerski-na-strony-parafii-st9405560",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polscy-turysci-zgubili-sie",
+    "dim": "M",
+    "sec": [],
+    "title": "Polscy turyści zgubili się na Babiej Górze. GOPR i słowaccy ratownicy w akcji",
+    "summary": "Temat zgłoszony przez 2 kanały między 06:32 a 10:44. Inne nagłówki: „Prawie 200 nietrzeźwych za kierownicą. Policja podała dane ze świąt” (Onet Wiadomości); „Jeszcze więcej pijanych kierowców w Boże Narodzenie. Policja podała dane” (RMF24); „Wyczerpani utknęli na Babiej Górze. Akcja ratowników w Boże Narodzenie” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/ceny-paliw-po-swietach-kierowcy-zaplaca-wiecej/v54hcpd",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-polscy-turysci-zgubili-sie-na-babiej-gorze-gopr-i-slowaccy-r,nIdn,1031748",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "imgw-ostrzega-przed-gesta",
+    "dim": "X",
+    "sec": [],
+    "title": "IMGW ostrzega przed gęstą mgłą. Uwaga na trudne warunki na drogach",
+    "summary": "Temat zgłoszony przez 2 kanały między 18:20 a 12:49. Inne nagłówki: „Są nowe ostrzeżenia IMGW. Chodzi o cztery województwa” (RMF24); „IMGW ostrzega przed gęstymi mgłami. Alert dla czterech województw” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/pogoda/news-imgw-ostrzega-przed-gesta-mgla-uwaga-na-trudne-warunki-na-dr,nIdn,1031724",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/imgw-ostrzega-przed-gestymi-mglami-alert-dla-czterech-wojewodztw/vl1xk6y",
+      "PL"
+     ]
+    ],
+    "date": "25.12–26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "iga-swiatek-poza-finalem",
+    "dim": "S",
+    "sec": [],
+    "title": "Iga Świątek poza finałem turnieju w Korei Południowej. Czwarta porażka z Andriejewą",
+    "summary": "Temat zgłoszony przez 2 kanały między 12:14 a 12:40. Inne nagłówki: „3:0 i zapaść Świątek. W finale zagra Rosjanka” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://sport.rp.pl/tenis/art45683661-iga-swiatek-poza-finalem-turnieju-w-korei-poludniowej-czwarta-porazka-z-andriejewa",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://eurosport.tvn24.pl/tenis/iga-swiatek-mirra-andriejewa-wynik-na-zywo-i-relacja-live-z-meczu-turnieju-pokazowego-the-six-w-inczon_sto23367612/story.shtml",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "smiertelny-wypadek-pod-wolominem",
+    "dim": "S",
+    "sec": [],
+    "title": "Śmiertelny wypadek pod Wołominem. Kierowca uderzył w przepust",
+    "summary": "Temat zgłoszony przez 2 kanały między 09:58 a 11:24. Inne nagłówki: „Wpadł do rowu i uderzył w przepust. Kierowca nie żyje” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/warszawa/smiertelny-wypadek-pod-wolominem-kierowca-uderzyl-w-przepust/tcf4yjt",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnwarszawa/okolice/wolomin-postoliska-wypadek-na-lokalnej-drodze-kierowca-uderzyl-w-przepust-nie-zyje-st9405912",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ile-naprawde-zarabia-sie",
+    "dim": "S",
+    "sec": [],
+    "title": "Ile naprawdę zarabia się w Biedronce w 2026 r.? Konkretne kwoty od kasjera do kierownika",
+    "summary": "Temat zgłoszony przez 2 kanały między 06:00 a 10:42. Inne nagłówki: „Ile gotówki trzymać w domu? Eksperci wskazują konkretne kwoty” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://pieniadze.rp.pl/oszczednosci/art45683231-ile-gotowki-trzymac-w-domu-eksperci-wskazuja-konkretne-kwoty",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/praca/tyle-zarabiaja-w-2026-r-w-biedronce-oto-dane-dla-kasjera-magazyniera-i-kierownika/7xdeest",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wspolna-akcja-polskich-i",
+    "dim": "S",
+    "sec": [],
+    "title": "Wspólna akcja polskich i słowackich ratowników. Ruszyli na pomoc turystom",
+    "summary": "Temat zgłoszony przez 2 kanały między 09:36 a 10:17. Inne nagłówki: „Zgubili się na Babiej Górze. Na pomoc ruszyli ratownicy z dwóch krajów” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/polska/zgubili-sie-na-babiej-gorze-na-pomoc-ruszyli-ratownicy-z-dwoch-krajow-st9405923",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-wspolna-akcja-polskich-i-slowackich-ratownikow-ruszyli-na-po,nId,23592854",
+      "PL"
+     ]
+    ],
+    "date": "26.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "win": "24.12.2026 13:36 – 25.12.2026 13:36 CET",
   "stop": "25 grudnia 2026, 13:36 CET",
