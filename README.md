@@ -1,18 +1,14 @@
 # piwojold.github.io
 
-Witryna **Biały Wywiad // Akademia OSINT**. Cała witryna jest zaszyfrowana jednym hasłem:
-każda strona `.html` w repozytorium to bramka z zaszyfrowaną treścią (AES-256-GCM, klucz
-z hasła przez PBKDF2-SHA256, 600 000 iteracji). Hasło wpisane raz odblokowuje wszystkie
-strony w danej przeglądarce. Część materiałów ma dodatkowo własne, osobne hasła.
+Witryna **Biały Wywiad // Akademia OSINT**. Strony są jawne, wersje angielskie leżą w `en/`.
 
-**Niezaszyfrowana treść nigdy nie trafia do repozytorium** — z jednym wyjątkiem.
+Hasłem witryny są nadal zamknięte: `rozpoznanie-obszaru.html`, `platforma-osint.html`, `tgmon.html`,
+`trening-osint.html`, `trening-slp-2222.html` i `trening-slp-3333.html` (lista `ZAMKNIETE` w `tools/strona.mjs`;
+AES-256-GCM, klucz z hasła przez PBKDF2-SHA256, 600 000 iteracji). Część z nich ma też własne, osobne hasła.
 
-Jawne, bez hasła, są trzy pliki: `dobowy-brief.html` (Dobowy brief OSINT), jego dane
-`brief-data.js` i przekierowanie `brief.html`. Mają `noindex`, więc wyszukiwarki ich nie
-pokazują. Edytuje się je wprost w repozytorium, nie przez `zrodla/` — `odszyfruj`
-i `zaszyfruj` ich nie dotykają, a `sprawdz` ich nie zgłasza.
+Nowa strona jawna: dodaj plik `.html` i wpis w `materialy.js`.
 
-## Edycja stron
+## Edycja zamkniętych stron
 
 ```bash
 export BW_HASLO="hasło witryny"          # albo BW_KLUCZ="klucz base64"
@@ -22,8 +18,6 @@ node tools/strona.mjs zaszyfruj          # zrodla/ → repo (tylko zmienione pli
 node tools/strona.mjs sprawdz            # kontrola przed commitem
 ```
 
-Nowa strona: dodaj plik `.html` w `zrodla/`, wpis w `zrodla/materialy.js`, potem `zaszyfruj`.
-
 ## Automaty (GitHub Actions)
 
 Workflowy potrzebują sekretu repozytorium **`BW_KLUCZ`** (Settings → Secrets and variables
@@ -31,7 +25,7 @@ Workflowy potrzebują sekretu repozytorium **`BW_KLUCZ`** (Settings → Secrets 
 
 - `brief.yml` – codzienny brief: dodaje wydanie do jawnego `brief-data.js`. Gdy jest `BW_KLUCZ`,
   dokłada też wydania z archiwum `dobowy-brief-data.enc` (14.11–9.12.2026).
-- `ocoka-quality.yml` – testy OCOKA Planer na opublikowanej, zaszyfrowanej stronie.
-- `kontrola-szyfrowania.yml` – przy każdym pushu sprawdza, czy nic nie trafiło do repo jawnie.
+- `ocoka-quality.yml` – testy OCOKA Planer na opublikowanej stronie.
+- `kontrola-szyfrowania.yml` – przy każdym pushu sprawdza, czy zamknięte strony są zaszyfrowane.
 
 Brief redagowany ręcznie: `tools/BRIEF-INSTRUKCJA.md`.

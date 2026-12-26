@@ -1,10 +1,10 @@
 #!/usr/bin/env node
 // =====================================================================
-//  Szyfrowanie witryny piwojold.github.io jednym hasłem
+//  Szyfrowanie zamkniętych stron piwojold.github.io
 // ---------------------------------------------------------------------
-//  Każda strona .html w repozytorium jest zaszyfrowana (AES-256-GCM,
+//  Strony z listy ZAMKNIETE są zaszyfrowane (AES-256-GCM,
 //  klucz z hasła przez PBKDF2-SHA256, 600 000 iteracji, wspólna sól).
-//  Hasło wpisane raz odblokowuje całą witrynę w tej przeglądarce.
+//  Pozostałe strony są jawne. Hasło wpisane raz otwiera wszystkie zamknięte.
 //
 //  Niezaszyfrowane źródła trzymasz lokalnie w katalogu zrodla/
 //  (jest w .gitignore i NIGDY nie trafia do repozytorium).
@@ -21,8 +21,7 @@
 //    node tools/strona.mjs dane-zaszyfruj   – plik .js z danymi → *.enc, plik .js usuwany
 //    node tools/strona.mjs sprawdz          – kontrola: czy w repo nie ma niezaszyfrowanej strony
 //
-//  Wyjątek: dobowy-brief.html, brief.html i brief-data.js są jawne celowo
-//  (Dobowy brief OSINT jest dostępny bez hasła). Nie edytuj ich przez zrodla/.
+//  Żeby otworzyć stronę: zastąp ją wersją jawną i usuń z listy ZAMKNIETE.
 // =====================================================================
 import fs from "node:fs";
 import path from "node:path";
@@ -36,10 +35,9 @@ const ITER = 600000;
 const ZNACZNIK = "bw-brama-witryny";
 // Pliki z danymi ładowane przez <script src>: w repo leżą jako .enc,
 // a bramka wstawia je do strony po odszyfrowaniu.
-const DANE = ["dobowy-brief-data.js", "materialy.js"];
-// Strony i dane świadomie jawne: publiczna wersja briefu, dostępna bez hasła.
-// Nie są szyfrowane, nie trafiają do zrodla/ i nie są zgłaszane przez "sprawdz".
-const JAWNE = new Set(["dobowy-brief.html", "brief.html", "brief-data.js", "straznica.html", "straznica/demo/index.html", "en/straznica.html", "en/straznica/demo/index.html", "en/dobowy-brief.html"]);
+const DANE = ["dobowy-brief-data.js"];
+// Strony nadal zaszyfrowane hasłem witryny. Wszystkie pozostałe są jawne i edytuje się je wprost.
+const ZAMKNIETE = new Set(["rozpoznanie-obszaru.html", "platforma-osint.html", "tgmon.html", "trening-osint.html", "trening-slp-2222.html", "trening-slp-3333.html"]);
 const POMIN_KATALOGI = new Set([".git", "node_modules", "zrodla", "tests", "tools", ".github", "test-results", "playwright-report"]);
 
 function klucz() {
@@ -64,7 +62,7 @@ function strony(dir = ROOT, rel = "") {
   const out = [];
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.isDirectory()) { if (!POMIN_KATALOGI.has(e.name) && !rel.includes("/")) out.push(...strony(path.join(dir, e.name), path.join(rel, e.name))); }
-    else if (e.name.endsWith(".html") && !JAWNE.has(path.join(rel, e.name))) out.push(path.join(rel, e.name));
+    else if (e.name.endsWith(".html") && ZAMKNIETE.has(path.join(rel, e.name))) out.push(path.join(rel, e.name));
   }
   return out;
 }
@@ -101,7 +99,7 @@ button:disabled{opacity:.6;cursor:wait}
 <form id="f" autocomplete="on">
   <div class="brand">Biały Wywiad // Akademia OSINT</div>
   <h1>Dostęp chroniony</h1>
-  <p>Wpisz hasło, aby otworzyć witrynę. Hasło wystarczy wpisać raz – odblokowuje wszystkie strony.</p>
+  <p>Wpisz hasło, aby otworzyć witrynę. Hasło wystarczy wpisać raz – otwiera wszystkie zamknięte strony.</p>
   <label for="pw">Hasło</label>
   <input id="pw" type="password" autocomplete="current-password" required autofocus>
   <label class="rem"><input id="rem" type="checkbox"> Zapamiętaj na tym urządzeniu</label>
@@ -218,6 +216,6 @@ else if (cmd === "sprawdz") {
   const zle = strony().filter(rel => !fs.readFileSync(path.join(ROOT, rel), "utf8").includes(ZNACZNIK));
   const jawne = DANE.filter(d => fs.existsSync(path.join(ROOT, d)));
   if (zle.length || jawne.length) { console.error("NIEZASZYFROWANE:", [...zle, ...jawne].join(", ")); process.exit(1); }
-  console.log("OK: wszystkie strony i dane są zaszyfrowane.");
+  console.log("OK: wszystkie zamknięte strony są zaszyfrowane.");
 }
 else { console.log(fs.readFileSync(fileURLToPath(import.meta.url), "utf8").split("\n").slice(1, 23).map(l => l.replace(/^\/\/ ?/, "")).join("\n")); process.exit(cmd ? 1 : 0); }
