@@ -1,5 +1,850 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-27",
+  "win": "26.12.2026 13:03 – 27.12.2026 13:03 CET",
+  "stop": "27 grudnia 2026, 13:03 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 28, i zebrał 262 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 179 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: wojsko i bezpieczeństwo: 12, społeczeństwo: 6, gospodarka: 3, infrastruktura: 2, informacja i cyber: 1, polityka: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 1 kanałów: TVN24."
+  ],
+  "events": [
+   {
+    "id": "dron-naruszyl-polska-przestrzen",
+    "dim": "M",
+    "sec": [],
+    "title": "Dron naruszył polską przestrzeń powietrzną. Nowe informacje prokuratury po odnalezieniu obiektu",
+    "summary": "Temat zgłoszony przez 8 kanałów między 16:15 a 12:43. Inne nagłówki: „Upadek drona na Lubelszczyźnie. Nowe informacje od wojewody” (Interia Fakty); „\"Około 200 metrów od zabudowań\". Wojewoda lubelski o wtargnięciu drona” (Polsat News); „Upadek drona na Lubelszczyźnie. Prokuratura: mogło dojść do eksplozji” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 21 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-naruszenie-przestrzeni-powietrznej-polski-dowodztwo-operacyj,nId,23592973",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-26/naruszenie-polskiej-przestrzeni-powietrznej-trwaja-poszukiwania-drona/",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45684941-upadek-drona-na-lubelszczyznie-prokuratura-moglo-dojsc-do-eksplozji",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/rosyjski-dron-naruszyl-polska-przestrzen-powietrzna-kolo-hrubieszowa",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "lubelskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "lubelskie"
+    ],
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Interia Fakty, Polsat News, Rzeczpospolita, OKO.press."
+   },
+   {
+    "id": "wielki-pozar-hali-w",
+    "dim": "S",
+    "sec": [],
+    "title": "Wielki pożar hali w Bochni. Firma nie ma wątpliwości. \"Gigantyczne straty w infrastrukturze\"",
+    "summary": "Temat zgłoszony przez 5 kanałów między 14:56 a 12:33. Inne nagłówki: „Trzecia doba walki z pożarem w Bochni. \"Ujawniamy kolejne zarzewia ognia\"” (Interia Fakty); „Gigantyczne straty i walka o miejsca pracy. Trzeci dzień po pożarze w Bochni” (Bankier.pl); „Trzecia doba walki z pożarem w Bochni. Firma Contimax: gigantyczne straty” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/malopolskie/news-wielki-pozar-w-bochni-pobrali-probki-wody-nowe-informacje-dl,nId,23592959",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/gigantyczne-straty-i-walka-o-miejsca-pracy-trzeci-dzien-po-pozarze-w-bochni-9244105.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/wypadki/art45684831-trzecia-doba-walki-z-pozarem-w-bochni-firma-contimax-gigantyczne-straty",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/krakow/wielki-pozar-hali-w-bochni-contimax-gigantyczne-straty-w-infrastrukturze/hwlb1zw",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Interia Fakty, Bankier.pl, Rzeczpospolita, Onet Wiadomości."
+   },
+   {
+    "id": "karol-nawrocki-ma-zal",
+    "dim": "S",
+    "sec": [],
+    "title": "Karol Nawrocki ma żal do polityków. „Partnerzy międzynarodowi też zaniepokojeni”",
+    "summary": "Temat zgłoszony przez 5 kanałów między 14:10 a 11:24. Inne nagłówki: „Karol Nawrocki czy Donald Tusk? Polacy wskazali, kogo oceniają lepiej [SONDAŻ]” (Onet Wiadomości); „Karol Nawrocki czy Donald Tusk? Polacy wskazali, kogo lepiej oceniają” (Rzeczpospolita); „Nawrocki kontra Tusk. Kogo lepiej oceniają Polacy?” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/karol-nawrocki-czy-donald-tusk-polacy-wskazali-kogo-oceniaja-lepiej/c4j7xt9",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45318091-karol-nawrocki-ma-zal-do-politykow-partnerzy-miedzynarodowi-tez-zaniepokojeni",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-nawrocki-kontra-tusk-kogo-lepiej-oceniaja-polacy,nIdn,1031832",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-polacy-zapytani-o-dalsze-czlonkostwo-w-ue-potezna-roznica-w,nId,23592931",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, Rzeczpospolita, RMF24, Interia Fakty."
+   },
+   {
+    "id": "deweloper-nie-podniesie-ceny",
+    "dim": "E",
+    "sec": [],
+    "title": "Deweloper nie podniesie ceny. Jak nowe prawo będzie chronić kupujących mieszkania od 2027 r.",
+    "summary": "Temat zgłoszony przez 5 kanałów między 16:46 a 13:00. Inne nagłówki: „500 zł netto dziennie dla kierowcy. Polskie firmy transportowe czeka drogi 2027 rok” (WNP.pl); „2027 r. w liczbach: PKB, inflacja, stopy procentowe. Co czeka polską gospodarkę?” (Rzeczpospolita); „Polska Gigafabryka AI. Rok 2027 będzie rozstrzygający” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/logistyka/500-zl-netto-dziennie-dla-kierowcy-polskie-firmy-transportowe-czeka-drogi-2027-rok,1130203.html",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/gospodarka/art45674541-2027-r-w-liczbach-pkb-inflacja-stopy-procentowe-co-czeka-polska-gospodarke",
+      "PL"
+     ],
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/technologie/polska-gigafabryka-ai-rok-2027-bedzie-rozstrzygajacy",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-deweloper-nie-podniesie-ceny-jak-nowe-prawo-bedzie-chronic-k,nIdn,1031415",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: WNP.pl, Rzeczpospolita, CyberDefence24, RMF24."
+   },
+   {
+    "id": "rosja-zakloca-gps-trzeba",
+    "dim": "M",
+    "sec": [],
+    "title": "Rosja zakłóca GPS? Trzeba zaatakować jej bank. Ekspert o metodach odstraszania Kremla",
+    "summary": "Temat zgłoszony przez 5 kanałów między 16:45 a 11:30. Inne nagłówki: „Rosja celuje w infrastrukturę energetyczną. Ukraińcy zaatakowali lotniska wojskowe” (Rzeczpospolita); „Rosja celuje w logistykę i zaplecze medyczne armii. Dniepr sparaliżowany” (Bankier.pl); „Rosja przypuściła atak na Ukrainę, RCB wydało alerty. Jest nowy komunikat” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/rosja-zakloca-gps-trzeba-zaatakowac-jej-bank-ekspert-o-metodach-odstraszania-kremla",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45684701-rosja-celuje-w-infrastrukture-energetyczna-ukraincy-zaatakowali-lotniska-wojskowe",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/rosja-celuje-w-logistyke-i-zaplecze-medyczne-armii-dniepr-sparalizowany-9244082.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-rosja-przypuscila-atak-na-ukraine-rcb-wydalo-alerty-jest-now,nId,23592969",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: CyberDefence24, Rzeczpospolita, Bankier.pl, Interia Fakty."
+   },
+   {
+    "id": "rosjanie-po-raz-kolejny",
+    "dim": "M",
+    "sec": [],
+    "title": "„Rosjanie po raz kolejny prowokują”. Ił-20 przechwycony przez polskie myśliwce",
+    "summary": "Temat zgłoszony przez 5 kanałów między 14:00 a 15:58. Inne nagłówki: „Polskie myśliwce przechwyciły rosyjskiego prowokatora” (OKO.press); „Kolejne przechwycenie Iła-20. Polskie myśliwce w akcji” (Defence24); „\"Kolejna prowokacja\". Rosyjski samolot przechwycony nad Bałtykiem” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/polskie-mysliwce-przechwycily-rosyjskiego-prowokatora",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/kolejne-przechwycenie-ila-20-polskie-mysliwce-w-akcji",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-rosjanie-po-raz-kolejny-prowokuja-il-20-przechwycony-przez-p,nIdn,1031783",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-26/kolejna-prowokacja-rosyjski-samolot-przechwycony-nad-baltykiem/",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "alerty-imgw-dla-trzech",
+    "dim": "X",
+    "sec": [],
+    "title": "Alerty IMGW dla trzech regionów. Będzie niebezpiecznie na drogach i chodnikach",
+    "summary": "Temat zgłoszony przez 4 kanały między 13:30 a 12:49. Inne nagłówki: „IMGW ostrzega przed oblodzeniem. Alerty dla trzech województw” (RMF24); „Gęsta mgła na drogach. Wydano alerty dla czterech województw” (Polsat News); „IMGW ostrzega przed gęstą mgłą. Alerty dla czterech województw” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/pogoda/bedzie-slisko-na-poludniu-polski-ostrzezenia-imgw-dla-trzech-wojewodztw/tm104qr",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/pogoda/news-imgw-ostrzega-przed-oblodzeniem-alerty-dla-trzech-wojewodztw,nIdn,1031839",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-26/imgw-ostrzega-przed-gesta-mgla-trudne-warunki-podczas-swiatecznych-powrotow/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-imgw-ostrzega-przed-gesta-mgla-alerty-dla-czterech-wojewodzt,nId,23592907",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "drony-na-terytorium-moldawii",
+    "dim": "M",
+    "sec": [],
+    "title": "Drony na terytorium Mołdawii. Trzykrotne naruszenie przestrzeni powietrznej",
+    "summary": "Temat zgłoszony przez 4 kanały między 08:46 a 11:50. Inne nagłówki: „Trzy drony w ciągu kilku godzin naruszyły przestrzeń powietrzną Mołdawii” (RMF24); „Dron rozbił się w Mołdawii. Doszło też do innych naruszeń” (Rzeczpospolita); „Nieznane obiekty nad Mołdawią. Doszło do trzykrotnego naruszenia” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-trzy-drony-w-ciagu-kilku-godzin-naruszyly-przestrzen-powietr,nIdn,1031836",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-drony-na-terytorium-moldawii-trzykrotne-naruszenie-przestrze,nId,23593210",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45684771-dron-rozbil-sie-w-moldawii-doszlo-tez-do-innych-naruszen",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/najpierw-polska-teraz-moldawia-dwa-drony-naruszyly-przestrzen-powietrzna/52kcg94",
+      "PL"
+     ]
+    ],
+    "date": "27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "rozbil-wielka-kumulacje-w",
+    "dim": "M",
+    "sec": [],
+    "title": "Rozbił wielką kumulację w drugi dzień świąt. Jeden zakład przyniósł fortunę",
+    "summary": "Temat zgłoszony przez 4 kanały między 09:05 a 11:45. Inne nagłówki: „Pijani kierowcy w drugi dzień świąt. Policja podała dane” (RMF24); „Drugi dzień świąt w liczbach. Policja interweniowała ponad 13 tys. razy” (Onet Wiadomości); „169 kierowców na „podwójnym gazie”. Policyjny bilans drugiego dnia świąt” (InfoSecurity24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-rozbil-wielka-kumulacje-w-drugi-dzien-swiat-jeden-zaklad-prz,nId,23593216",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-pijani-kierowcy-w-drugi-dzien-swiat-policja-podala-dane,nIdn,1031833",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/drugi-dzien-swiat-na-drogach-nie-zabraklo-nietrzezwych-kierowcow/mreyrd6",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/policja/169-kierowcow-na-podwojnym-gazie-policyjny-bilans-drugiego-dnia-swiat",
+      "PL"
+     ]
+    ],
+    "date": "27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "trzeci-szef-sztabu-na",
+    "dim": "S",
+    "sec": [],
+    "title": "Trzeci szef sztabu na celowniku. Bilal Abu Issa zginął w izraelskim nalocie",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:27 a 12:27. Inne nagłówki: „Szef sztabu Hezbollahu zabity w Libanie” (OKO.press); „Hezbollah potwierdza. Szef sztabu zginął w izraelskim ataku” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/szef-sztabu-hezbollahu-zabity-w-libanie",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/trzeci-szef-sztabu-na-celowniku-bilal-abu-issa-zginal-w-izraelskim-nalocie-9244093.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-hezbollah-potwierdza-szef-sztabu-zginal-w-izraelskim-ataku,nIdn,1031813",
+      "PL"
+     ]
+    ],
+    "date": "27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "okrety-usa-u-wybrzezy",
+    "dim": "M",
+    "sec": [],
+    "title": "Okręty USA u wybrzeży Kuby. „Stanom Zjednoczonym nie wolno podjąć działań”",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:11 a 10:00. Inne nagłówki: „Amerykańskie okręty u wybrzeży Kuby. Wojsko tłumaczy to ćwiczeniami” (Defence24); „Amerykańskie okręty u wybrzeży Kuby. Kongresmen apeluje do Trumpa” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/amerykanskie-okrety-u-wybrzezy-kuby-wojsko-tlumaczy-to-cwiczeniami",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-amerykanskie-okrety-u-wybrzezy-kuby-kongresmen-apeluje-do-tr,nId,23593182",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-okrety-usa-u-wybrzezy-kuby-stanom-zjednoczonym-nie-wolno-pod,nIdn,1031812",
+      "PL"
+     ]
+    ],
+    "date": "27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "odpowiadal-za-rzez-warszawskiej",
+    "dim": "M",
+    "sec": [],
+    "title": "Odpowiadał za rzeź warszawskiej Pragi, został świętym. Polska Cerkiew reaguje na decyzję Rosji",
+    "summary": "Temat zgłoszony przez 3 kanały między 22:21 a 10:00. Inne nagłówki: „Nowy kierunek Ryanaira z Warszawy-Modlin. Odpowiedź na ofertę WizzAira” (Bankier.pl); „Święty Aleksander Suworow. Polska Cerkiew wyraziła ubolewanie, nie doda go do spisu” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/nowy-kierunek-ryanaira-z-warszawy-modlin-odpowiedz-na-oferte-wizzaira-9244080.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/rosja-oglosila-aleksandra-suworowa-swietym-metropolita-sawa-zabral-glos/pbjznh6",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-swiety-aleksander-suworow-polska-cerkiew-wyrazila-ubolewanie,nIdn,1031810",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.23,
+      21.01,
+      "Warszawa",
+      "l"
+     ]
+    ]
+   },
+   {
+    "id": "nie-zlecajcie-ai-pisania",
+    "dim": "I",
+    "sec": [],
+    "title": "\"Nie zlecajcie AI pisania e-maili\". Ekspert wskazuje, co tracimy przez sztuczną inteligencję",
+    "summary": "Temat zgłoszony przez 3 kanały między 13:55 a 09:02. Inne nagłówki: „Koniec „romansu miedzi ze sztuczną inteligencją”? Ceny surowca spadły do rocznego minimum” (Bankier.pl); „Ceny miedzi najniższe od roku. Wkrótce może zabraknąć surowca” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/technologie/co-ai-robi-z-naszym-mozgiem-jest-jak-fast-food-dla-ciala/bqre70g",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/koniec-romansu-miedzi-ze-sztuczna-inteligencja-ceny-surowca-spadly-do-rocznego-minimum-9244064.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/gospodarka/ceny-miedzi-najnizsze-od-roku-wkrotce-moze-zabraknac-surowca-7365791594629600a.html",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "to-najwiekszy-zwycieski-zryw",
+    "dim": "X",
+    "sec": [],
+    "title": "To największy zwycięski zryw na terenie zaborów. Obchody 108. rocznicy Powstania Wielkopolskiego",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:00 a 08:57. Inne nagłówki: „Będzie to największa elektrownia jądrowa na świecie. Powstaje energetyczny gigant” (WNP.pl); „Powstanie wielkopolskie: dlaczego to się udało?” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/poznan/news-to-najwiekszy-zwycieski-zryw-na-terenie-zaborow-obchody-108-,nIdn,1031822",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/bedzie-to-najwieksza-elektrownia-jadrowa-na-swiecie-powstaje-energetyczny-gigant,1129002.html",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/powstanie-wielkopolskie-dlaczego-to-sie-udalo",
+      "PL"
+     ]
+    ],
+    "date": "27.12",
+    "region": "wielkopolskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "wielkopolskie"
+    ]
+   },
+   {
+    "id": "bez-fabryki-w-bydgoszczy",
+    "dim": "M",
+    "sec": [],
+    "title": "Bez fabryki w Bydgoszczy Europie zostałoby trotylu na 10 dni. Generał ostrzega przed rosyjskim sabotażem",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:00 a 07:56. Inne nagłówki: „Bydgoski zakład na celowniku Rosji? Emerytowany generał ostrzega” (Interia Fakty); „Portugalski generał mówił o zakładzie w Polsce. \"W żywotnym interesie UE\"” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-bydgoski-zaklad-na-celowniku-rosji-emerytowany-general-ostrz,nId,23593176",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-26/portugalski-general-mowil-o-zakladzie-w-polsce-w-zywotnym-interesie-ue/",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/bez-fabryki-w-bydgoszczy-europie-zostaloby-trotylu-na-10-dni-general-ostrzega-przed-rosyjskim-sabotazem-9244066.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "kujawsko-pomorskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "kujawsko-pomorskie"
+    ],
+    "pts": [
+     [
+      53.12,
+      18,
+      "Bydgoszcz"
+     ]
+    ]
+   },
+   {
+    "id": "gdy-proboszcz-zasiadl-do",
+    "dim": "S",
+    "sec": [],
+    "title": "Gdy proboszcz zasiadł do wigilijnego stołu, wandale zniszczyli jego samochód",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:47 a 18:43. Inne nagłówki: „Samochody niemal doszczętnie zniszczone. Dramatyczny wypadek w Ręboszewie” (Interia Fakty); „Zdewastowali samochód proboszcza w Wigilię. Katedra opublikowała nagranie” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/pomorskie/news-samochody-niemal-doszczetnie-zniszczone-dramatyczny-wypadek,nId,23592956",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/szczecin/news-gdy-proboszcz-zasiadl-do-wigilijnego-stolu-wandale-zniszczyl,nIdn,1031797",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-26/zdewastowali-samochod-proboszcza-w-wigilie-katedra-opublikowala-nagranie/",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zagrozenie-atakiem-z-powietrza",
+    "dim": "S",
+    "sec": [],
+    "title": "\"Zagrożenie atakiem z powietrza\". Alert Rządowego Centrum Bezpieczeństwa",
+    "summary": "Temat zgłoszony przez 2 kanały między 19:34 a 21:20. Inne nagłówki: „Alert dla Lubelszczyzny i Podkarpacia. „Zagrożenie atakiem z powietrza”” (RMF24); „Alert RCB na Lubelszczyźnie odwołany” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/lublin/news-alert-rcb-na-lubelszczyznie-odwolany,nIdn,1031803",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-26/zagrozenie-atakiem-z-powietrza-alert-rzadowego-centrum-bezpieczenstwa/",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "lubelskie, podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "lubelskie",
+     "podkarpackie"
+    ]
+   },
+   {
+    "id": "kolejka-na-kotelnicy-znowu",
+    "dim": "E",
+    "sec": [],
+    "title": "Kolejka na Kotelnicy znowu działa. W Boże Narodzenie ewakuowano narciarzy",
+    "summary": "Temat zgłoszony przez 2 kanały między 18:31 a 12:13. Inne nagłówki: „Giełda Coinbase zhakowana. Kryptowaluty skradziono w Boże Narodzenie” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/gielda-coinbase-zhakowana-skradziono-kryptowaluty-w-boze-narodzenie",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/zakopane/news-kolejka-na-kotelnicy-znowu-dziala-w-boze-narodzenie-ewakuowa,nIdn,1031799",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "potezne-uderzenie-rosji-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Potężne uderzenie Rosji na Ukrainę. Są ofiary śmiertelne i uszkodzenia w wielu regionach",
+    "summary": "Temat zgłoszony przez 2 kanały między 16:35 a 12:01. Inne nagłówki: „Alarm wywiadu Ukrainy. Rosja szykuje potężne uderzenie tuż przed Nowym Rokiem” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/potezne-uderzenie-rosji-na-ukraine-sa-ofiary-i-uszkodzenia-w-wielu-regionach/rjl4dh7",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/alarm-wywiadu-ukrainy-rosja-szykuje-potezne-uderzenie-tuz-przed-nowym-rokiem-9244059.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "siedem-waznych-zmian-dla",
+    "dim": "E",
+    "sec": [],
+    "title": "Siedem ważnych zmian dla przedsiębiorców od 2027. Podatki, ZUS, składki i nie tylko",
+    "summary": "Temat zgłoszony przez 2 kanały między 10:55 a 11:14. Inne nagłówki: „Zmiany w składkach w 2027 r. Część Polaków zarobi mniej” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Money.pl",
+      "https://www.money.pl/podatki/zmiany-w-skladkach-w-2027-r-czesc-polakow-zarobi-mniej-7365763821128160a.html",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/prawo/podatki-skladki-i-l4-po-nowemu-co-czeka-przedsiebiorcow-od-2027-r/mzchyyx",
+      "PL"
+     ]
+    ],
+    "date": "27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "jedna-sprawa-mnie-niepokoi",
+    "dim": "M",
+    "sec": [],
+    "title": "\"Jedna sprawa mnie niepokoi\". Leszek Miller o amerykańskiej bazie w Polsce",
+    "summary": "Temat zgłoszony przez 2 kanały między 20:00 a 10:30. Inne nagłówki: „366 Abramsów w linii. Co dalej z amerykańskimi czołgami w Polsce?” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-27/jedna-sprawa-mnie-niepokoi-leszek-miller-o-amerykanskiej-bazie-w-polsce/",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/366-abramsow-w-linii-co-dalej-z-amerykanskimi-czolgami-w-polsce",
+      "PL"
+     ]
+    ],
+    "date": "26.12–27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zaginela-w-drodze-do",
+    "dim": "M",
+    "sec": [],
+    "title": "Zaginęła w drodze do domu w 1970 roku. Po 56 latach zatrzymano podejrzanego 75-latka",
+    "summary": "Temat zgłoszony przez 2 kanały między 08:49 a 10:17. Inne nagłówki: „Ciało rowerzysty znalezione przy drodze w Wielkopolsce. Policja zatrzymała 4 osoby” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/poznan/news-cialo-rowerzysty-znalezione-przy-drodze-w-wielkopolsce-polic,nIdn,1031826",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/przestepczosc/art45684691-zaginela-w-drodze-do-domu-w-1970-roku-po-56-latach-zatrzymano-podejrzanego-75-latka",
+      "PL"
+     ]
+    ],
+    "date": "27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "serbowie-wybieraja-nowego-prezydenta",
+    "dim": "P",
+    "sec": [],
+    "title": "Serbowie wybierają nowego prezydenta. Przełomowe głosowanie po fali protestów",
+    "summary": "Temat zgłoszony przez 2 kanały między 07:53 a 09:41. Inne nagłówki: „Serbowie ruszyli do urn. Trzy nazwiska w walce o urząd prezydenta” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-serbowie-ruszyli-do-urn-trzy-nazwiska-w-walce-o-urzad-prezyd,nId,23593197",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-serbowie-wybieraja-nowego-prezydenta-przelomowe-glosowanie-p,nIdn,1031818",
+      "PL"
+     ]
+    ],
+    "date": "27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "brutalne-starcia-z-policja",
+    "dim": "M",
+    "sec": [],
+    "title": "Brutalne starcia z policją w Tel Awiwie. Dziesiątki rannych, w tym kilkunastu funkcjonariuszy",
+    "summary": "Temat zgłoszony przez 2 kanały między 00:17 a 07:25. Inne nagłówki: „Wrze w Izraelu, doszło do kolejnych starć z policją. Dziesiątki rannych” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-brutalne-starcia-z-policja-w-tel-awiwie-dziesiatki-rannych-w,nIdn,1031817",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-wrze-w-izraelu-doszlo-do-kolejnych-starc-z-policja-dziesiatk,nId,23593177",
+      "PL"
+     ]
+    ],
+    "date": "27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "makabryczna-zbrodnia-na-florydzie",
+    "dim": "S",
+    "sec": [],
+    "title": "Makabryczna zbrodnia na Florydzie. Znaleziono ciała kobiety i trójki małych dzieci",
+    "summary": "Temat zgłoszony przez 2 kanały między 06:43 a 06:51. Inne nagłówki: „Ciała kobiety i trójki dzieci w mieszkaniu. Makabryczna zbrodnia na Florydzie” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/przerazajaca-zbrodnia-na-florydzie-mezczyzna-zabil-kobiete-i-troje-dzieci/bj4zlc1",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-ciala-kobiety-i-trojki-dzieci-w-mieszkaniu-makabryczna-zbrod,nIdn,1031814",
+      "PL"
+     ]
+    ],
+    "date": "27.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-26",
   "win": "25.12.2026 12:55 – 26.12.2026 12:55 CET",
   "stop": "26 grudnia 2026, 12:55 CET",
