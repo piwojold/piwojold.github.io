@@ -1,5 +1,897 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-29",
+  "win": "28.12.2026 14:56 – 29.12.2026 14:56 CET",
+  "stop": "29 grudnia 2026, 14:56 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 28, i zebrał 413 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 261 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: społeczeństwo: 7, wojsko i bezpieczeństwo: 6, gospodarka: 5, polityka: 3, informacja i cyber: 3, infrastruktura: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 1 kanałów: TVN24."
+  ],
+  "events": [
+   {
+    "id": "rzad-ma-zdecydowac-o",
+    "dim": "E",
+    "sec": [],
+    "title": "Rząd ma zdecydować o dodatkowych 24 mld zł na inwestycje kolejowe [HIRSCH O GOSPODARCE]",
+    "summary": "Temat zgłoszony przez 7 kanałów między 08:29 a 14:23. Inne nagłówki: „Oto nowe ceny paliw. Za ile zatankujemy w środę?” (RMF24); „Ceny paliw na 30 grudnia. Jest nowa decyzja Ministerstwa Energii” (Business Insider Polska); „Są nowe ceny maksymalne. W środę nic się nie zmieni” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 9 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-rzad-zdecydowal-w-sprawie-programu-cpn,nIdn,1032045",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/paliwa-z-nizszym-podatkiem-na-dluzej-minister-oglasza-zmiany-w-cpn/czmzfml",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://energia.rp.pl/paliwa/art45694241-sa-nowe-ceny-maksymalne-w-srode-nic-sie-nie-zmieni",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/co-dalej-z-programem-cpn-rzad-podjal-decyzje-w-sprawie-cen-paliw-na-stacjach/10rsl0k",
+      "PL"
+     ]
+    ],
+    "date": "29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: RMF24, Business Insider Polska, Rzeczpospolita, Onet Wiadomości."
+   },
+   {
+    "id": "donald-tusk-zaprzecza-twierdzeniom",
+    "dim": "M",
+    "sec": [],
+    "title": "Donald Tusk zaprzecza twierdzeniom Władimira Putina. \"Wyślę dowody na Kreml\"",
+    "summary": "Temat zgłoszony przez 6 kanałów między 17:01 a 14:41. Inne nagłówki: „\"Jesteśmy w 100 proc. gotowi\". Premier o amerykańskiej bazie w Polsce” (Interia Fakty); „Tusk: amerykańska baza w Polsce mogłaby powstać już jutro” (Defence24); „Stała baza wojsk USA w Polsce? Premier Tusk ujawnia stan przygotowań kraju” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 19 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-tusk-upomina-fico-poszlo-o-spotkanie-w-moskwie-z-pewnoscia,nId,23593688",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wiadomosci/rozmowa-stubb-putin-po-incydencie-z-pociskiem-ch-101-moskwa-mowi-o-awarii",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/putin-zadzwonil-do-prezydenta-finlandii-po-zestrzeleniu-pocisku-ch-101-9244279.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/donald-tusk-zaprzecza-twierdzeniom-wladimira-putina-wysle-dowody-na-kreml/28nw1z2",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Interia Fakty, Defence24, Bankier.pl, Onet Wiadomości."
+   },
+   {
+    "id": "rece-mi-sie-trzesly",
+    "dim": "S",
+    "sec": [],
+    "title": "„Ręce mi się trzęsły, gdy piłam kawę u Małyszów”. Maja Szopa ujawnia kulisy filmu „Adam”!",
+    "summary": "Temat zgłoszony przez 6 kanałów między 15:56 a 14:06. Inne nagłówki: „Trump: Tajwan jest cześcią Chin, czy tego chcemy czy nie. Tajwan protestuje” (OKO.press); „Trump dał pretekst Chinom? Skutki ataku USA na Kubę mogą sięgać Tajwanu” (Bankier.pl); „Trump ujawnia zdjęcia po ataku na Kubę. Eksperci mają poważne wątpliwości” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 10 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/trump-tajwan-chiny-tajwan-protestuje",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/trump-dal-pretekst-chinom-skutki-ataku-usa-na-kube-moga-siegac-tajwanu-9244377.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/kultura/news-rece-mi-sie-trzesly-gdy-pilam-kawe-u-malyszow-maja-szopa-uja,nIdn,1031431",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-trump-stawia-ultimatum-kubie-jeszcze-nie-skonczylismy,nId,23593644",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: OKO.press, Bankier.pl, RMF24, Interia Fakty."
+   },
+   {
+    "id": "umyl-samochod-mowil-ze",
+    "dim": "P",
+    "sec": [],
+    "title": "Umył samochód, mówił, że znalazł ciało. 45-latek usłyszał zarzuty po śmierci seniora",
+    "summary": "Temat zgłoszony przez 6 kanałów między 15:00 a 13:37. Inne nagłówki: „Są zarzuty dla mężczyzny, który oblał farbą Brauna w Poznaniu” (OKO.press); „Oblał Grzegorza Brauna zieloną substancją. Sprawca usłyszał zarzuty” (Polsat News); „Są zarzuty za oblanie Brauna zieloną farbą. Kamilowi S. grozi nawet 5 lat więzienia” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 8 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/sa-zarzuty-dla-mezczyzny-ktory-oblal-brauna-w-poznaniu",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-28/oblal-grzegorza-brauna-farba-wczesniej-rzucil-ciastem-w-prezydenta-miasta/",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/olsztyn/news-umyl-samochod-mowil-ze-znalazl-cialo-45-latek-uslyszal-zarzu,nIdn,1032085",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/oblal-grzegorza-brauna-farba-kamil-s-uslyszal-zarzuty/ydy7375",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "wielkopolskie, lubuskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "wielkopolskie",
+     "lubuskie"
+    ],
+    "pts": [
+     [
+      52.41,
+      16.93,
+      "Poznań"
+     ],
+     [
+      51.94,
+      15.51,
+      "Zielon"
+     ]
+    ],
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: OKO.press, Polsat News, RMF24, Onet Wiadomości."
+   },
+   {
+    "id": "ponad-100-osob-w",
+    "dim": "S",
+    "sec": [],
+    "title": "Ponad 100 osób w ciężarówce, dziesiątki ofiar. Tragiczny wypadek w Nigerii",
+    "summary": "Temat zgłoszony przez 5 kanałów między 08:29 a 14:15. Inne nagłówki: „Krwawy atak na port w Jemenie. Huti oskarżają Arabię Saudyjską” (Rzeczpospolita); „Krwawy atak na kościół w Mozambiku. Dziesiątki ofiar śmiertelnych” (RMF24); „Dziesiątki kont obstawiło atak USA na Kubę. \"To musi zostać zbadane\"” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 8 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45694231-krwawy-atak-na-port-w-jemenie-huti-oskarzaja-arabie-saudyjska",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/warszawa/news-ciezarowka-zderzyla-sie-z-szynobusem-powazny-wypadek-na-mazo,nIdn,1032057",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/zaklady-na-atak-usa-na-kube-polymarket-w-centrum-kontrowersji/9z50z8m",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-rosyjskie-miasto-zamarza-sytuacja-nadzwyczajna-sa-pierwsze-o,nId,23593804",
+      "PL"
+     ]
+    ],
+    "date": "29.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, RMF24, Business Insider Polska, Interia Fakty."
+   },
+   {
+    "id": "posel-konfederacji-zmienil-zdanie",
+    "dim": "P",
+    "sec": [],
+    "title": "Poseł Konfederacji zmienił zdanie o koalicji z Tuskiem. \"Moja wypowiedź była niefortunna\"",
+    "summary": "Temat zgłoszony przez 4 kanały między 07:10 a 14:25. Inne nagłówki: „Zamieszanie po słowach posła Konfederacji. Bronią go partyjni koledzy” (Onet Wiadomości); „Konfederacja razem z KO? Bosak o słowach Rzymkowskiego: Trochę się zagubił politycznie” (Bankier.pl); „Tomasz Rzymkowski z Konfederacji o koalicji z Tuskiem. Słowa wywołały burzę” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/posel-konfederacji-tlumaczy-slowa-o-koalicji-z-tuskiem-nie-chcemy/8lwnpjn",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/konfederacja-razem-z-ko-bosak-o-slowach-rzymkowskiego-troche-sie-zagubil-politycznie-9244409.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45694311-tomasz-rzymkowski-z-konfederacji-o-koalicji-z-tuskiem-slowa-wywolaly-burze",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-29/tomasz-rzymkowski-w-graffiti-ogladaj-od-740/",
+      "PL"
+     ]
+    ],
+    "date": "29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "imperio-asi-sa-31",
+    "dim": "E",
+    "sec": [],
+    "title": "IMPERIO ASI SA (31/2026) Decyzja Zarządu o zamiarze zakończenia działalności Spółki jako alternatywnej spółki inwestycyjnej oraz o zamiarze przedłożenia tej spr",
+    "summary": "Temat zgłoszony przez 4 kanały między 18:47 a 10:16. Inne nagłówki: „Zmiana w zarządzie energetycznego giganta. Odchodzi wiceprezes spółki” (Business Insider Polska); „Zmiana w zarządzie Taurona. Zrezygnował wiceprezes” (Energetyka24); „PRIME ASI SA (41/2026) Informacje o walnym zgromadzeniu - żądanie zwołania WZ” (PAP Biznes). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/zmiana-w-zarzadzie-tauronu-wiceprezes-zrezygnowal-bez-podania-przyczyn/58pflgp",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/gospodarka/spolki/zmiana-w-zarzadzie-taurona-zrezygnowal-wiceprezes",
+      "PL"
+     ],
+     [
+      "PAP Biznes",
+      "https://biznes.pap.pl/wiadomosci/gry-i-technologie/prime-asi-sa-412026-informacje-o-walnym-zgromadzeniu-zadanie-zwolania",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/zmiana-w-zarzadzie-taurona-wiceprezes-zrezygnowal,1133839.html",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "atak-trumpa-na-kube",
+    "dim": "S",
+    "sec": [],
+    "title": "Atak Trumpa na Kubę dzieli nawet Republikanów, a Demokraci chcą powstrzymać kolejne naloty",
+    "summary": "Temat zgłoszony przez 4 kanały między 18:21 a 14:29. Inne nagłówki: „Atak USA na Kubę. Córka Fidela Castro wskazuje na potencjalny błąd ludzi Trumpa” (Onet Wiadomości); „Córka Fidela Castro po ataku na Kubę: To ostatnia enklawa zimnej wojny” (Bankier.pl); „Polska do wojny wkracza ostatnia [OPINIA]” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/atak-usa-na-kube-corka-fidela-castro-wskazuje-na-potencjalny-blad-ludzi-trumpa/vxe9v53",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/corka-fidela-castro-po-ataku-na-kube-to-ostatnia-enklawa-zimnej-wojny-9244407.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/polska-do-wojny-wkracza-ostatnia-opinia",
+      "PL"
+     ],
+     [
+      "Business Insider Polityka",
+      "https://businessinsider.com.pl/polityka/demokraci-kontra-donald-trump-spor-o-wojne-z-kuba-nabiera-tempa/jxf4yk9",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zbigniew-kapinski-zabiera-glos",
+    "dim": "P",
+    "sec": [],
+    "title": "Zbigniew Kapiński zabiera głos w sprawie sporu o Sąd Najwyższy. Mówi o dwóch scenariuszach",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:17 a 14:47. Inne nagłówki: „Premier zabrał głos w sprawie ataku USA. \"Nie jest naszą rolą oceniać\"” (Onet Wiadomości); „Prezydent Kuby zabrał głos po ataku. Wskazał, do czego dążą USA” (Interia Fakty); „Czy teraz Marco Rubio zostanie prezydentem Kuby? W dzieciństwie marzył o obaleniu Castro” (Business Insider Polityka). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polityka",
+      "https://businessinsider.com.pl/polityka/marco-rubio-i-amerykanski-atak-na-kube-czy-spelni-dzieciece-marzenie/rmlzvpp",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/premier-zabral-glos-w-sprawie-ataku-usa-nie-jest-nasza-rola-oceniac/qt9dmed",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-prezydent-kuby-zabral-glos-po-ataku-wskazal-do-czego-daza-us,nId,23593718",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "swiat-reaguje-na-uderzenie",
+    "dim": "S",
+    "sec": [],
+    "title": "Świat reaguje na uderzenie USA w Kubę. Pilne posiedzenie ONZ i bunt w Kongresie",
+    "summary": "Temat zgłoszony przez 3 kanały między 22:37 a 11:17. Inne nagłówki: „Najpierw Rosja, potem Chiny. Okręty pojawiły się w pobliżu japońskich wysp” (Interia Fakty); „Chiny i Rosja potępiają Trumpa. Pilne posiedzenie ONZ” (OKO.press); „Rosja i Chiny jednym głosem przeciwko USA. Będzie nadzwyczajne posiedzenie” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-rosja-i-chiny-jednym-glosem-przeciwko-usa-bedzie-nadzwyczajn,nId,23593736",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/chiny-i-rosja-potepiaja-trumpa-pilne-posiedzenie-onz",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/swiat-reaguje-na-uderzenie-usa-w-kube-pilne-posiedzenie-onz-i-bunt-w-kongresie",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "po-cyberataku-urzad-miasta",
+    "dim": "I",
+    "sec": [],
+    "title": "Po cyberataku Urząd Miasta Krakowa ostrzega przed fałszywymi SMS-ami",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:37 a 14:53. Inne nagłówki: „Kraków przywraca kolejne usługi po cyberataku” (CyberDefence24); „Cyberatak na Urząd Miasta w Krakowie. „Do dziś nie działa nic”” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krakow-przywraca-kolejne-uslugi-po-cyberataku",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/krakow/news-po-cyberataku-urzad-miasta-krakowa-ostrzega-przed-falszywymi,nIdn,1032093",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/cyberatak-na-urzad-miasta-w-krakowie-do-dzis-nie-dziala-nic",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "małopolskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ]
+    ]
+   },
+   {
+    "id": "zwarcie-przyczyna-pozaru-w",
+    "dim": "M",
+    "sec": [],
+    "title": "Zwarcie przyczyną pożaru w Bochni? Biegli wstępnie wykluczyli podpalenie",
+    "summary": "Temat zgłoszony przez 3 kanały między 13:33 a 14:37. Inne nagłówki: „Biegli o przyczynach pożaru w Bochni. Nowe informacje prokuratury” (Polsat News); „Pożar w zakładzie Contimax w Bochni. Śledczy ujawnili przyczyny” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-29/biegli-o-potencjalnych-przyczynach-pozaru-w-bochni-nowe-informacje-prokuratury/",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/zwarcie-przyczyna-pozaru-w-bochni-biegli-wstepnie-wykluczyli-podpalenie-9244415.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/krakow/news-pozar-w-zakladzie-contimax-w-bochni-sledczy-ujawnili-przyczy,nIdn,1032114",
+      "PL"
+     ]
+    ],
+    "date": "29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ukrainski-minister-punktuje-moskwe",
+    "dim": "M",
+    "sec": [],
+    "title": "Ukraiński minister punktuje Moskwę. \"Rosja powinna wrócić do granic z 1997 r.\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 12:47 a 13:57. Inne nagłówki: „Rosja powtarza żądanie ws. Polski. Powrót do 1997 roku” (WNP.pl); „Szef MSZ Ukrainy: Rosja powinna powrócić do granic z 1997 roku” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/rosja-powtarza-zadanie-ws-polski-powrot-do-1997-roku,1134035.html",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/ukrainski-minister-punktuje-moskwe-rosja-powinna-wrocic-do-granic-z-1997-r/e7khwhj",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/szef-msz-ukrainy-rosja-powinna-powrocic-do-granic-z-1997-roku",
+      "PL"
+     ]
+    ],
+    "date": "29.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "dostal-16-tys-zl",
+    "dim": "S",
+    "sec": [],
+    "title": "Dostał 16 tys. zł, choć nie pojawiał się w pracy. Dawid K. znalazł zatrudnienie w kolejnym szpitalu",
+    "summary": "Temat zgłoszony przez 3 kanały między 10:38 a 13:36. Inne nagłówki: „Dawid K. nie pojawił się w tym szpitalu ani razu. Lekarz i tak dostał ponad 15 tys. zł” (RMF24); „Ponad 100 dni przed terminem. Kierowcy dostali pod choinkę nową obwodnicę” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/slaskie/news-dawid-k-nie-pojawil-sie-w-tym-szpitalu-ani-razu-lekarz-i-tak,nIdn,1032118",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/dostal-16-tys-zl-choc-nie-pojawial-sie-w-pracy-dawid-k-znalazl-zatrudnienie-w-kolejnym-szpitalu-9244398.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/budownictwo/obwodnica-ukonczona-ponad-100-dni-przed-terminem-przy-budowie-odkryto-zabytki-sprzed-tysiecy-lat,1133958.html",
+      "PL"
+     ]
+    ],
+    "date": "29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "najwieksza-premiera-w-historii",
+    "dim": "I",
+    "sec": [],
+    "title": "Największa premiera w historii HBO. Nowy „Harry Potter” rozbił bank",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:25 a 13:13. Inne nagłówki: „Korea Północna bije rekord. Hakerzy ukradli niemal 7 mld dolarów” (CyberDefence24); „Harry Potter bije rekordy. Nowy serial przyciągnął miliony” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/korea-polnocna-bije-rekord-hakerzy-ukradli-niemal-7-mld-dolarow",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/kultura/news-harry-potter-bije-rekordy-nowy-serial-przyciagnal-miliony,nIdn,1032076",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/najwieksza-premiera-w-historii-hbo-nowy-harry-potter-rozbil-bank-9244332.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "29.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "obrazila-i-wyrwala-wlosy",
+    "dim": "M",
+    "sec": [],
+    "title": "Obraziła i wyrwała włosy nastolatce z Ukrainy. Sąd wydał wyrok w sprawie 41-latki",
+    "summary": "Temat zgłoszony przez 3 kanały między 11:55 a 13:09. Inne nagłówki: „Zaatakowała dziewczynkę z Ukrainy. Sąd w Siedlcach wydał wyrok” (Polsat News); „Wyzywała 13-latkę z Ukrainy i wyrwała jej garść włosów. Jest wyrok” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/warszawa/sad-skazal-41-letnia-kobiete-za-napasc-na-13-letnia-ukrainke/yfy12f7",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-29/zaatakowala-dziewczynke-z-ukrainy-sad-w-siedlcach-wydal-wyrok/",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/warszawa/news-wyzywala-13-latke-z-ukrainy-i-wyrwala-jej-garsc-wlosow-jest-,nIdn,1032091",
+      "PL"
+     ]
+    ],
+    "date": "29.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.17,
+      22.29,
+      "Siedlc"
+     ]
+    ]
+   },
+   {
+    "id": "kluczowy-dla-wschodniej-flanki",
+    "dim": "M",
+    "sec": [],
+    "title": "Kluczowy dla wschodniej flanki NATO projekt zagrożony. Rail Baltica ma prowadzić z Estonii do Polski",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:54 a 13:08. Inne nagłówki: „Chiny przejmują polski rynek. Kolejna branża zagrożona” (WNP.pl); „„Pierwsze uderzenia będą wymierzone w Polskę i Rumunię”. Rosja zagroziła NATO” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/politico/rail-baltica-zagrozona-linia-kolejowa-z-estonii-do-polski-moze-nie-powstac/trlxpx6",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/chiny-przejmuja-polski-rynek-kolejna-branza-zagrozona,1133705.html",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-pierwsze-uderzenia-beda-wymierzone-w-polske-i-rumunie-rosja-,nIdn,1031996",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "pozostalo-kilkadziesiat-godzin-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Pozostało kilkadziesiąt godzin na zmianę. Potem Polacy mogą stracić pieniądze lub firmę",
+    "summary": "Temat zgłoszony przez 3 kanały między 15:16 a 12:48. Inne nagłówki: „Kilkadziesiąt godzin na opuszczenie Kuby? Wojsko USA gotowe do ewakuacji dyplomatów” (Defence24); „Zdecydowany ruch Kuby po atakach USA. \"Zrywamy relacje dyplomatyczne\"” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/kilkadziesiat-godzin-na-opuszczenie-kuby-wojsko-usa-gotowe-do-ewakuacji-dyplomatow",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/pozostalo-kilkadziesiat-godzin-na-zmiane-potem-polacy-moga-stracic-pieniadze-lub-firme,1133989.html",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-zdecydowany-ruch-kuby-po-atakach-usa-zrywamy-relacje-dyploma,nId,23593659",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "incydent-w-swiatecznym-tramwaju",
+    "dim": "I",
+    "sec": [],
+    "title": "Incydent w świątecznym tramwaju w Gdańsku. Z głośników popłynęła pieśń Wehrmachtu",
+    "summary": "Temat zgłoszony przez 3 kanały między 23:05 a 12:40. Inne nagłówki: „Skandal w Gdańsku. Zamiast świątecznych piosenek marsz Wehrmachtu” (Interia Fakty); „Bulwersujący incydent w Gdańsku. Z głośników tramwaju leciała pieśń Wehrmachtu” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/pomorskie/news-skandal-w-tramwaju-w-gdansku-zamiast-swiatecznych-piosenek-m,nId,23593979",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/trojmiasto/news-incydent-w-swiatecznym-tramwaju-w-gdansku-z-glosnikow-poplyn,nIdn,1032041",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-28/bulwersujacy-incydent-w-gdansku-z-glosnikow-tramwaju-leciala-piesn-wehrmachtu/",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "pomorskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "pomorskie"
+    ],
+    "pts": [
+     [
+      54.35,
+      18.65,
+      "Gdańsk"
+     ]
+    ]
+   },
+   {
+    "id": "najdluzszy-w-polsce-tunel",
+    "dim": "X",
+    "sec": [],
+    "title": "Najdłuższy w Polsce tunel kolejowy coraz bliżej. Gigantyczna maszyna z USA wkrótce zacznie pracę",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:01 a 07:09. Inne nagłówki: „Elektroniczne karty DiLO coraz bliżej. Ustalenia RMF FM” (RMF24 Polska); „Kolejne państwo kupuje chiński myśliwiec. J-10 coraz bliżej hitu eksportowego” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-elektroniczne-karty-dilo-coraz-blizej-ustalenia-rmf-fm,nIdn,1032042",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/budownictwo/rosnie-zaplecze-pod-najdluzszy-w-polsce-tunel-kolejowy-przydaje-sie-prefabrykacja,1133786.html",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/kolejne-panstwo-kupuje-chinski-mysliwiec-j-10-coraz-blizej-hitu-eksportowego",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "atak-na-kube-oczami",
+    "dim": "S",
+    "sec": [],
+    "title": "Atak na Kubę oczami Jarosława Kaczyńskiego. „Likwidacja reżimu jest uzasadniona”",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:39 a 20:52. Inne nagłówki: „Kaczyński: obalenie kubańskiego reżimu jest uzasadnione” (Defence24); „Kaczyński broni decyzji Trumpa. \"Likwidacja reżimu jest uzasadniona\"” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/wiadomosci/kaczynski-obalenie-kubanskiego-rezimu-jest-uzasadnione",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polityka/news-atak-na-kube-oczami-jaroslawa-kaczynskiego-likwidacja-rezimu,nIdn,1032007",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-28/kaczynski-broni-decyzji-trumpa-likwidacja-rezimu-jest-uzasadniona/",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "gpw-w-sprawie-dopuszczenia",
+    "dim": "E",
+    "sec": [],
+    "title": "GPW: w sprawie dopuszczenia do obrotu giełdowego na Głównym Rynku GPW certyfikatów inwestycyjnych serii 70 emitowanych przez FUNDUSZ DŁUGU KORPORACYJNEGO RENTIE",
+    "summary": "Temat zgłoszony przez 2 kanały między 18:45 a 13:50. Inne nagłówki: „ASW wydała komunikat ws. słów generała. \"Wyłącznie we własnym imieniu\"” (Polsat News); „GPW: komunikat - P4” (PAP Biznes); „GPW: komunikat - MIRBUD” (PAP Biznes). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 13 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-29/asw-wydala-komunikat-ws-slow-generala-wylacznie-we-wlasnym-imieniu/",
+      "PL"
+     ],
+     [
+      "PAP Biznes",
+      "https://biznes.pap.pl/wiadomosci/firmy/gpw-komunikat-segmentacja-nc",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.17,
+      22.29,
+      "Siedlc"
+     ]
+    ]
+   },
+   {
+    "id": "ile-kosztuje-frank-szwajcarski",
+    "dim": "E",
+    "sec": [],
+    "title": "Ile kosztuje frank szwajcarski? Kurs franka do złotego PLN/CHF 29.12.2026",
+    "summary": "Temat zgłoszony przez 2 kanały między 07:03 a 10:16. Inne nagłówki: „Kurs euro stabilny, a dolar mocny. Złoty drugą najsłabszą walutą EM” (Bankier.pl); „Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 29.12.2026” (Money.pl); „Ile kosztuje euro? Kurs euro do złotego PLN/EUR 29.12.2026” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/kurs-euro-stabilny-a-dolar-mocny-zloty-druga-najslabsza-waluta-em-9244344.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/pieniadze/ile-kosztuje-funt-kurs-funta-do-zlotego-pln-gbp-29-12-2026-7366755229497824a.html",
+      "PL"
+     ]
+    ],
+    "date": "29.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "setki-kilometrow-nowych-drog",
+    "dim": "E",
+    "sec": [],
+    "title": "Setki kilometrów nowych dróg za miliardy złotych. Drogowcy przedstawili plany na rok 2027",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:35 a 15:15. Inne nagłówki: „Plany finansowe Polaków na 2027 r. Z tego większość chce zrezygnować” (Business Insider Polska); „Zmiany w składkach. Część Polaków w 2027 r. otrzyma niższe pensje” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/zmiany-w-skladkach-czesc-polakow-w-2027-r-otrzyma-nizsze-pensje,1133775.html",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/finanse/zamiast-zarabiac-wiecej-probujemy-wydawac-mniej-plany-finansowe-polakow/81emkwh",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "koniec-klitek-udajacych-mieszkania",
+    "dim": "S",
+    "sec": [],
+    "title": "Koniec klitek udających mieszkania i sporów o naprawę balkonu. Rządowe „tak” dla nowych przepisów",
+    "summary": "Temat zgłoszony przez 2 kanały między 19:00 a 14:47. Inne nagłówki: „Sondaż: Niemcy przewidują koniec rządów Friedricha Merza” (Rzeczpospolita); „Koniec ataku na Ukrainę. RCB uspokaja mieszkańców Lubelszczyzny” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/nieruchomosci/art45694431-koniec-klitek-udajacych-mieszkania-i-sporow-o-naprawe-balkonu-rzadowe-tak-dla-nowych-przepisow",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/lublin/news-koniec-ataku-na-ukraine-rcb-uspokaja-mieszkancow-lubelszczyz,nIdn,1032009",
+      "PL"
+     ]
+    ],
+    "date": "28.12–29.12",
+    "region": "lubelskie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "lubelskie"
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-28",
   "win": "27.12.2026 15:49 – 28.12.2026 15:49 CET",
   "stop": "28 grudnia 2026, 15:49 CET",
