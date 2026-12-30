@@ -53,6 +53,15 @@ const MATERIALY = [
     tagi: ["mapa 3D", "drony", "monitoring", "granica"]
   },
   {
+    tytul: "Regał OSINT",
+    rodzaj: "Narzędzie",
+    plik: "regal-osint.html",
+    skrot: "466 narzędzi, pivoty po wskaźniku",
+    polecany: true,
+    opis: "Katalog 466 narzędzi OSINT na 18 półkach, od polskich rejestrów po analizę malware. Wklej domenę, IP, NIP lub współrzędne, a dostaniesz gotowe odnośniki do sprawdzenia. Ulubione, notatki i własne wpisy zostają w przeglądarce.",
+    tagi: ["katalog", "466 narzędzi", "pivoty", "polskie rejestry"]
+  },
+  {
     tytul: "Rozpoznanie Obszaru",
     rodzaj: "Narzędzie",
     plik: "rozpoznanie-obszaru.html",

@@ -44,6 +44,15 @@ const MATERIALY = [
     tagi: ["3D map", "drones", "monitoring", "border"]
   },
   {
+    tytul: "OSINT Shelf",
+    rodzaj: "Tool",
+    plik: "regal-osint.html",
+    skrot: "466 tools, pivots from an indicator",
+    polecany: true,
+    opis: "A directory of 466 OSINT tools on 18 shelves, from Polish registries to malware analysis. Paste a domain, IP address or coordinates and get ready-made links to check it. Favourites, notes and your own entries stay in the browser.",
+    tagi: ["directory", "466 tools", "pivots", "Polish registries"]
+  },
+  {
     tytul: "Area Reconnaissance",
     rodzaj: "Tool",
     plik: "../rozpoznanie-obszaru.html", pl: true,
