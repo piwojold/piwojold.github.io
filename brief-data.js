@@ -1,5 +1,889 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-30",
+  "win": "29.12.2026 14:08 – 30.12.2026 14:08 CET",
+  "stop": "30 grudnia 2026, 14:08 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 27, i zebrał 393 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 274 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: wojsko i bezpieczeństwo: 9, gospodarka: 6, polityka: 4, społeczeństwo: 3, informacja i cyber: 2, infrastruktura: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 2 kanałów: Polsat News, TVN24."
+  ],
+  "events": [
+   {
+    "id": "zaskakujaca-szczerosc-trumpa-w",
+    "dim": "P",
+    "sec": [],
+    "title": "Zaskakująca szczerość Trumpa w sprawie Tajwanu. Oto co miałby zrobić w razie ataku Chin",
+    "summary": "Temat zgłoszony przez 7 kanałów między 14:36 a 13:21. Inne nagłówki: „Bogusław Chrabota: Atak na Kubę może być gwoździem do politycznej trumny Trumpa” (Rzeczpospolita); „Niepewność po ataku na Kubę. Administracja Trumpa unika odpowiedzi” (Rzeczpospolita); „Grafika AI z ataku na Kubę. Polskie media nie wyciągnęły wniosków” (Demagog). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 10 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45698941-niepewnosc-po-ataku-na-kube-administracja-trumpa-unika-odpowiedzi",
+      "PL"
+     ],
+     [
+      "Demagog",
+      "https://demagog.org.pl/fake_news/grafika-ai-z-ataku-na-kube-polskie-media-nie-wyciagnely-wnioskow/",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/polityka/donald-trump-o-wsparciu-dla-tajwanu-jestesmy-daleko/tx0vwz5",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/spotkanie-u-trumpa-przywodcy-regiony-podpisali-deklaracje-po-ataku-na-kube",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, Demagog, Business Insider Polska, Defence24."
+   },
+   {
+    "id": "putin-nie-chce-polski",
+    "dim": "M",
+    "sec": [],
+    "title": "Putin nie chce Polski przy stole rozmów o Ukrainie. „FT” ujawnia jego stanowisko",
+    "summary": "Temat zgłoszony przez 7 kanałów między 19:06 a 13:19. Inne nagłówki: „Putin nie chce Polski przy stole negocjacyjnym. Spór dzieli Europę i NATO” (Business Insider Polska); „Rosja nie chce Polski i Włoch przy stole negocjacyjnym. Sprzeciw Putina” (RMF24); „Putin blokuje udział Polski w rozmowach. Tusk ostrzega liderów NATO” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 8 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/polityka/putin-nie-chce-polski-przy-stole-negocjacyjnym-spor-dzieli-europe-i-nato/c40leb1",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-putin-nie-przeprosil-byly-szef-wywiadu-rzuca-nowe-swiatlo-na,nIdn,1032211",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/putin-blokuje-udzial-polski-w-rozmowach-tusk-ostrzega-liderow-nato-9244587.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45699411-putin-nie-chce-polski-przy-stole-rozmow-o-ukrainie-ft-ujawnia-jego-stanowisko",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Business Insider Polska, RMF24, Bankier.pl, Rzeczpospolita."
+   },
+   {
+    "id": "prokuratura-zdecydowala-w-sprawie",
+    "dim": "P",
+    "sec": [],
+    "title": "Prokuratura zdecydowała w sprawie śledztwa dotyczącego Daniela Obajtka. Chodzi o mieszkanie",
+    "summary": "Temat zgłoszony przez 5 kanałów między 09:24 a 13:21. Inne nagłówki: „Prokuratura umorzyła śledztwo w sprawie mieszkania Daniela Obajtka” (Rzeczpospolita); „Śledztwo ws. mieszkania Daniela Obajtka umorzone. Nie wykazano powiązań” (RMF24); „Brak dowodów na łapówkarstwo. Prokuratura kończy sprawę zakupu lokalu Obajtka” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 9 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/wraca-sprawa-mieszkania-daniela-obajtka-nowa-decyzja-prokuratury/sl8r6nb",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/prawo-karne/art45699751-prokuratura-umorzyla-sledztwo-w-sprawie-mieszkania-daniela-obajtka",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-sad-oddalil-apelacje-bartoszewskiego-pozegna-sie-z-praca,nIdn,1032218",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/apelacja-bartoszewskiego-odrzucona-wiceszef-msz-musi-zwrocic-ponad-13-mln-zl-9244532.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, Rzeczpospolita, RMF24, Bankier.pl."
+   },
+   {
+    "id": "berkowicz-opuscil-konfederacje-i",
+    "dim": "P",
+    "sec": [],
+    "title": "Berkowicz „opuścił Konfederację” i dołączył do Korwin-Mikkego. „Wraca do rodziny”",
+    "summary": "Temat zgłoszony przez 5 kanałów między 10:41 a 12:53. Inne nagłówki: „Kulisy zmiany partyjnych barw przez Konrada Berkowicza. \"Taki to może być układ\"” (Onet Wiadomości); „Konrad Berkowicz w partii Korwina-Mikkego. „Powrót do domu”” (OKO.press); „Zmiany w Konfederacji. Konrad Berkowicz opuszcza Mentzena” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/kulisy-zmiany-partyjnych-barw-przez-konrada-berkowicza-taki-to-moze-byc-uklad/87stcqj",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/konrad-berkowicz-w-partii-korwina-mikkego-powrot-do-domu",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-berkowicz-opuscil-konfederacje-i-dolaczyl-do-korwin-mikkego-,nIdn,1032255",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/zmiany-w-konfederacji-konrad-berkowicz-opuszcza-mentzena-9244555.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, OKO.press, RMF24, Bankier.pl."
+   },
+   {
+    "id": "niezidentyfikowani-atakujacy-wykradli-ko",
+    "dim": "I",
+    "sec": [],
+    "title": "Niezidentyfikowani atakujący wykradli kod modeli AI od Google (Gemini 4 Hydrogen oraz Gemini 4 Carbon).",
+    "summary": "Temat zgłoszony przez 5 kanałów między 19:43 a 10:37. Inne nagłówki: „Kradzież kodu modeli Gemini. Atakujący włamali się do chmury Google'a” (CyberDefence24); „Włamanie do Google’a. Wykradziono kody najnowszych modeli AI” (RMF24); „Haker włamał się do systemów Google. Wykradł kod modeli sztucznej inteligencji Gemini” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/kradziez-kodu-modeli-gemini-atakujacy-wlamali-sie-do-chmury-googlea",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-wlamanie-do-googlea-wykradziono-kody-najnowszych-modeli-ai,nIdn,1032213",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/technologie/nowe-technologie/cyberatak-na-google-hakerzy-ukradli-wazny-kod/34ks783",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/tech/zuchwaly-cyberatak-na-google-skradziono-kody-do-modeli-ai,1134186.html",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: CyberDefence24, RMF24, Business Insider Polska, WNP.pl."
+   },
+   {
+    "id": "ile-kosztuje-frank-szwajcarski",
+    "dim": "E",
+    "sec": [],
+    "title": "Ile kosztuje frank szwajcarski? Kurs franka do złotego PLN/CHF 30.12.2026",
+    "summary": "Temat zgłoszony przez 4 kanały między 06:12 a 10:20. Inne nagłówki: „Mocny dolar dociska złotego. Fed licytuje wyżej niż NBP” (Bankier.pl); „Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 30.12.2026” (Money.pl); „Ile kosztuje euro? Kurs euro do złotego PLN/EUR 30.12.2026” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/mocny-dolar-dociska-zlotego-fed-licytuje-wyzej-niz-nbp-9244540.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-30-12-2026-7367109092051360a.html",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gielda/kursy-walut/kurs-dolara-dzisiaj-po-ile-jest-dolar-amerykanski-30-grudnia-2026-r/mfsk2cv",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/ekonomia/news-sklepy-otwarte-w-sylwestra-2026-gdzie-zrobic-zakupy-31-grudn,nIdn,1032047",
+      "PL"
+     ]
+    ],
+    "date": "30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": true,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "w-sylwestra-diesel-po",
+    "dim": "E",
+    "sec": [],
+    "title": "W sylwestra diesel po 6,82 zł, a już dzień później skok cen? Koniec ulgi w akcyzie",
+    "summary": "Temat zgłoszony przez 4 kanały między 14:23 a 13:49. Inne nagłówki: „Jutro diesel jeszcze taniej, od stycznia skok cen. Ile zapłacimy na stacjach?” (Bankier.pl); „Maksymalne ceny paliw w środę. Ile zapłacimy na stacjach?” (Energetyka24); „Koniec niepewności dla kierowców. Nowe ceny na stacjach od stycznia” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Energetyka24",
+      "https://energetyka24.com/surowce/ropa/maksymalne-ceny-paliw-w-srode-ile-zaplacimy-na-stacjach",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/jutro-diesel-jeszcze-taniej-od-stycznia-skok-cen-ile-zaplacimy-na-stacjach-9244617.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/jest-decyzja-w-sprawie-pakietu-cpn-sa-zaskakujace-zmiany,1134046.html",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/ekonomia/news-oto-nowe-ceny-paliw-za-ile-zatankujemy-w-srode,nIdn,1032125",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "czesi-i-niemcy-apeluja",
+    "dim": "P",
+    "sec": [],
+    "title": "Czesi i Niemcy apelują o przedłużenie naszej \"ekspresówki\". Polski rząd nie widzi w tym sensu",
+    "summary": "Temat zgłoszony przez 4 kanały między 16:32 a 13:38. Inne nagłówki: „Ministerstwo Finansów wyemitowało obligacje dla CPK” (RMF24); „MF wyemitował obligacje za 100 mln zł przeznaczone dla Agencji Rozwoju Przemysłu” (PAP Biznes); „MF wyemitował obligacje za 7,4 mld zł przeznaczone dla Centralnego Portu Komunikacyjnego” (PAP Biznes). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/ekonomia/news-ministerstwo-finansow-wyemitowalo-obligacje-dla-cpk,nIdn,1032266",
+      "PL"
+     ],
+     [
+      "PAP Biznes",
+      "https://biznes.pap.pl/wiadomosci/gospodarka/mf-wyemitowal-obligacje-za-74-mld-zl-przeznaczone-dla-centralnego-portu",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/rzad-przedluza-pakiet-cpn-ministerstwo-finansow-ujawnia-koszt-dla-budzetu-9244576.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/budownictwo/czesi-i-niemcy-apeluja-o-przedluzenie-naszej-ekspresowki-polski-rzad-nie-widzi-w-tym-sensu,1133673.html",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "podkarpackie"
+    ],
+    "pts": [
+     [
+      49.78,
+      22.77,
+      "Przemyśl"
+     ]
+    ]
+   },
+   {
+    "id": "ukraincy-dotarli-do-granicy",
+    "dim": "M",
+    "sec": [],
+    "title": "Ukraińcy dotarli do granicy z Rosją, odbili trzy wsie. Ujawnili, kto brał udział w szturmie",
+    "summary": "Temat zgłoszony przez 4 kanały między 18:01 a 13:02. Inne nagłówki: „Ofensywa zagranicznych ochotników. Przedarli się do granicy z Rosją” (Interia Fakty); „Ukraińcy dotarli do granicy z Rosją. Wojsko informuje o odbiciu kolejnych terenów” (Bankier.pl); „Rosja testuje lekki samolot bojowy. Sprzeda go za granicę, bo z NATO nie miałby szans” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-ofensywa-zagranicznych-ochotnikow-przedarli-sie-do-granicy-z,nId,23594465",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45699581-ukraincy-dotarli-do-granicy-z-rosja-odbili-trzy-wsie-ujawnili-kto-bral-udzial-w-szturmie",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/ukraincy-dotarli-do-granicy-z-rosja-wojsko-informuje-o-odbiciu-kolejnych-terenow-9244593.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/rosja-testuje-lekki-samolot-bojowy-sprzeda-go-za-granice-bo-z-nato-nie-mialby-szans",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "audyty-ostrzegaly-przed-cyberatakiem",
+    "dim": "I",
+    "sec": [],
+    "title": "Audyty ostrzegały przed cyberatakiem na Kraków. Zalecenia ignorowano od lat",
+    "summary": "Temat zgłoszony przez 4 kanały między 14:53 a 12:13. Inne nagłówki: „Atak hakerski na krakowski ratusz. Łukasz Gibała przekazał nowe informacje” (Onet Wiadomości); „Kraków podnosi się po cyberataku. Gibała o zaniedbaniach poprzedników” (RMF24); „Kraków przywraca kolejne usługi po cyberataku” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/krakow/atak-hakerski-sparalizowal-krakow-prezydent-lukasz-gibala-zabral-glos/36gr0fy",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/krakow/news-krakow-podnosi-sie-po-cyberataku-gibala-o-zaniedbaniach-popr,nIdn,1032230",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/audyty-ostrzegaly-przed-cyberatakiem-na-krakow-zalecenia-ignorowano-od-lat-9244547.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/cyberataki/krakow-przywraca-kolejne-uslugi-po-cyberataku",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "małopolskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ]
+    ]
+   },
+   {
+    "id": "putin-wysle-tysiace-zolnierzy",
+    "dim": "M",
+    "sec": [],
+    "title": "Putin wyśle tysiące żołnierzy do Królewca? Generał NATO mówi, jaki jest cel",
+    "summary": "Temat zgłoszony przez 4 kanały między 17:03 a 11:31. Inne nagłówki: „Tysiące żołnierzy ma trafić do Królewca. Generał NATO ocenia plany Moskwy” (Defence24); „Nawet 10 tys. rosyjskich żołnierzy w Królewcu. Kreml zwiększy kontyngent” (Interia Fakty); „Tusk do Putina: Dron był rosyjski, wyślemy dowody na Kreml” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/tysiace-zolnierzy-ma-trafic-do-krolewca-general-nato-ocenia-plany-moskwy",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-nawet-10-tys-rosyjskich-zolnierzy-w-krolewcu-kreml-zwiekszy,nId,23594390",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-putin-wysle-tysiace-zolnierzy-do-krolewca-general-nato-mowi-,nIdn,1032225",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/tusk-do-putina-dron-byl-rosyjski-wyslemy-dowody-na-kreml",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "byly-prezydent-ostrowca-swietokrzyskiego",
+    "dim": "E",
+    "sec": [],
+    "title": "Były prezydent Ostrowca Świętokrzyskiego oskarżony. Korupcja i ukryte złote monety",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:11 a 13:46. Inne nagłówki: „Zataił majątek wart ponad milion złotych? Były prezydent z aktem oskarżenia” (Bankier.pl); „Afera wokół przedszkoli w Krakowie. Była wiceprezydent miasta z aktem oskarżenia” (RMF24 Polska); „Były minister nie oskarżył Zełenskiego o defraudację. To podrobiony materiał” (Demagog). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/krakow/news-afera-wokol-przedszkoli-w-krakowie-byla-wiceprezydent-miasta,nIdn,1032151",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/zatail-majatek-wart-ponad-milion-zlotych-byly-prezydent-z-aktem-oskarzenia-9244573.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Demagog",
+      "https://demagog.org.pl/fake_news/byly-minister-nie-oskarzyl-zelenskiego-o-defraudacje-to-podrobiony-material/",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "małopolskie, świętokrzyskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "małopolskie",
+     "świętokrzyskie"
+    ],
+    "pts": [
+     [
+      50.06,
+      19.94,
+      "Kraków"
+     ]
+    ]
+   },
+   {
+    "id": "finlandia-szykuje-odpowiedz-na",
+    "dim": "M",
+    "sec": [],
+    "title": "Finlandia szykuje odpowiedź na zagrożenie z Rosji. Stawia na holenderską technologię",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:45 a 13:22. Inne nagłówki: „NATO przygotowuje się na zagrożenie ze strony Rosji w kosmosie” (Rzeczpospolita); „Wschodnia flanka NATO ma poważny problem? Strategiczna inwestycja zagrożona” (Defence24); „Za 35 proc. strat Rosji odpowiadają drony. „Putin chce miliona żołnierzy w 2027”” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://radar.rp.pl/przemysl-kosmiczny/art45699921-nato-przygotowuje-sie-na-zagrozenie-ze-strony-rosji-w-kosmosie",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/bezpieczenstwo/finlandia-szykuje-odpowiedz-na-zagrozenie-z-rosji-stawia-na-holenderska-technologie,1134175.html",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/za-35-proc-strat-rosji-odpowiadaja-drony-putin-chce-miliona-zolnierzy-w-2027",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "cala-europa-kupuje-samoloty",
+    "dim": "M",
+    "sec": [],
+    "title": "Cała Europa kupuje samoloty do zadań specjalnych. A Polska? [KOMENTARZ]",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:56 a 14:12. Inne nagłówki: „Putin wraca do żądań sprzed lat. Polska na celowniku” (WNP.pl); „Polska kupuje ciche radary. Będą strzec wschodniej granicy” (RMF24 Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/putin-wraca-do-zadan-sprzed-lat-polska-na-celowniku,1134035.html",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/technologie/cala-europa-kupuje-samoloty-do-zadan-specjalnych-a-polska-komentarz",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/fakty/polska/news-polska-kupuje-ciche-radary-beda-strzec-wschodniej-granicy,nIdn,1032128",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "cpn-zostaje-ale-ceny",
+    "dim": "E",
+    "sec": [],
+    "title": "CPN zostaje, ale ceny paliw będą trochę wyżej, a nie niżej [HIRSCH O GOSPODARCE]",
+    "summary": "Temat zgłoszony przez 3 kanały między 08:58 a 13:44. Inne nagłówki: „Ceny paliw w sylwestra. Oto najnowsze maksymalne stawki” (RMF24); „Ceny paliw na 31 grudnia. Minister ustalił limity dla stacji” (Business Insider Polska). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/ekonomia/news-ceny-paliw-w-sylwestra-oto-najnowsze-maksymalne-stawki,nIdn,1032268",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/minister-energii-oglasza-limity-cen-paliw-wiadomo-ile-zaplacimy-w-sylwestra/ctv6bhm",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/cpn-zostaje-ale-ceny-paliw-beda-troche-wyzej-a-nie-nizej-hirsch-o-gospodarce,1134270.html",
+      "PL"
+     ]
+    ],
+    "date": "30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "rosja-atakuje-zachod-ukrainy",
+    "dim": "M",
+    "sec": [],
+    "title": "Rosja atakuje zachód Ukrainy. Alerty RCB, nowy komunikat wojska",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:54 a 13:37. Inne nagłówki: „Rosja atakowała Ukrainę. RCB wydało nowy alert” (Onet Wiadomości); „Rosja zaatakowała zachodnią Ukrainę. Alert RCB” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/rosja-atakuje-ukraine-nowy-alert-rcb/1fbtx3k",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/news-rosja-zaatakowala-zachodnia-ukraine-alert-rcb,nIdn,1032221",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-rosja-atakuje-zachod-ukrainy-alerty-rcb-nowy-komunikat-wojsk,nId,23594370",
+      "PL"
+     ]
+    ],
+    "date": "30.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "dymisja-wiceszefa-msz-teofila",
+    "dim": "E",
+    "sec": [],
+    "title": "Dymisja wiceszefa MSZ Teofila Bartoszewskiego. Sąd orzekł, że przywłaszczył miliony złotych",
+    "summary": "Temat zgłoszony przez 3 kanały między 11:44 a 12:50. Inne nagłówki: „Dymisja po wyroku sądu. Taki majątek ma Władysław T. Bartoszewski” (Business Insider Polska); „Zapadła decyzja. Dymisja w rządzie po wyroku sądu” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/dymisja-wiceszefa-msz-teofila-bartoszewskiego-sad-orzekl-ze-przywlaszczyl-miliony-zlotych",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/wladyslaw-bartoszewski-odchodzi-z-rzadu-co-ma-w-majatku/64tr51p",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/zapadla-decyzja-dymisja-w-rzadzie-po-wyroku-sadu/l446xxl",
+      "PL"
+     ]
+    ],
+    "date": "30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "setki-tysiecy-osob-bez",
+    "dim": "M",
+    "sec": [],
+    "title": "Setki tysięcy osób bez prądu, górnicy uwięzieni w kopalni. To skutki rosyjskiego ataku na Ukrainę",
+    "summary": "Temat zgłoszony przez 3 kanały między 15:39 a 11:44. Inne nagłówki: „Ukraińskie elektrownie atomowe odczuły skutki ataku. Zmniejszają produkcję prądu” (Rzeczpospolita); „Kuba bez ropy i prądu, a USA mówią o zagrożeniu dla LNG. Kulisy ataku” (Energetyka24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://energia.rp.pl/energetyka/art45699261-ukrainskie-elektrownie-atomowe-odczuly-skutki-ataku-zmniejszaja-produkcje-pradu",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/setki-tysiecy-osob-bez-pradu-gornicy-uwiezieni-w-kopalni-to-skutki-rosyjskiego-ataku-na-ukraine",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/polityka/wydarzenia/kuba-bez-ropy-i-pradu-a-usa-mowia-o-zagrozeniu-dla-lng-kulisy-ataku",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wiecej-patroli-na-drogach",
+    "dim": "M",
+    "sec": [],
+    "title": "Więcej patroli na drogach. Policja zapowiada kontrole trzeźwości",
+    "summary": "Temat zgłoszony przez 3 kanały między 07:00 a 08:38. Inne nagłówki: „Będzie więcej patroli na drogach. Rusza wielka akcja policji” (RMF24); „Putin rusza po uran. Rosja szykuje wielką operację surowcową” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/policja/wiecej-patroli-na-drogach-policja-zapowiada-kontrole-trzezwosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-bedzie-wiecej-patroli-na-drogach-rusza-wielka-akcja-policji,nIdn,1032209",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/putin-rusza-po-uran-rosja-szykuje-wielka-operacje,1132067.html",
+      "PL"
+     ]
+    ],
+    "date": "30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "padl-strzal-nie-zyje",
+    "dim": "S",
+    "sec": [],
+    "title": "Padł strzał, nie żyje mężczyzna, kobieta jest ranna. Dramat koło Sztabina",
+    "summary": "Temat zgłoszony przez 2 kanały między 20:53 a 13:56. Inne nagłówki: „Tragedia w Brazylii. Diogenes, bramkarz Santosu, nie żyje” (RMF24); „Tragedia w brazylijskim kurorcie. Bramkarz Santosu nie żyje” (RMF24); „W aucie padły strzały, rodzinna tragedia na Podlasiu. Nie żyje mężczyzna” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/bialystok/news-padl-strzal-nie-zyje-mezczyzna-kobieta-jest-ranna-dramat-kol,nIdn,1032181",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/podlaskie/news-w-aucie-padly-strzaly-rodzinna-tragedia-na-podlasiu-nie-zyje,nId,23594225",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "podlaskie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "podlaskie"
+    ]
+   },
+   {
+    "id": "setki-kilometrow-nowych-drog",
+    "dim": "E",
+    "sec": [],
+    "title": "Setki kilometrów nowych dróg za miliardy złotych. Drogowcy przedstawili plany na rok 2027",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:15 a 14:17. Inne nagłówki: „Tu w Polsce przybędzie dróg szybkiego ruchu w roku 2027. Drogowcy ujawnili plany” (WNP.pl); „Plany drogowców na 2027. Powrót do Warszawy i Białegostoku. Pasy w środku kraju” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/budownictwo/drogowcy-przedstawili-plany-na-rok-2027-na-rynek-moga-trafic-przetargi-dotyczace-ponad-500-km-drog,1134014.html",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/transport/art45699541-plany-drogowcow-na-2027-powrot-do-warszawy-i-bialegostoku-pasy-w-srodku-kraju",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": true,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.23,
+      21.01,
+      "Warszawa",
+      "l"
+     ]
+    ]
+   },
+   {
+    "id": "niemcy-patrza-na-polske",
+    "dim": "X",
+    "sec": [],
+    "title": "Niemcy patrzą na Polskę i nie mogą uwierzyć. Największy cud drogowy w Europie",
+    "summary": "Temat zgłoszony przez 2 kanały między 16:31 a 13:51. Inne nagłówki: „Pierwszy taki ruch Putina. Generał alarmuje i wskazuje na Polskę” (WNP.pl); „Niemcy ostrzegają przed sylwestrem. Wskazują na Polskę i Czechy” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/budownictwo/niemcy-patrza-na-polske-i-nie-moga-uwierzyc-najwiekszy-cud-drogowy-w-europie,1134080.html",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-niemcy-ostrzegaja-przed-sylwestrem-wskazuja-na-polske-i-czec,nId,23594177",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polska-karze-za-obrone",
+    "dim": "M",
+    "sec": [],
+    "title": "Polska karze za obronę przed dronami, a Rosja szykuje w Królewcu siły do wojny w szarej strefie",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:00 a 11:24. Inne nagłówki: „Powielają mit o Rosji i nie wiedzą nic o sąsiadach. Groźna luka w wiedzy Niemców” (Bankier.pl); „Wielomilionowy kontrakt na radary. Sąsiad Rosji wzmacnia obronę przed dronami” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/powielaja-mit-o-rosji-i-nie-wiedza-nic-o-sasiadach-grozna-luka-w-wiedzy-niemcow-9244551.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/polska-karze-za-obrone-przed-dronami-a-rosja-szykuje-w-krolewcu-sily-do-wojny-w-szarej-strefie",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "po-polsce-czas-na",
+    "dim": "S",
+    "sec": [],
+    "title": "Po Polsce czas na Grecję? Saab zabiega o kolejnego nabywcę A26",
+    "summary": "Temat zgłoszony przez 2 kanały między 16:03 a 15:04. Inne nagłówki: „Czarny pellet z USA już w Polsce. Zapowiadają kolejną dostawę” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/czarny-pellet-z-usa-juz-w-polsce-zapowiadaja-kolejna-dostawe,1134394.html",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/przemysl/po-polsce-czas-na-grecje-saab-zabiega-o-kolejnego-nabywce-a26",
+      "PL"
+     ]
+    ],
+    "date": "29.12–30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polacy-wystawili-ocene-rzadowi",
+    "dim": "S",
+    "sec": [],
+    "title": "Polacy wystawili ocenę rządowi Tuska. Niepokojący sygnał na koniec roku",
+    "summary": "Temat zgłoszony przez 2 kanały między 11:12 a 14:45. Inne nagłówki: „Żółta kartka dla Tuska w sondażu. Surowa ocena na koniec roku” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/polityka-i-sondaze/polacy-wystawili-ocene-rzadowi-tuska-niepokojacy-sygnal-na-koniec-roku,1134374.html",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-zolta-kartka-dla-tuska-w-sondazu-surowa-ocena-na-koniec-roku,nId,23594380",
+      "PL"
+     ]
+    ],
+    "date": "30.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-29",
   "win": "28.12.2026 14:56 – 29.12.2026 14:56 CET",
   "stop": "29 grudnia 2026, 14:56 CET",
