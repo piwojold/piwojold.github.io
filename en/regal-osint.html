@@ -54,7 +54,7 @@ h1{font-size:clamp(52px,8.6vw,116px);line-height:.88;font-weight:800;font-stretc
 .lights span::after{content:"";position:absolute;left:-130px;top:17px;width:410px;height:330px;background:radial-gradient(50% 100% at 50% 0,#ffe2a066,#ffd98a22 45%,#0000 72%);mix-blend-mode:screen}
 .shelf{display:flex;background:repeating-linear-gradient(90deg,#0003 0 1px,#0000 1px 64px),linear-gradient(#120c07,#33210f 60%,#4a3018);box-shadow:inset 0 16px 20px -8px #000d,inset 12px 0 16px -10px #000,inset -12px 0 16px -10px #000;padding:16px 10px 0}
 .bay{display:flex;padding:0 7px;cursor:pointer}
-.books{display:flex;align-items:flex-end;height:118px;flex:1}
+.books{display:flex;align-items:flex-end;height:110px;flex:1}
 .books i{position:relative;flex:var(--w) 1 0;max-width:calc(var(--w)*2.4px);height:var(--h);border-radius:3px 3px 0 0;overflow:hidden;font-style:normal;background:linear-gradient(90deg,#0008,#fff0 18%,#fff4 34%,#fff0 58%,#0008),var(--p),var(--c);box-shadow:0 -1px 0 #fff3 inset;transition:transform .25s,filter .25s}
 .books .p0{--p:linear-gradient(#0000 9%,#e9cf8f 9% 10.5%,#0000 10.5% 13%,#e9cf8f 13% 14%,#0000 14% 84%,#e9cf8f 84% 85.5%,#0000 85.5%)}
 .books .p1{--p:linear-gradient(#0000 14%,#1a120acc 14% 58%,#0000 58%)}
@@ -124,9 +124,9 @@ h2{font-size:clamp(30px,4vw,42px);font-stretch:68%;line-height:1;font-weight:780
 </style>
 <main class="w">
 <div class="bar">
+<select id="freg" aria-label="Region"><option value="">Any region</option></select>
 <select id="ftype" aria-label="Type"><option value="">Any type</option></select>
 <select id="fprice" aria-label="Price"><option value="">Any price</option></select>
-<label class="chk"><input type="checkbox" id="fpl">Polish</label>
 <label class="chk"><input type="checkbox" id="flog">No account</label>
 <label class="chk"><input type="checkbox" id="ffav">Favourites</label>
 <div class="r"><button class="b main" id="add">Add a tool</button><button class="b" id="data">Back up data</button></div>
@@ -634,13 +634,185 @@ OSINT Curious|https://osintcurio.us/|nauka|www|f|||Finished project whose archiv
 First Draft|https://firstdraftnews.org/|nauka|www|f|||Archive of guides on disinformation.|dezinformacja poradnik
 DFIR Training|https://www.dfir.training/|nauka|dane|f|||Tools and material on digital forensics.|śledcza forensics
 ShadowDragon guides|https://shadowdragon.io/resources/|nauka|www|f|||Articles on online investigation methods.|poradnik metodyka
+EGR company register|https://egr.gov.by/egrn/|by|www|f|||Official register of Belarusian companies and entrepreneurs. Often needs a Belarusian IP.|firma rejestr białoruś егр
+Kartoteka.by|https://kartoteka.by/|by|www|m|L||Company data from registers, links, debts and court cases.|firma powiązania białoruś
+Taxpayers (nalog.gov.by)|https://nalog.gov.by/reference/businnes_partners/|by|www|f|||Check a business partner by tax number (UNP).|firma nip унп białoruś
+IceTrade|https://icetrade.by/|by|www|f|||Tenders and purchases of Belarusian institutions and factories.|przetarg białoruś
+Goszakupki.by|https://goszakupki.by/|by|www|f|||State procurement with documentation.|przetarg białoruś
+BUTB commodity exchange|https://www.butb.by/|by|www|f|||Belarusian commodity exchange: metals, timber, tenders.|handel giełda białoruś
+Public cadastral map|https://map.nca.by/|by|www|f|||Parcels, addresses and several base maps to compare.|mapa działka kataster białoruś
+Real estate register|https://reestr.gov.by/|by|www|f|||Official register of land and buildings. Full extracts cost money.|nieruchomość działka białoruś
+Pravo.by|https://pravo.by/|by|www|f|||National legal portal: laws, decrees, rulings.|prawo ustawa sąd białoruś
+Etalonline|https://etalonline.by/|by|www|m|||Legal database with a counterparty check.|prawo firma białoruś
+Belstat|https://www.belstat.gov.by/|by|dane|f|||Statistics office: population, output, trade.|statystyka białoruś
+NCIP intellectual property|https://ncip.by/bazy-dannykh/|by|dane|f|||Patent and trademark databases.|patent znak towarowy białoruś
+WHOIS .BY|https://whois.cctld.by/|by|www|f|||Registration data for .by and .бел domains.|whois domena białoruś
+Customs: imported cars|https://customs.gov.by/baza-dannykh-vvezyennogo-avtotransporta/|by|www|f|||VIN check of whether a car was imported legally.|samochód vin cło białoruś
+AIP Belarus|https://ban.by/en/aeronautical-information-aip/amdt|by|www|f|||Aeronautical publications: airports, zones, procedures.|lotnisko przestrzeń powietrzna białoruś
+Railwayz: Belarusian Railway|https://railwayz.info/photolines/rw/13|by|www|f|||Lines, stations and trackside photos of Belarusian Railway.|kolej pociąg stacja białoruś
+Archives of Belarus|https://archives.gov.by/|by|www|f|||State archive holdings and genealogy guides.|archiwum genealogia białoruś
+Viasna: political prisoners|https://prisoners.spring96.org/en|by|dane|f|||Database of people jailed for political reasons, by the Viasna centre.|represje więzień białoruś
+Belarusian Investigative Center|https://investigatebel.org/|by|www|f|||Investigations into corruption, sanctions and smuggling.|śledztwo sankcje białoruś
+Zerkalo|https://news.zerkalo.io/|by|www|f|||Independent news site, successor to TUT.BY.|media wiadomości białoruś
+Nasha Niva|https://nashaniva.com/|by|www|f|||Independent news, also in English.|media wiadomości białoruś
+Belsat|https://belsat.eu/|by|www|f|||TV about Belarus and the region, broadcast from Poland.|media telewizja białoruś polska
+BelTA|https://belta.by/|by|www|f|||State agency: the official government line and photos.|media propaganda białoruś
+Belarus Ministry of Defence|https://www.mil.by/|by|www|f|||Exercise announcements and unit photos. A government source.|wojsko ćwiczenia białoruś
+EGRUL company register|https://egrul.nalog.ru/index.html|ru|www|f|||Official extracts for companies and entrepreneurs. May need a Russian IP.|firma rejestr rosja егрюл
+Transparent Business (tax service)|https://pb.nalog.ru/|ru|www|f|||A company's taxes, headcount and risks according to the tax service.|firma podatki rosja
+Financial statements (BFO)|https://bo.nalog.gov.ru/|ru|www|f|||Balance sheets of Russian companies. Some entities are hidden.|firma bilans rosja
+Rusprofile|https://www.rusprofile.ru/|ru|www|m|||Handy company profile: owners, contracts, courts.|firma powiązania rosja
+Checko|https://checko.ru/|ru|www|m|||Company data with a free API. Sometimes unreachable from outside Russia.|firma api rosja
+List-Org|https://www.list-org.com/|ru|www|f|||Company directory searchable by address and phone.|firma telefon adres rosja
+SPARK-Interfax|https://spark-interfax.ru/|ru|www|p|L||The most complete commercial company database.|firma powiązania rosja
+Zakupki.gov.ru|https://zakupki.gov.ru/|ru|www|f|||Public procurement. Military contracts are usually hidden.|przetarg rosja
+Fedresurs|https://fedresurs.ru/|ru|www|f|||Bankruptcies, leasing and key company events.|upadłość leasing firma rosja
+Arbitration case files|https://kad.arbitr.ru/|ru|www|f|||Commercial disputes with full documents.|sąd firma rosja
+General courts (sudrf)|https://sudrf.ru/|ru|www|f|||Case search for courts of general jurisdiction.|sąd wyrok rosja
+Sudact|https://sudact.ru/|ru|www|f|||Private collection of rulings with easy search.|sąd wyrok rosja
+Ministry of Justice register|https://minjust.gov.ru/ru/pages/reestr-inostryannykh-agentov/|ru|www|f|||The ministry's list of "foreign agents".|represje media rosja
+NSPD map (Rosreestr)|https://nspd.gov.ru/|ru|www|f|||State map of parcels and buildings. Usually Russian IP only.|mapa działka kataster rosja
+EGRP365 cadastral map|https://egrp365.ru/map/|ru|www|m|||Private copy of the cadastral map, easier to reach.|mapa działka kataster rosja
+2GIS|https://2gis.ru/|ru|www|f|||Detailed city maps with businesses and building entrances.|mapa firma rosja
+GIS ZhKH housing|https://dom.gosuslugi.ru/|ru|www|f|||Data on residential buildings and who manages them.|budynek adres rosja
+NextGIS QMS|https://qms.nextgis.com/|ru|dane|f|||Catalogue of map layers for QGIS, military topographic maps included.|mapa gis topografia rosja
+Nomerogram|https://www.nomerogram.ru/|ru|www|m|||Car photos by licence plate.|samochód tablica zdjęcie rosja
+RussianPlanes|https://russianplanes.net/|ru|www|f|||Register and photos of civil and military aircraft.|samolot rejestracja wojsko rosja
+Russian Maritime Register|https://lk.rs-class.org/regbook/regbookVessel?ln=ru|ru|www|f|||Technical data and owners of ships classed in Russia.|statek morze rosja
+Yandex timetables|https://rasp.yandex.ru/|ru|www|f|||Trains, flights and buses in one search.|kolej pociąg rozkład rosja
+WHOIS nic.ru|https://www.nic.ru/whois/|ru|www|f|||Registrations of .ru, .su and .рф domains.|whois domena rosja
+data.gov.ru|https://data.gov.ru/|ru|dane|f|||Open data portal, much reduced since 2022.|dataset rosja
+Awesome Opendata Rus|https://github.com/infoculture/awesome-opendata-rus|ru|dane|f|||List of Russian data sets. Some no longer work.|katalog dataset rosja
+RuPEP|https://rupep.org/en/|ru|dane|f|||Politically exposed persons in Russia and Belarus.|pep polityk powiązania rosja białoruś
+Declarator|https://declarator.org/|ru|dane|f|||Archive of Russian officials' asset declarations.|majątek polityk rosja
+Mediazona|https://zona.media/|ru|www|f|||Courts, prisons and confirmed war deaths.|media straty wojna rosja
+OVD-Info|https://ovd.info/|ru|www|f|||Detentions and political cases with data.|represje rosja
+The Insider|https://theins.press/en|ru|www|f|||Investigations of Russian services, often with Bellingcat.|śledztwo gru fsb rosja
+iStories|https://istories.media/en/|ru|www|f|||Data-driven investigative journalism.|śledztwo dane rosja
+Dossier Center|https://dossier.center/|ru|www|f|||Investigations of people in power and the services.|śledztwo rosja
+Meduza|https://meduza.io/en|ru|www|f|||The largest independent Russian-language outlet.|media wiadomości rosja
+Leave Russia|https://leave-russia.org/|ru|dane|f|||Which foreign companies stayed in Russia. By the KSE.|firma sankcje rosja
+Russian Ministry of Defence|https://mil.ru/|ru|www|f|||Russian official statements, sometimes blocked abroad. Verify.|wojsko propaganda rosja
+EDR company register|https://usr.minjust.gov.ua/|ua|www|f|||Official register with free search: directors, shareholders, beneficial owners. Some defence firms are hidden.|firma rejestr ukraina єдр
+Opendatabot|https://opendatabot.ua/|ua|www|m|||Companies, courts and debts from open registers, with alerts.|firma sąd ukraina
+YouControl|https://youcontrol.com.ua/|ua|www|m|L||Full company profile and link graph.|firma powiązania graf ukraina
+Clarity Project|https://clarity-project.info/|ua|www|f|||Companies and tenders together, free.|firma przetarg ukraina
+Vkursi|https://vkursi.pro/|ua|www|m|L||Analysis of companies, property and risks.|firma ryzyko ukraina
+SMIDA|https://smida.gov.ua/|ua|www|f|||Reports and shareholders of joint-stock companies.|firma akcje bilans ukraina
+UA-Region|https://www.ua-region.com.ua/|ua|www|m|||Company directory by industry and city.|firma ukraina
+Register of court decisions|https://reyestr.court.gov.ua/|ua|www|f|||Full texts of rulings, anonymised.|sąd wyrok ukraina
+Judiciary portal|https://court.gov.ua/|ua|www|f|||Hearing dates and case status.|sąd ukraina
+NACP asset declarations|https://public.nazk.gov.ua/|ua|dane|f|||Officials' asset declarations with an API.|majątek polityk ukraina
+Prozorro|https://prozorro.gov.ua/|ua|www|f|||All public procurement with documents.|przetarg ukraina
+Dozorro|https://dozorro.org/|ua|www|f|||Citizen oversight of tenders and risk signals.|przetarg korupcja ukraina
+Prozorro.Sale|https://prozorro.sale/|ua|www|f|||Auctions of state assets and land.|przetarg nieruchomość ukraina
+E-data|https://edata.gov.ua/|ua|dane|f|||Budget spending and foreign-funded projects.|budżet wydatki ukraina
+DREAM|https://dream.gov.ua/en|ua|www|f|||Reconstruction projects: cost, contractor, progress.|odbudowa przetarg ukraina
+data.gov.ua|https://data.gov.ua/|ua|dane|f|||National open data portal.|dataset ukraina
+Zakon Rada|https://zakon.rada.gov.ua/|ua|www|f|||Laws and regulations with amendment history.|prawo ustawa ukraina
+Ukraine cadastral map|https://kadastr.gov.ua/map_portal|ua|www|m|L||State map of parcels, restricted in wartime.|mapa działka kataster ukraina
+Kadastrova-karta.com|https://kadastrova-karta.com/|ua|www|m|||Private parcel map with extra layers.|mapa działka kataster ukraina
+NSDC sanctions register|https://drs.nsdc.gov.ua/|ua|dane|f|||People and companies under Ukrainian sanctions.|sankcje ukraina
+War & Sanctions (HUR)|https://war-sanctions.gur.gov.ua/en|ua|dane|f|||Foreign parts in Russian weapons, ships, makers. By Ukrainian military intelligence.|sankcje broń statek ukraina rosja
+Air raid alerts|https://alerts.in.ua/|ua|www|f|||Live alert map and history.|alarm mapa wojna ukraina
+WarSpotting|https://ukr.warspotting.net/|ua|dane|f|||Russian equipment losses with photo and place.|wojna sprzęt straty ukraina
+Black Bird Group map|https://www.blackbirdgroup.fi/map|ua|www|f|||Front line map by a Finnish analyst team.|wojna front mapa ukraina
+Eyes on Russia|https://www.info-res.org/eyes-on-russia/maps/eyes-on-russia-map/|ua|dane|f|||Verified war footage on a map, by CIR.|wojna geolokalizacja wideo ukraina
+Militaryland|https://militaryland.net/|ua|www|f|||Structure and units of Ukraine's army plus front updates.|wojsko jednostka ukraina
+UALosses|https://ualosses.org/en/soldiers/|ua|dane|f|||Confirmed Ukrainian military deaths. Respect the families' privacy.|straty żołnierz ukraina
+Missile attacks data set|https://www.kaggle.com/datasets/piterfm/massive-missile-attacks-on-ukraine|ua|dane|f|||Missiles and drones launched and shot down, day by day.|rakieta dron dataset ukraina
+VIINA|https://github.com/zhukovyuri/VIINA|ua|dane|f|||War events from the media, geocoded for analysis.|wojna dataset ukraina
+Kiel Ukraine Support Tracker|https://www.kielinstitut.de/topics/war-against-ukraine/ukraine-support-tracker/|ua|dane|f|||Military, financial and humanitarian aid by country.|pomoc broń dataset ukraina
+OSINT for Ukraine|https://www.osintforukraine.com/|ua|www|f|||Investigations and training, including the Mariupol project.|śledztwo kurs ukraina
+InformNapalm|https://informnapalm.org/|ua|www|f|||Volunteer investigations of Russian units. A partisan source.|śledztwo wojsko ukraina rosja
+Texty.org.ua|https://texty.org.ua/|ua|www|f|||Data journalism and disinformation analysis.|media dane dezinformacja ukraina
+StopFake|https://www.stopfake.org/|ua|www|f|||Debunks Russian disinformation in many languages.|dezinformacja fakty ukraina
+Bihus.Info|https://bihus.info/|ua|www|f|||Corruption investigations in Ukraine.|śledztwo korupcja ukraina
+Ukrainska Pravda|https://www.pravda.com.ua/|ua|www|f|||The leading news site, with an English version.|media wiadomości ukraina
+Archives of Ukraine|https://archives.gov.ua/|ua|www|f|||State archives and scanned vital records, former Polish lands included.|archiwum genealogia ukraina polska
+data.europa.eu|https://data.europa.eu/|eu|dane|f|||Open data of EU bodies and member states.|dataset ue
+EUR-Lex|https://eur-lex.europa.eu/|eu|www|f|||EU law in all languages, case law included.|prawo ustawa ue
+EU Transparency Register|https://transparency-register.europa.eu/|eu|dane|f|||Lobbyists in Brussels: clients, budgets, meetings.|lobbing firma ue
+Financial Transparency System|https://ec.europa.eu/budget/financial-transparency-system/|eu|dane|f|||Who received money directly from the Commission's budget.|dotacja budżet ue
+CORDIS|https://cordis.europa.eu/|eu|dane|f|||EU research projects: participants, amounts, results.|dotacja nauka ue
+Kohesio|https://kohesio.ec.europa.eu/|eu|dane|f|||Cohesion fund projects on a map, Poland included.|dotacja mapa ue polska
+Eurostat|https://ec.europa.eu/eurostat|eu|dane|f|||Statistics comparable across EU countries.|statystyka ue
+EUIPO eSearch|https://euipo.europa.eu/eSearch/|eu|www|f|||EU trademarks and designs with their owners.|znak towarowy firma ue
+Espacenet|https://worldwide.espacenet.com/|eu|www|f|||Over a hundred million patent documents.|patent ue
+Europe's Most Wanted|https://eumostwanted.eu/|eu|www|f|||Fugitives listed by EU police forces.|policja poszukiwany ue
+Europol – Trace an Object|https://www.europol.europa.eu/stopchildabuse|eu|www|f|||Identify objects from photo backgrounds to help victims. No graphic content.|geolokalizacja przedmiot ue
+HowTheyVote|https://howtheyvote.eu/|eu|dane|f|||How MEPs vote, in an easy search.|polityk głosowanie ue
+Integrity Watch EU|https://www.integritywatch.eu/|eu|dane|f|||Lobby meetings and side incomes of MEPs.|lobbing polityk majątek ue
+INSPIRE Geoportal|https://inspire-geoportal.ec.europa.eu/|eu|dane|f|||Entry point to official spatial data of EU countries.|mapa gis ue
+ENTSO-E Transparency|https://transparency.entsoe.eu/|eu|dane|f|||Power generation, flows and outages in Europe.|energetyka prąd ue
+AGSI gas storage|https://agsi.gie.eu/|eu|dane|f|||Daily fill levels of European gas storage.|energetyka gaz ue
+ARES (Czechia)|https://ares.gov.cz/|eu|www|f|||Czech companies by name or IČO number.|firma czechy ue
+Justice.cz (Czechia)|https://or.justice.cz/|eu|www|f|||Czech commercial register with scanned documents.|firma czechy ue
+Hlídač státu (Czechia)|https://www.hlidacstatu.cz/|eu|www|f|||Contracts, tenders and politicians linked in one database.|przetarg polityk czechy ue
+ORSR (Slovakia)|https://www.orsr.sk/|eu|www|f|||Slovak commercial register.|firma słowacja ue
+FinStat (Slovakia)|https://finstat.sk/|eu|www|m|||Finances and links of Slovak companies.|firma bilans słowacja ue
+Rekvizitai (Lithuania)|https://rekvizitai.vz.lt/|eu|www|f|||Lithuanian companies: turnover, staff, contacts.|firma litwa bałtyk ue
+Enterprise Register (Latvia)|https://info.ur.gov.lv/|eu|www|f|||Free data on companies and beneficial owners.|firma łotwa bałtyk ue
+E-Business Register (Estonia)|https://ariregister.rik.ee/eng|eu|www|f|||Estonian companies with boards and reports.|firma estonia bałtyk ue
+YTJ (Finland)|https://tietopalvelu.ytj.fi/|eu|www|f|||Finnish business information system.|firma finlandia bałtyk ue
+Allabolag (Sweden)|https://www.allabolag.se/|eu|www|f|||Swedish companies, boards and financials.|firma szwecja bałtyk ue
+Brønnøysund (Norway)|https://www.brreg.no/|eu|www|f|||Norwegian business registers with an open API.|firma norwegia api
+CVR (Denmark)|https://datacvr.virk.dk/|eu|www|f|||Danish company register with owners and accounts.|firma dania bałtyk ue
+KVK (Netherlands)|https://www.kvk.nl/|eu|www|m|||Dutch Chamber of Commerce, extracts cost money.|firma holandia ue
+KBO (Belgium)|https://kbopub.economie.fgov.be/|eu|www|f|||Belgian enterprise database.|firma belgia ue
+Pappers (France)|https://www.pappers.fr/|eu|www|m|||French companies with free documents and a graph.|firma francja ue
+Annuaire des Entreprises (France)|https://annuaire-entreprises.data.gouv.fr/|eu|www|f|||Government search of French companies.|firma francja ue
+NorthData|https://www.northdata.com/|eu|www|m|||German and European companies on relationship charts.|firma niemcy powiązania graf ue
+Zefix (Switzerland)|https://www.zefix.ch/|eu|www|f|||Central index of Swiss commercial registers.|firma szwajcaria
+Registro Imprese (Italy)|https://www.registroimprese.it/|eu|www|m|||Italian company register, full extracts cost money.|firma włochy ue
+LibreBORME (Spain)|https://librebor.me/|eu|www|m|||Spanish companies and people from the official gazette.|firma hiszpania ue
+CRO (Ireland)|https://core.cro.ie/|eu|www|m|||Irish company register.|firma irlandia ue
+Termene (Romania)|https://termene.ro/|eu|www|m|L||Romanian companies, court cases and debts.|firma sąd rumunia ue
+APR (Serbia)|https://www.apr.gov.rs/|eu|www|f|||Serbian business register.|firma serbia bałkany
+Cyprus Registrar of Companies|https://www.companies.gov.cy/|eu|www|m|||Cypriot companies, a common piece of offshore structures.|firma cypr offshore ue
+USAspending|https://www.usaspending.gov/|us|dane|f|||Federal contracts and grants, military included.|przetarg budżet wojsko usa
+SAM.gov|https://sam.gov/|us|www|f|||Federal tenders and excluded contractors.|przetarg firma usa
+FEC|https://www.fec.gov/data/|us|dane|f|||Campaign contributions by donor.|wybory polityk darowizna usa
+OpenSecrets|https://www.opensecrets.org/|us|www|f|||Money in politics and lobbying made readable.|lobbing polityk usa
+FARA|https://efile.fara.gov/|us|dane|f|||Agents of foreign states in the US with their contracts.|lobbing zagranica usa
+LDA lobbying reports|https://lda.gov/|us|dane|f|||Lobbyist reports filed with Congress.|lobbing polityk usa
+Congress.gov|https://www.congress.gov/|us|www|f|||Bills, votes and reports.|prawo polityk usa
+GovInfo|https://www.govinfo.gov/|us|www|f|||Official publications of all three branches.|prawo dokumenty usa
+Federal Register|https://www.federalregister.gov/|us|www|f|||Daily official journal: rules and sanctions.|prawo sankcje usa
+Data.gov|https://data.gov/|us|dane|f|||Hundreds of thousands of federal data sets.|dataset usa
+FOIA.gov|https://www.foia.gov/|us|www|f|||File information requests with federal agencies.|dokumenty foia usa
+CIA FOIA Reading Room|https://www.cia.gov/readingroom/|us|www|f|||Declassified CIA documents, many on Poland and the USSR.|dokumenty wywiad historia usa
+FBI Vault|https://vault.fbi.gov/|us|www|f|||Declassified FBI files.|dokumenty policja usa
+National Security Archive|https://nsarchive.gwu.edu/|us|www|f|||Declassified documents with commentary by historians.|dokumenty historia usa
+ProPublica Nonprofit Explorer|https://projects.propublica.org/nonprofits/|us|dane|f|||Finances and boards of US nonprofits.|fundacja finanse usa
+IRS Tax Exempt Search|https://apps.irs.gov/app/eos/|us|www|f|||Tax status of nonprofit organisations.|fundacja podatki usa
+Delaware entity search|https://icis.corp.delaware.gov/ecorp/entitysearch/namesearch.aspx|us|www|m|||The most popular state of incorporation. Little is free.|firma rejestr usa
+Bizfile (California)|https://bizfileonline.sos.ca.gov/search/business|us|www|f|||Californian companies with free documents.|firma rejestr usa
+Consolidated Screening List|https://www.trade.gov/consolidated-screening-list|us|dane|f|||US export restriction lists in one place.|sankcje eksport usa
+ImportYeti|https://www.importyeti.com/|us|www|f|||Company suppliers from US shipping manifests.|handel import statek usa
+Panjiva|https://panjiva.com/|us|www|p|L||Commercial trade and supply chain data.|handel import usa
+NETR Online|https://publicrecords.netronline.com/|us|dane|f|||Property records by county.|nieruchomość rejestr usa
+FAA aircraft registry|https://registry.faa.gov/aircraftinquiry|us|www|f|||Aircraft owner by N-number.|samolot rejestracja usa
+NTSB accidents|https://data.ntsb.gov/carol-main-public/|us|dane|f|||Investigations of aviation and other accidents.|samolot wypadek usa
+USCG PSIX|https://cgmix.uscg.mil/PSIX/|us|www|f|||Data and inspections of ships calling at US ports.|statek kontrola usa
+FCC ID|https://fccid.io/|us|www|f|||Internal photos of radio devices by FCC number.|elektronika radio dron usa
+FCC radio licences|https://wireless2.fcc.gov/UlsApp/UlsSearch/searchLicense.jsp|us|www|f|||Licences, frequencies and transmitter sites.|radio antena usa
+USPTO|https://www.uspto.gov/|us|www|f|||US patents and trademarks.|patent znak towarowy usa
+EarthExplorer|https://earthexplorer.usgs.gov/|us|www|f|L||Landsat imagery and declassified spy satellite photos, Poland included.|satelita historia corona usa
+The National Map|https://apps.nationalmap.gov/viewer/|us|www|f|||Topography, LiDAR and orthophotos of the United States.|mapa lidar teren usa
+EPA ECHO|https://echo.epa.gov/|us|dane|f|||Environmental inspections of industrial sites.|przemysł środowisko usa
+DVIDS|https://www.dvidshub.net/|us|www|f|||Official photos and video of US forces, Poland included.|wojsko zdjęcie wideo usa
+GAO|https://www.gao.gov/|us|www|f|||Government audits, weapons programmes included.|raport wojsko usa
+CRS Reports|https://www.congress.gov/crs-products|us|www|f|||Analyses for Congress on defence and foreign policy.|raport analiza wojsko usa
+FBI Wanted|https://www.fbi.gov/wanted|us|www|f|||Lists of wanted and missing people.|policja poszukiwany usa
+NamUs|https://namus.nij.ojp.gov/|us|www|f|||National database of missing and unidentified people.|zaginieni usa
 </script>
 <script>
 {
 const $=i=>document.getElementById(i);
-const CAT={pl:'Polish registries',fin:'Companies, sanctions',osoby:'People and genealogy',soc:'Social media',konto:'Accounts, e-mail, phone',img:'Photo, video, voice',geo:'Maps and satellites',ruch:'Air, sea, rail',konf:'Conflict and media',www:'Domains and networks',cti:'Threats and malware',podat:'Vulnerabilities',krypto:'Crypto',arch:'Archives and search',dok:'Documents, languages',mobil:'Phones and apps',warsztat:'Workshop and OPSEC',nauka:'Learning'};
-const COL={pl:'#a8322d',fin:'#1f5a4c',osoby:'#7a4a7e',soc:'#2f5f93',konto:'#b8692a',img:'#8c2f55',geo:'#4f7a35',ruch:'#28748a',konf:'#6b2b25',www:'#34487f',cti:'#8f4320',podat:'#6d6a2a',krypto:'#b58a25',arch:'#6b4a33',dok:'#3f6d6b',mobil:'#54499a',warsztat:'#46534a',nauka:'#a3473f'};
-const ICO={pl:'M4 21h16M6 18v-8M10 18v-8M14 18v-8M18 18v-8M3 10l9-6 9 6z',fin:'M4 21V8l8-4v17M12 9l8 3v9M2 21h20M8 10v1M8 14v1M16 15v1',osoby:'M9 11a4 4 0 100-8 4 4 0 000 8zM2 21c0-4 3-7 7-7s7 3 7 7M16 4a4 4 0 010 7M18 15c2 1 4 3 4 6',soc:'M4 4h16v12H10l-5 5v-5H4z',konto:'M3 5h18v14H3zM3 6l9 7 9-7',img:'M3 5h18v14H3zM3 17l6-6 5 5 3-3 4 4M16 9v.1',geo:'M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14',ruch:'M22 3L2 10l7 4 4 7zM22 3L9 14',konf:'M4 21V4h13l-2 4 2 4H4',www:'M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18',cti:'M12 3l8 3v6c0 5-3 8-8 9-5-1-8-4-8-9V6z',podat:'M12 3L2 20h20zM12 10v5M12 17.5v.1',krypto:'M9 4v16M13 4v16M6 6h8a3 3 0 010 6H8M8 12h7a3 3 0 010 6H6',arch:'M3 4h18v5H3zM5 9v11h14V9M10 13h4',dok:'M6 3h9l4 4v14H6zM9 12h7M9 16h7',mobil:'M7 2h10v20H7zM11 18.5h2',warsztat:'M14 7a4 4 0 015-4l-2 3 2 2 3-2a4 4 0 01-5 5L8 20l-4-4z',nauka:'M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5'};
+const CAT={pl:'Polish registries',by:'Belarus',ru:'Russia',ua:'Ukraine',eu:'Europe',us:'United States',fin:'Companies, sanctions',osoby:'People and genealogy',soc:'Social media',konto:'Accounts, e-mail, phone',img:'Photo, video, voice',geo:'Maps and satellites',ruch:'Air, sea, rail',konf:'Conflict and media',www:'Domains and networks',cti:'Threats and malware',podat:'Vulnerabilities',krypto:'Crypto',arch:'Archives and search',dok:'Documents, languages',mobil:'Phones and apps',warsztat:'Workshop and OPSEC',nauka:'Learning'};
+const COL={pl:'#a8322d',by:'#3d7a4a',ru:'#7d2f4a',ua:'#2769ad',eu:'#2f3f86',us:'#5a4636',fin:'#1f5a4c',osoby:'#7a4a7e',soc:'#2f5f93',konto:'#b8692a',img:'#8c2f55',geo:'#4f7a35',ruch:'#28748a',konf:'#6b2b25',www:'#34487f',cti:'#8f4320',podat:'#6d6a2a',krypto:'#b58a25',arch:'#6b4a33',dok:'#3f6d6b',mobil:'#54499a',warsztat:'#46534a',nauka:'#a3473f'};
+const ICO={by:'M12 3l9 9-9 9-9-9zM12 8l4 4-4 4-4-4z',ru:'M6 21V13c0-3 6-4 6-9 0 5 6 6 6 9v8M4 21h16M12 4V2',ua:'M12 21V8M12 8c-2-2-2-4 0-6 2 2 2 4 0 6M12 13c-3 0-4-2-4-4 3 0 4 2 4 4M12 13c3 0 4-2 4-4-3 0-4 2-4 4M12 18c-3 0-4-2-4-4 3 0 4 2 4 4M12 18c3 0 4-2 4-4-3 0-4 2-4 4',eu:'M12 3v.1M16.5 4.2v.1M19.8 7.5v.1M21 12v.1M19.8 16.5v.1M16.5 19.8v.1M12 21v.1M7.5 19.8v.1M4.2 16.5v.1M3 12v.1M4.2 7.5v.1M7.5 4.2v.1',us:'M12 3l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.4l-5.6 3 1.1-6.3L2.9 9.7l6.3-.9z',pl:'M4 21h16M6 18v-8M10 18v-8M14 18v-8M18 18v-8M3 10l9-6 9 6z',fin:'M4 21V8l8-4v17M12 9l8 3v9M2 21h20M8 10v1M8 14v1M16 15v1',osoby:'M9 11a4 4 0 100-8 4 4 0 000 8zM2 21c0-4 3-7 7-7s7 3 7 7M16 4a4 4 0 010 7M18 15c2 1 4 3 4 6',soc:'M4 4h16v12H10l-5 5v-5H4z',konto:'M3 5h18v14H3zM3 6l9 7 9-7',img:'M3 5h18v14H3zM3 17l6-6 5 5 3-3 4 4M16 9v.1',geo:'M9 4L3 6v14l6-2 6 2 6-2V4l-6 2zM9 4v14M15 6v14',ruch:'M22 3L2 10l7 4 4 7zM22 3L9 14',konf:'M4 21V4h13l-2 4 2 4H4',www:'M12 3a9 9 0 100 18 9 9 0 000-18zM3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18',cti:'M12 3l8 3v6c0 5-3 8-8 9-5-1-8-4-8-9V6z',podat:'M12 3L2 20h20zM12 10v5M12 17.5v.1',krypto:'M9 4v16M13 4v16M6 6h8a3 3 0 010 6H8M8 12h7a3 3 0 010 6H6',arch:'M3 4h18v5H3zM5 9v11h14V9M10 13h4',dok:'M6 3h9l4 4v14H6zM9 12h7M9 16h7',mobil:'M7 2h10v20H7zM11 18.5h2',warsztat:'M14 7a4 4 0 015-4l-2 3 2 2 3-2a4 4 0 01-5 5L8 20l-4-4z',nauka:'M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5'};
 const TYPE={www:'Website',cli:'Program',ext:'Browser add-on',dane:'Data set'},PRICE={f:'Free',m:'Partly paid',p:'Paid'};
 const READS=[['Bellingcat','https://www.bellingcat.com/','Investigations and step-by-step guides, the best school of geolocation.'],['Week in OSINT','https://sector035.nl/','Sector035’s round-up of news: tools, techniques, articles.'],['Berkeley Protocol','https://www.ohchr.org/en/publications/policy-and-methodological-publications/berkeley-protocol-digital-open-source','The UN standard for digital open source evidence.'],['Verification Handbook','https://datajournalism.com/read/handbook/verification-3','Free handbook on verifying content and accounts.'],['IntelTechniques','https://inteltechniques.com/','Site of Michael Bazzell, author of "OSINT Techniques".'],['Sekurak','https://sekurak.pl/','Polish security site that regularly covers OSINT.']];
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
@@ -657,7 +829,9 @@ const all=()=>[...st.own,...base];
 const hash=s=>{let h=7;for(const c of s)h=(h*31+c.charCodeAt(0))>>>0;h^=h>>>13;return(h*2654435761>>>0)/4294967296};
 const tone=t=>{const h=hash(t.url+'c');return`color-mix(in oklab,${COL[t.cat]} ${Math.round(68+h*32)}%,${h*10%1>.5?'#fff':'#000'})`};
 const opts=o=>Object.entries(o).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
-$('ftype').insertAdjacentHTML('beforeend',opts(TYPE));$('fprice').insertAdjacentHTML('beforeend',opts(PRICE));
+const REG={pl:'Poland',by:'Belarus',ru:'Russia',ua:'Ukraine',eu:'Europe',us:'United States'},RT={by:/białoruś/,ru:/rosja/,ua:/ukraina/,eu:/\bue\b|niemcy|francja|wielka brytania|irlandia|szwajcaria|norwegia|serbia/,us:/\busa\b/};
+const inReg=(t,r)=>!r||t.cat===r||(r==='pl'?t.pl:RT[r].test(t.tags||''));
+$('freg').insertAdjacentHTML('beforeend',opts(REG));$('ftype').insertAdjacentHTML('beforeend',opts(TYPE));$('fprice').insertAdjacentHTML('beforeend',opts(PRICE));
 $('acat').innerHTML=opts(CAT);$('atype').innerHTML=opts(TYPE);$('aprice').innerHTML=opts(PRICE);
 $('reads').innerHTML=READS.map(r=>`<li><a href="${r[1]}" target="_blank" rel="noopener noreferrer">${r[0]}</a><br>${r[2]}</li>`).join('');
 
@@ -708,7 +882,7 @@ const pivot=()=>{hits=detect($('q').value);$('pivot').hidden=!hits.length;if(!hi
 
 /* katalog */
 const match=t=>{const q=hits.length?'':norm($('q').value.trim());if(q){const h=norm([t.name,t.desc,t.tags,CAT[t.cat],t.url,st.note[t.url]||''].join(' '));if(!q.split(/\s+/).every(w=>h.includes(w)))return false}
-return(!$('ftype').value||t.type===$('ftype').value)&&(!$('fprice').value||t.price===$('fprice').value)&&(!$('fpl').checked||t.pl)&&(!$('flog').checked||!t.login)&&(!$('ffav').checked||st.fav.includes(t.url))};
+return(!$('ftype').value||t.type===$('ftype').value)&&(!$('fprice').value||t.price===$('fprice').value)&&inReg(t,$('freg').value)&&(!$('flog').checked||!t.login)&&(!$('ffav').checked||st.fav.includes(t.url))};
 const word=n=>n===1?'tool':'tools';
 const row=t=>{const u=esc(t.url),f=st.fav.includes(t.url),x=st.dead.includes(t.url),n=st.note[t.url]||'',o=open===t.url;
 return`<div class="t${x?' dead':''}" data-u="${u}"><span class="cov${t.pl?' pol':''}" style="--c:${COL[t.cat]}" aria-hidden="true">${ic(t.cat)}${esc(ini(t.name))}</span><a class="nm" href="${u}" target="_blank" rel="noopener noreferrer">${esc(t.name)}</a><button class="star" data-a="fav" aria-pressed="${f}" aria-label="Favourite: ${esc(t.name)}"><svg viewBox="0 0 24 24"><path d="M12 3l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.4l-5.6 3 1.1-6.3L2.9 9.7l6.3-.9z"/></svg></button><span class="meta">${[TYPE[t.type],PRICE[t.price].toLowerCase(),t.login?'needs account':'',t.own?'your entry':'',x?'not working':''].filter(Boolean).join(', ')}</span><p>${esc(t.desc)}</p>${n&&!o?`<p class="note">${esc(n)}</p>`:''}<button class="more" data-a="open" aria-expanded="${o}" aria-label="Note: ${esc(t.name)}">${n?'Edit note':'Add note'}</button>${o?`<div class="ed"><textarea id="note" rows="3" aria-label="Note" placeholder="Limits, account for the case, queries that work">${esc(n)}</textarea><div><button class="b" data-a="open">Done</button><button class="b" data-a="dead">${x?'Mark as working':'Mark as not working'}</button>${t.own?'<button class="b" data-a="del">Delete entry</button>':''}</div></div>`:''}</div>`};
@@ -726,7 +900,7 @@ const ini=s=>{const w=s.replace(/[^\p{L}\p{N} .-]/gu,'').split(/[\s.-]+/).filter
 
 /* regał: podział kategorii na półki tak, by były równo zapełnione */
 let books=new Map(),wide=0,phone=false;
-const wall=()=>{const W=$('wall').clientWidth;wide=W;phone=W<700;const ts=all(),cs=Object.keys(CAT).map(k=>[k,ts.filter(t=>t.cat===k)]),min=phone?28:15,wt=c=>Math.max(c[1].length,min)+(!phone&&PROP[c[0]]?6:0),rows=phone?9:W<1000?7:6;
+const wall=()=>{const W=$('wall').clientWidth;wide=W;phone=W<700;const ts=all(),cs=Object.keys(CAT).map(k=>[k,ts.filter(t=>t.cat===k)]),min=phone?28:15,wt=c=>Math.max(c[1].length,min)+(!phone&&PROP[c[0]]?6:0),rows=phone?12:W<1000?10:8;
 const N=cs.length,S=[0];cs.forEach((c,i)=>S.push(S[i]+wt(c)));const D=[Array(N+1).fill(1e9)],B=[];D[0][0]=0;
 for(let r=1;r<=rows;r++){D.push(Array(N+1).fill(1e9));B[r]=[];for(let j=1;j<=N;j++)for(let i=0;i<j;i++){if(phone&&j-i>2)continue;const v=D[r-1][i]+(S[j]-S[i])**2;if(v<D[r][j]){D[r][j]=v;B[r][j]=i}}}
 const out=[];for(let r=rows,j=N;r>0;r--){const i=B[r][j];out.unshift(cs.slice(i,j));j=i}
@@ -734,7 +908,7 @@ books=new Map();
 $('wall').innerHTML=out.map(row=>`<div class="shelf">${row.map(c=>`<div class="bay" data-c="${c[0]}" style="flex:${wt(c)} 1 0"><div class="books">${c[1].map((t,n)=>{const h=hash(t.url);return`<i class="p${Math.floor(h*50)%5}${t.pl?' pol':''}${n===c[1].length-1&&c[1].length>14?' lean':''}" data-u="${esc(t.url)}" style="--w:${(7+h*6).toFixed(1)};--h:${Math.round(68+hash(t.name)*28)}%;--c:${tone(t)}"><s>${esc(t.name.replace(/ [–(].*/,''))}</s></i>`}).join('')}</div>${phone?'':PROP[c[0]]||''}</div>`).join('')}</div><div class="edge">${row.map(c=>`<button data-c="${c[0]}" style="flex:${wt(c)} 1 0"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${ICO[c[0]]}"/></svg><span>${CAT[c[0]]}</span><b></b></button>`).join('')}</div>`).join('');
 for(const i of $('wall').querySelectorAll('i'))books.set(i.dataset.u,i);
 if(!phone){const L=[...books.values()].map(i=>[i,i.clientWidth>=12.5]);for(const[i,w]of L)if(w)i.classList.add('ti');const O=L.filter(([i,w])=>w&&i.firstChild.scrollHeight>i.firstChild.clientHeight+1);for(const[i]of O)i.classList.remove('ti')}};
-const filt=()=>!!(($('q').value.trim()&&!hits.length)||$('ftype').value||$('fprice').value||$('fpl').checked||$('flog').checked||$('ffav').checked);
+const filt=()=>!!(($('q').value.trim()&&!hits.length)||$('ftype').value||$('fprice').value||$('freg').value||$('flog').checked||$('ffav').checked);
 const draw=()=>{const ts=all(),ms=ts.filter(match),m=new Set(ms),F=filt();
 $('clear').hidden=!$('q').value;$('seek').hidden=!(F&&$('q').value.trim());$('seek').textContent=ms.length?'Show '+ms.length+' '+word(ms.length):'Nothing found';
 $('wall').classList.toggle('find',F&&ms.length<ts.length*.5);
@@ -747,16 +921,16 @@ $('list').innerHTML=show.length?Object.entries(CAT).map(([k,n])=>{const c=show.f
 const go=()=>{pivot();draw()};
 const smooth=()=>matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth';
 const toList=()=>$('count').scrollIntoView({block:'start',behavior:smooth()});
-const reset=()=>{$('q').value=$('ftype').value=$('fprice').value='';for(const i of['fpl','flog','ffav'])$(i).checked=false;setCat('')};
+const reset=()=>{$('q').value=$('freg').value=$('ftype').value=$('fprice').value='';for(const i of['flog','ffav'])$(i).checked=false;setCat('')};
 const setCat=c=>{cat=c;try{history.replaceState(null,'',c?'#'+c:location.pathname+location.search)}catch{}go()};
 const jump=u=>{const t=all().find(t=>t.url===u);if(!t)return;if(!match(t))reset();setCat(t.cat);const e=document.querySelector(`.t[data-u="${CSS.escape(u)}"]`);e.classList.add('hit');e.scrollIntoView({block:'center',behavior:smooth()});e.querySelector('a').focus({preventScroll:true})};
 $('q').addEventListener('input',go);$('ptype').addEventListener('change',links);
 $('clear').onclick=()=>{$('q').value='';go();$('q').focus()};
 document.querySelector('.ex').onclick=e=>{if(e.target.tagName==='BUTTON'){$('q').value=e.target.textContent;go()}};
-for(const i of['ftype','fprice','fpl','flog','ffav'])$(i).addEventListener('change',draw);
+for(const i of['freg','ftype','fprice','flog','ffav'])$(i).addEventListener('change',draw);
 $('seek').onclick=toList;$('q').addEventListener('keydown',e=>{if(e.key==='Enter'&&!$('seek').hidden)toList()});
 const hov=matchMedia('(hover:hover)');
-$('wall').onclick=e=>{const i=e.target.closest('i'),b=e.target.closest('[data-c]');if(i&&hov.matches)return jump(i.dataset.u);if(!b)return;const k=b.dataset.c;setCat(cat===k?'':k);if(cat)toList()};
+$('wall').onclick=e=>{const i=e.target.closest('i'),b=e.target.closest('[data-c]');if(i&&hov.matches)return jump(i.dataset.u);if(!b)return;const k=b.dataset.c;if(cat!==k&&!all().some(t=>t.cat===k&&match(t)))reset();setCat(cat===k?'':k);if(cat)toList()};
 $('wall').addEventListener('pointermove',e=>{const i=e.pointerType==='mouse'&&e.target.closest('i'),p=$('tip');if(!i){p.hidden=true;return}const t=all().find(t=>t.url===i.dataset.u);if(!t)return;p.innerHTML=`<b>${esc(t.name)}</b>${esc(t.desc)}`;p.hidden=false;const r=i.getBoundingClientRect();p.style.left=Math.max(8,Math.min(innerWidth-p.offsetWidth-8,r.left-p.offsetWidth/2))+'px';p.style.top=(r.top-p.offsetHeight-18>4?r.top-p.offsetHeight-18:r.bottom+14)+'px'});
 $('wall').addEventListener('pointerleave',()=>$('tip').hidden=true);addEventListener('scroll',()=>$('tip').hidden=true,{passive:true});
 const seen=new ResizeObserver(()=>{const W=$('wall').clientWidth;if((W<700)!==phone||(W<1000)!==(wide<1000)){wall();draw()}});
@@ -777,7 +951,7 @@ $('copy').onclick=async()=>{try{await navigator.clipboard.writeText($('dump').va
 $('load').onclick=()=>{try{const o=JSON.parse($('dump').value);if(!o||!Array.isArray(o.fav)||!Array.isArray(o.own))throw 0;st=clean(o);save();wall();draw();$('dmsg').textContent='Loaded. Your previous data was replaced.'}catch{$('dmsg').textContent='This is not a full backup from this shelf. Paste all of the text, from { to }.'}};
 const fromHash=()=>{const h=location.hash.slice(1);cat=Object.hasOwn(CAT,h)?h:'';go()};
 addEventListener('hashchange',fromHash);
-const F=['q','ftype','fprice','aname','aurl','adesc','acat','atype','aprice'],C=['fpl','flog','ffav','apl','alog'];
+const F=['q','freg','ftype','fprice','aname','aurl','adesc','acat','atype','aprice'],C=['flog','ffav','apl','alog'];
 window.claude?.hot?.snapshot(()=>({f:F.map(i=>$(i).value),c:C.map(i=>$(i).checked),add:$('dadd').open}));
 const start=d=>{if(d?.f){F.forEach((i,n)=>$(i).value=d.f[n]);C.forEach((i,n)=>$(i).checked=d.c[n])}fromHash();if(d?.add)$('dadd').showModal()};
 wall();fromHash();seen.observe($('wall'));

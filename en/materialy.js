@@ -47,10 +47,10 @@ const MATERIALY = [
     tytul: "OSINT Shelf",
     rodzaj: "Tool",
     plik: "regal-osint.html",
-    skrot: "466 tools, pivots from an indicator",
+    skrot: "638 tools, pivots from an indicator",
     polecany: true,
-    opis: "A directory of 466 OSINT tools on 18 shelves, from Polish registries to malware analysis. Paste a domain, IP address or coordinates and get ready-made links to check it. Favourites, notes and your own entries stay in the browser.",
-    tagi: ["directory", "466 tools", "pivots", "Polish registries"]
+    opis: "A directory of 638 OSINT tools on 23 shelves: Polish registries, sources on Belarus, Russia, Ukraine, Europe and the US, maps, media and malware. Paste a domain, IP address or coordinates and get ready-made links to check it. Favourites, notes and your own entries stay in the browser.",
+    tagi: ["directory", "638 tools", "pivots", "Polish registries", "BLR, RUS, UKR, EU, USA"]
   },
   {
     tytul: "Area Reconnaissance",
