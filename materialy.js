@@ -81,7 +81,7 @@ const MATERIALY = [
     tagi: ["PMESII", "monitoring", "mapa", "archiwum"]
   },
   {
-    tytul: "Biały Wywiad — Platforma OSINT",
+    tytul: "Platforma OSINT",
     rodzaj: "Narzędzie",
     plik: "platforma-osint.html",
     krotko: "Platforma OSINT",

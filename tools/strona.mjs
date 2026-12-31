@@ -76,7 +76,7 @@ function bramka(payloadB64, dane) {
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Biały Wywiad // Akademia OSINT — dostęp chroniony</title>
+<title>Akademia OSINT — dostęp chroniony</title>
 <style>
 :root{--bg:#0f1210;--panel:#171b18;--ink:#e3e8e0;--muted:#8d978b;--line:#2a312b;--accent:#8fb573;--err:#e07a6a}
 @media (prefers-color-scheme: light){:root{--bg:#eef0ec;--panel:#f8f9f6;--ink:#1d221d;--muted:#5d665c;--line:#cfd5cb;--accent:#3d5a3a;--err:#a33b2b}}
@@ -97,7 +97,7 @@ button:disabled{opacity:.6;cursor:wait}
 </head>
 <body class="${ZNACZNIK}">
 <form id="f" autocomplete="on">
-  <div class="brand">Biały Wywiad // Akademia OSINT</div>
+  <div class="brand">Akademia OSINT</div>
   <h1>Dostęp chroniony</h1>
   <p>Wpisz hasło, aby otworzyć witrynę. Hasło wystarczy wpisać raz – otwiera wszystkie zamknięte strony.</p>
   <label for="pw">Hasło</label>
