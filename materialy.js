@@ -56,10 +56,10 @@ const MATERIALY = [
     tytul: "Regał OSINT",
     rodzaj: "Narzędzie",
     plik: "regal-osint.html",
-    skrot: "673 narzędzi, pivoty po wskaźniku",
+    skrot: "933 narzędzi, pivoty po wskaźniku",
     polecany: true,
-    opis: "Katalog 673 narzędzi OSINT na 23 półkach: polskie rejestry, źródła o Białorusi, Rosji, Ukrainie, Europie i USA, mapy, media i malware. Wklej domenę, IP, NIP lub współrzędne, a dostaniesz gotowe odnośniki do sprawdzenia. Ulubione, notatki i własne wpisy zostają w przeglądarce.",
-    tagi: ["katalog", "673 narzędzi", "pivoty", "polskie rejestry", "BLR, RUS, UKR, UE, USA"]
+    opis: "Katalog 933 narzędzi OSINT na 23 półkach: polskie rejestry, źródła o Białorusi, Rosji, Ukrainie, Europie i USA, mapy, media i malware. Wklej domenę, IP, NIP lub współrzędne, a dostaniesz gotowe odnośniki do sprawdzenia. Ulubione, notatki i własne wpisy zostają w przeglądarce.",
+    tagi: ["katalog", "933 narzędzi", "pivoty", "polskie rejestry", "BLR, RUS, UKR, UE, USA"]
   },
   {
     tytul: "Rozpoznanie Obszaru",
