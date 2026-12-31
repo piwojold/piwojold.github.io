@@ -1,5 +1,910 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2026-12-31",
+  "win": "30.12.2026 14:28 – 31.12.2026 14:28 CET",
+  "stop": "31 grudnia 2026, 14:28 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 26, i zebrał 431 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 291 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: wojsko i bezpieczeństwo: 11, społeczeństwo: 7, gospodarka: 5, polityka: 2. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 3 kanałów: PAP Biznes, 300gospodarka, ZBiAM."
+  ],
+  "events": [
+   {
+    "id": "osmiu-cudzoziemcow-przedostalo-sie",
+    "dim": "M",
+    "sec": [],
+    "title": "„Ośmiu cudzoziemców przedostało się na terytorium Polski”. Zatrzymanie na granicy z Białorusią",
+    "summary": "Temat zgłoszony przez 6 kanałów między 14:35 a 14:15. Inne nagłówki: „Straż Graniczna zatrzymała ośmiu cudzoziemców na polsko-białoruskiej granicy” (Rzeczpospolita); „Ośmiu cudzoziemców przekroczyło nielegalnie polsko-białoruską granicę” (TVN24); „Drony i systemy antydronowe na granicy z Rosją i Białorusią. Łotwa modernizuje ochronę granic” (InfoSecurity24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/sluzby/art45704851-straz-graniczna-zatrzymala-osmiu-cudzoziemcow-na-polsko-bialoruskiej-granicy",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/bialystok/plaska-osmiu-cudzoziemcow-probowalo-nielegalnie-przekroczyc-polsko-bialoruska-granice-st9412306",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/bialystok/news-osmiu-cudzoziemcow-przedostalo-sie-na-terytorium-polski-zatr,nIdn,1032373",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/problem-wakatow-zniknal-policja-i-straz-graniczna-z-rekordowymi-stanami",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, TVN24, RMF24, InfoSecurity24."
+   },
+   {
+    "id": "od-piatku-zmiana-cen",
+    "dim": "S",
+    "sec": [],
+    "title": "Od piątku zmiana cen paliw. Benzyna i diesel nieco droższe, nowe zasady CPN w styczniu",
+    "summary": "Temat zgłoszony przez 6 kanałów między 06:12 a 13:45. Inne nagłówki: „Z takim powerbankiem nie wejdziesz na pokład. Nowe zasady od 1 stycznia” (Rzeczpospolita); „Od jutra nowe zasady zabierania powerbanków do samolotów” (Rzeczpospolita); „Dwa powerbanki na pasażera i zakaz ładowania. Nowe zasady w samolotach” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/spoleczenstwo/art45704761-z-takim-powerbankiem-nie-wejdziesz-na-poklad-nowe-zasady-od-1-stycznia",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://turystyka.rp.pl/linie-lotnicze/art45704641-od-jutra-nowe-zasady-zabierania-powerbankow-do-samolotow",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://energia.rp.pl/surowce-i-paliwa/art45704611-od-piatku-zmiana-cen-paliw-benzyna-i-diesel-nieco-drozsze-nowe-zasady-cpn-w-styczniu",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/dwa-powerbanki-na-pasazera-i-zakaz-ladowania-nowe-zasady-w-samolotach-9244809.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "31.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, Rzeczpospolita, Rzeczpospolita, Bankier.pl."
+   },
+   {
+    "id": "tajemnicze-spotkanie-u-donalda",
+    "dim": "M",
+    "sec": [],
+    "title": "Tajemnicze spotkanie u Donalda Trumpa na Florydzie. Może chodzić o atak na Iran",
+    "summary": "Temat zgłoszony przez 5 kanałów między 21:25 a 12:04. Inne nagłówki: „Wywiad USA podważa słowa Donalda Trumpa. Chodzi o powód ataku na Kubę” (Onet Wiadomości); „Ustalenia Reutersa podważają wersję Trumpa o pociskach na Kubie” (OKO.press); „Amerykańska baza w Polsce „ofiarą” ataku na Kubę” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/wywiad-usa-podwaza-slowa-donalda-trumpa-chodzi-o-powod-ataku-na-kube/3xr8x17",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/ustalenia-reutersa-podwazaja-wersje-trumpa-o-pociskach-na-kubie",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/technologie/ekspert-w-ataku-usa-na-kube-uzyto-32-malych-bomb-szybujacych",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/tajemnicze-spotkanie-u-donalda-trumpa-na-florydzie-moze-chodzic-o-atak-na-iran/5s5rnw1",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, OKO.press, Defence24, Business Insider Polska."
+   },
+   {
+    "id": "co-najmniej-65-osob",
+    "dim": "M",
+    "sec": [],
+    "title": "Co najmniej 65 osób zginęło pod lawiną w Kaszmirze. Pomoc wezwano dopiero po kilku dniach",
+    "summary": "Temat zgłoszony przez 5 kanałów między 18:00 a 13:18. Inne nagłówki: „Indie: Ogromna lawina zasypała wieś. Nie żyje kilkadziesiąt osób” (RMF24); „Tragedia w Himalajach. Lawina przysypała wieś, pod śniegiem może być 60 osób” (Bankier.pl); „Lawina w Kaszmirze. Nie żyje kilkadziesiąt osób” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-indie-ogromna-lawina-zasypala-wies-nie-zyje-kilkadziesiat-os,nIdn,1032370",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/kleski-zywiolowe/art45704031-co-najmniej-65-osob-zginelo-pod-lawina-w-kaszmirze-pomoc-wezwano-dopiero-po-kilku-dniach",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/tragedia-w-himalajach-lawina-przysypala-wies-pod-sniegiem-moze-byc-60-osob-9244795.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/swiat/lawina-w-kaszmirze-w-indiach-wydobyto-ciala-28-osob-st9411710",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: RMF24, Rzeczpospolita, Bankier.pl, TVN24."
+   },
+   {
+    "id": "kolejnych-350-jencow-wraca",
+    "dim": "M",
+    "sec": [],
+    "title": "Kolejnych 350 jeńców wraca do Ukrainy. Zełenski dziękuje żołnierzom i USA",
+    "summary": "Temat zgłoszony przez 5 kanałów między 17:14 a 13:10. Inne nagłówki: „Ukraińscy jeńcy wracają z Rosji. Zełenski: Powitają nowy rok w domach” (Rzeczpospolita); „„Kolejnych 350 obrońców Ukrainy powróciło do kraju”. Zełenski ogłasza” (RMF24); „Kilkuset ukraińskich żołnierzy wróciło do kraju. Nowy Rok spędzą w domu” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45704621-ukrainscy-jency-wracaja-z-rosji-zelenski-powitaja-nowy-rok-w-domach",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/wymiana-jencow-na-granicy-z-bialorusia-350-ukraincow-wraca-do-domow/4tbgt3q",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-kolejnych-350-obroncow-ukrainy-powrocilo-do-kraju-zelenski-o,nIdn,1032362",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/wymiana-jencow-na-bialorusi-wyladowaly-samoloty-z-ukrainskimi-zolnierzami-st9411655",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, Onet Wiadomości, RMF24, TVN24."
+   },
+   {
+    "id": "drogi-dolar-uderza-w",
+    "dim": "M",
+    "sec": [],
+    "title": "Drogi dolar uderza w złotego. Ostatnio trzeba było tyle zapłacić ponad trzy lata temu",
+    "summary": "Temat zgłoszony przez 4 kanały między 15:05 a 13:18. Inne nagłówki: „13 razy, gdy prezydent USA użył wojska bez zgody Kongresu. Ostatni raz trzy dni temu” (Onet Wiadomości); „Ostatni dzień tańszego tankowania. Od jutra kierowcy zapłacą więcej” (Business Insider Polska); „Ile kosztuje dolar? Kurs dolara do złotego PLN/USD 31.12.2026” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 8 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/13-razy-gdy-prezydent-usa-uzyl-wojska-bez-zgody-kongresu/fg9gq8z",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/ostatni-dzien-tanszego-tankowania-od-jutra-kierowcy-zaplaca-wiecej/0v16b6w",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/pieniadze/ile-kosztuje-euro-kurs-euro-do-zlotego-pln-eur-31-12-2026-7367463269337504a.html",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-30/ceny-paliw-na-czwartek-znamy-nowe-maksymalne-stawki/",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ponad-3-promile-u",
+    "dim": "M",
+    "sec": [],
+    "title": "Ponad 3 promile u kierowcy ciężarówki na S7. „Zabrakło skali”, policja pokazała nagranie",
+    "summary": "Temat zgłoszony przez 4 kanały między 17:11 a 13:46. Inne nagłówki: „Wdowa apeluje o wyższe kary i zmianę prawa. Jej męża zabił pijany kierowca” (Polsat News); „Pijany kierowca uderzył w drzewo. Twierdził, że nie prowadził auta” (TVN24); „BMW uderzyło w ogrodzenie i zatrzymało się na dachu innego auta. Nie żyje 20-latek” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-30/potracil-nastolatkow-na-pasach-i-uciekl-kierowca-poszukiwany-przez-policje/",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/krakow/piekielnik-uderzyl-w-ogrodzenie-i-zatrzymal-sie-na-dachu-innego-auta-nie-zyje-20-latek-st9411635",
+      "PL"
+     ],
+     [
+      "RMF24 Polska",
+      "https://www.rmf24.pl/regiony/warszawa/news-ponad-3-promile-u-kierowcy-ciezarowki-na-s7-zabraklo-skali-p,nIdn,1032301",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/warminsko-mazurskie/news-pijany-kierowca-ciezarowki-na-s7-na-alkomacie-zabraklo-skali,nId,23594660",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "rozejm-czas-start-putin",
+    "dim": "M",
+    "sec": [],
+    "title": "Rozejm: Czas start. Putin szykuje przemówienie, ukraińskie wojsko apeluje do swoich obywateli",
+    "summary": "Temat zgłoszony przez 4 kanały między 15:02 a 21:59. Inne nagłówki: „Putin chce odsunąć Polskę od rozmów o Ukrainie. Negocjacje utknęły” (Defence24); „Kuba, nie Kuba, Putin osiemnasty raz rozmawiał z Trumpem o Ukrainie” (OKO.press); „Trump: Rozmawiałem z Putinem, mam poczucie, że chce zakończyć wojnę z Ukrainą” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-rozejm-czas-start-putin-szykuje-przemowienie-ukrainskie-wojs,nIdn,1032319",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/trump-rozmawialem-z-putinem-mam-poczucie-ze-chce-zakonczyc-wojne-z-ukraina",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/kuba-nie-kuba-putin-osiemnasty-raz-rozmawial-z-trumpem-o-ukrainie",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-ostatnie-godziny-przed-zawieszeniem-broni-putin-nie-chce-dac,nId,23594488",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ceny-maksymalne-paliw-na",
+    "dim": "E",
+    "sec": [],
+    "title": "Ceny maksymalne paliw na pierwszy weekend nowego roku. Ostatnia szansa na tańsze tankowanie",
+    "summary": "Temat zgłoszony przez 4 kanały między 10:47 a 12:29. Inne nagłówki: „Znamy maksymalne ceny paliw w nowym roku. Ile zapłacimy?” (RMF24); „Ceny paliw w nowym roku. Resort energii pokazał stawki” (Polsat News); „Ceny paliw na pierwsze dni roku. Ile zapłacimy za tankowanie?” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/ekonomia/news-znamy-maksymalne-ceny-paliw-w-nowym-roku-ile-zaplacimy,nIdn,1032366",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-31/ceny-paliw-w-nowym-roku-resort-energii-pokazal-stawki/",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/ceny-maksymalne-paliw-w-pierwszy-weekend-2027-r-ostatnia-szansa-na-wieksze-znizki/sbtxkyq",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/krakow/sylwester-w-tatrach-z-zakazem-wazne-informacje-dla-turystow-st9411651",
+      "PL"
+     ]
+    ],
+    "date": "31.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "pilne-rozmowy-donalda-tuska",
+    "dim": "P",
+    "sec": [],
+    "title": "\"Pilne rozmowy\" Donalda Tuska z Wołodymyrem Zełenskim i Alexandrem Stubbem",
+    "summary": "Temat zgłoszony przez 4 kanały między 14:45 a 14:18. Inne nagłówki: „Pilne telefony do Donalda Tuska. Rozmawiał z dwoma prezydentami” (Onet Wiadomości); „\"Sygnał ostrzegawczy\" dla rządu Donalda Tuska. Jest nowy sondaż” (Polsat News); „Polacy wystawili ocenę rządowi Tuska. Niepokojący sygnał na koniec roku” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/kraj/donald-tusk-odebral-dwa-pilne-telefony-od-europejskich-przywodcow/zq19l07",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/donald-tusk-rozmawial-z-wolodymyrem-zelenskim-i-alexandrem-stubbem-st9412501",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-30/sygnal-ostrzegawczy-dla-rzadu-donalda-tuska-jest-nowy-sondaz/",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/polityka-i-sondaze/polacy-wystawili-ocene-rzadowi-tuska-niepokojacy-sygnal-na-koniec-roku,1134374.html",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "kraje-baltycie-bojkotuja-koncert",
+    "dim": "M",
+    "sec": [],
+    "title": "Kraje bałtycie bojkotują koncert Rosjanina w Wiedniu. TVP go pokaże wbrew opinii Ministerstwa Kultury",
+    "summary": "Temat zgłoszony przez 4 kanały między 16:04 a 13:40. Inne nagłówki: „Rosjanie wracają \"do kultury\". Burza wokół słynnego koncertu noworocznego w Wiedniu” (Bankier.pl); „Bojkot państw bałtyckich. Nie wyemitują koncertu noworocznego w Wiedniu” (Interia Fakty); „Wiedeń pod rosyjską batutą. Ukraina odwołuje transmisję Koncertu Noworocznego” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/muzyka-klasyczna/art45704541-kraje-baltycie-bojkotuja-koncert-rosjanina-w-wiedniu-tvp-go-pokaze-wbrew-opinii-ministerstwa-kultury",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/rosjanie-wracaja-do-kultury-burza-wokol-slynnego-koncertu-noworocznego-w-wiedniu-9244847.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-bojkot-panstw-baltyckich-nie-wyemituja-koncertu-noworocznego,nId,23594677",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/wieden-pod-rosyjska-batuta-koncert-noworoczny",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "iran-zaatakowany-z-pozycji",
+    "dim": "S",
+    "sec": [],
+    "title": "Iran zaatakowany z pozycji Białego Domu. USA popełniły błąd, którego Polska musi uniknąć",
+    "summary": "Temat zgłoszony przez 4 kanały między 06:39 a 13:28. Inne nagłówki: „Przez Hawanę do Białego Domu?” (TVN24); „2027: Rok przemysłowego pragmatyzmu. Polska musi grać o więcej [FELIETON]” (Business Insider Polska); „Ustalenia CIA podważają uzasadnienie Białego Domu dla ataku na Kubę” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/atak-usa-na-kube-rola-marco-rubio-i-jego-szanse-na-prezydenture-w-2028-roku-st9411560",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/iran-zaatakowany-z-pozycji-bialego-domu-usa-popelnily-blad-ktorego-polska-musi-uniknac",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/wojciech-balczun-o-planach-map-na-2027-r-spolki-skarbu-panstwa-i-polski-przemysl/9xdk6s9",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-ustalenia-cia-podwazaja-uzasadnienie-bialego-domu-dla-ataku-,nIdn,1032242",
+      "PL"
+     ]
+    ],
+    "date": "31.12",
+    "region": "podkarpackie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "podkarpackie"
+    ],
+    "pts": [
+     [
+      49.78,
+      22.77,
+      "Przemyśl"
+     ]
+    ]
+   },
+   {
+    "id": "w-sylwestra-berlin-zmienia",
+    "dim": "M",
+    "sec": [],
+    "title": "W sylwestra Berlin zmienia się w pole bitwy. Na ulice wyjdą tysiące policjantów",
+    "summary": "Temat zgłoszony przez 4 kanały między 07:00 a 13:21. Inne nagłówki: „Miliony interwencji i tysiące odnalezionych osób. Policja podsumowuje 2026 rok” (InfoSecurity24); „Sylwester pod specjalnym nadzorem policji. Szereg ograniczeń w Berlinie” (Interia Fakty); „2 promile alkoholu i 10-miesięczne dziecko na rękach. Interwencja policji” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/niemcy-w-sylwestra-berlin-zamienia-sie-w-pole-bitwy-na-ulice-wyjdzie-cztery-tysiace-policjantow-st9412199",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/policja/miliony-interwencji-i-tysiace-odnalezionych-osob-policja-podsumowuje-2026-rok",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-sylwester-pod-specjalnym-nadzorem-policji-szereg-ograniczen,nId,23594726",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/warszawa/news-2-promile-alkoholu-i-10-miesieczne-dziecko-na-rekach-interwe,nIdn,1032258",
+      "PL"
+     ]
+    ],
+    "date": "31.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "polscy-wspinacze-porwani-przez",
+    "dim": "S",
+    "sec": [],
+    "title": "Polscy wspinacze porwani przez lawinę w słowackich Tatrach",
+    "summary": "Temat zgłoszony przez 3 kanały między 08:37 a 13:33. Inne nagłówki: „Akcja ratunkowa w Tatrach. Lawina porwała turystę” (Interia Fakty); „Turysta porwany przez lawinę w Tatrach. Akcja TOPR” (RMF24); „Lawina porwała turystę w Tatrach. Jego stan jest ciężki” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/malopolskie/news-akcja-ratunkowa-w-tatrach-lawina-porwala-turyste,nId,23594817",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-polscy-wspinacze-porwani-przez-lawine-w-slowackich-tatrach,nIdn,1032340",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/krakow/lawina-porwala-turyste-w-rejonie-malej-swistowki-w-tatrach-jego-stan-jest-ciezki/9kb1y1p",
+      "PL"
+     ]
+    ],
+    "date": "31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "goralski-fasiag-z-turystami",
+    "dim": "S",
+    "sec": [],
+    "title": "Góralski fasiąg z turystami wpadł do potoku. Siedem osób w szpitalu",
+    "summary": "Temat zgłoszony przez 3 kanały między 19:08 a 11:06. Inne nagłówki: „Fasiąg z turystami wpadł do potoku. Zatrzymano woźnicę” (TVN24); „Woźnica zatrzymany po wypadku fasiągu w Białym Dunajcu” (RMF24); „Bryczka wpadła do potoku. Groźny wypadek w Białym Dunajcu” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/krakow/bialy-dunajec-fasiag-z-turystami-wpadl-do-potoku-woznica-zatrzymany-st9411791",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/zakopane/news-goralski-fasiag-z-turystami-wpadl-do-potoku-siedem-osob-w-sz,nIdn,1032307",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-30/powazny-wypadek-fasiagu-siedem-osob-trafilo-do-szpitali-wsrod-rannych-sa-dzieci/",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "kolejny-sylwester-z-hukiem",
+    "dim": "S",
+    "sec": [],
+    "title": "Kolejny Sylwester z hukiem petard. Zakaz fajerwerków utknął w sejmowej zamrażarce",
+    "summary": "Temat zgłoszony przez 3 kanały między 21:03 a 09:21. Inne nagłówki: „Prognoza na sylwestrową noc. Wiemy, gdzie pogoda da się we znaki” (Interia Fakty); „Fajerwerki w sylwestra 2026/2027. Gdzie obowiązują lokalne zakazy?” (RMF24); „Pogoda na sylwestra. Łatwo będzie zmoknąć, trudniej zmarznąć” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-pogoda-na-sylwestra-latwo-bedzie-zmoknac-trudniej-zmarznac,nId,23594662",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-fajerwerki-w-sylwestra-20262027-gdzie-obowiazuja-lokalne-zak,nIdn,1032144",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/kolejny-sylwester-z-hukiem-petard-zakaz-fajerwerkow-utknal-w-sejmowej-zamrazarce",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "fabryka-miala-zwiekszac-produkcje",
+    "dim": "E",
+    "sec": [],
+    "title": "Fabryka miała zwiększać produkcję, dziś znika z Polski. \"Budynek jest niemal opuszczony\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 15:04 a 14:05. Inne nagłówki: „Kolejna firma zamyka fabrykę w Polsce. Produkcję przeniesiono do Szwecji” (Bankier.pl); „Czarny pellet z USA już w Polsce. Zapowiadają kolejną dostawę” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/biznes/firma-znika-z-polski-po-30-latach-trzy-lata-temu-otwierali-nowa-fabryke-w-szczecinie/dsvl6j4",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/kolejna-firma-zamyka-fabryke-w-polsce-produkcje-przeniesiono-do-szwecji-9244816.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/czarny-pellet-z-usa-juz-w-polsce-zapowiadaja-kolejna-dostawe,1134394.html",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "232-podpisy-39-wet",
+    "dim": "P",
+    "sec": [],
+    "title": "232 podpisy, 39 wet i szpila w stronę rządu. Pałac Prezydencki podsumowuje rok Karola Nawrockiego",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:38 a 13:38. Inne nagłówki: „Prezydent Karol Nawrocki powołał nowego członka RPP” (RMF24); „Jarosław Kujawski nowym członkiem Rady Polityki Pieniężnej. Jest podpis prezydenta” (Polsat News). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/232-podpisy-39-wet-i-szpila-w-strone-rzadu-palac-prezydencki-podsumowuje-rok-karola-nawrockiego-9244858.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/ekonomia/news-prezydent-karol-nawrocki-powolal-nowego-czlonka-rpp,nIdn,1032303",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-30/jaroslaw-kujawski-nowym-czlonkiem-rady-polityki-pienieznej-jest-podpis-prezydenta/",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "prof-dudek-rok-wyborczy",
+    "dim": "S",
+    "sec": [],
+    "title": "Prof. Dudek: Rok wyborczy 2027 przyniesie jeszcze więcej głupoty, chamstwa i demagogii",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:06 a 13:23. Inne nagłówki: „Rok pod presją geopolityki. Kto wygrał, a kto stracił w 2026 r. i co przyniesie 2027?” (Bankier.pl); „Inwestorzy odwracają się od surowców. Ekspert mówi, co może przynieść 2027 r.” (Money.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/polityka/art45704651-prof-dudek-rok-wyborczy-2027-przyniesie-jeszcze-wiecej-glupoty-chamstwa-i-demagogii",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/rok-pod-presja-geopolityki-kto-wygral-a-kto-stracil-w-2026-r-i-co-przyniesie-2027-9244789.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Money.pl",
+      "https://www.money.pl/biznes/inwestorzy-odwracaja-sie-od-surowcow-ekspert-mowi-co-moze-przyniesc-2027-r-7367242109770208a.html",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "we-wroclawiu-bedzie-nowa",
+    "dim": "E",
+    "sec": [],
+    "title": "We Wrocławiu będzie nowa inwestycja ciepłownicza. Udzielono kredytu w wysokości 300 mln zł",
+    "summary": "Temat zgłoszony przez 3 kanały między 19:29 a 13:22. Inne nagłówki: „Taka będzie inflacja w 2027 r. To ma znaczenie dla kredytobiorców i oszczędzających” (Business Insider Polska); „Szamani przepowiedzieli, jaki będzie rok 2027. Tak mówią o Donaldzie Trumpie” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/taka-bedzie-inflacja-w-polsce-w-2027-r-kredytobiorcy-i-oszczedzajacy-zyskuja-czas/3ey99s2",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/peru-szamani-przepowiedzieli-co-sie-wydarzy-w-2027-roku-co-mowia-o-donaldzie-trumpie-st9412002",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/we-wroclawiu-bedzie-nowa-inwestycja-cieplownicza-udzielono-kredytu-w-wysokosci-300-mln-zl,1134486.html",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "dolnośląskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "dolnośląskie"
+    ],
+    "pts": [
+     [
+      51.11,
+      17.03,
+      "Wrocław"
+     ]
+    ]
+   },
+   {
+    "id": "siedem-tankowcow-uszkodzonych-w",
+    "dim": "M",
+    "sec": [],
+    "title": "Siedem tankowców uszkodzonych w cieśninie Ormuz. Eksport oleju napędowego mocno w dół",
+    "summary": "Temat zgłoszony przez 3 kanały między 23:37 a 12:20. Inne nagłówki: „Nowy front w Cieśninie Ormuz? Biały Dom waży kolejne uderzenia na Iran” (Defence24); „Ponowne uderzenia na Iran możliwe w ciągu dni? Trump ściąga ludzi na naradę” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/energia/siedem-tankowcow-uszkodzonych-w-ciesninie-ormuz-eksport-oleju-napedowego-mocno-w-dol,1134725.html",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/nowy-front-w-ciesninie-ormuz-bialy-dom-wazy-kolejne-uderzenia-na-iran",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-ponowne-uderzenia-na-iran-mozliwe-w-ciagu-dni-trump-sciaga-l,nIdn,1032328",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "agresywne-psy-zagryzly-rowerzyste",
+    "dim": "M",
+    "sec": [],
+    "title": "Agresywne psy zagryzły rowerzystę. Prokuratura: nie wolno było ich uśpić, bo już nie zagrażały",
+    "summary": "Temat zgłoszony przez 3 kanały między 20:33 a 12:19. Inne nagłówki: „Rowerzysta zagryziony przez psy. Były agresywne już wcześniej” (Polsat News); „Psy zagryzły rowerzystę, 31-latka. Kto zawinił?” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/poznan/psy-zagryzly-rowerzyste-ale-nie-mozna-bylo-ich-uspic-nowe-fakty-po-tragedii/hqqpq6r",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-30/smierc-rowerzysty-w-wielkopolsce-media-to-nie-pierwsze-pogryzienie/",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/psy-zagryzly-rowerzyste-kto-zawinil",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "polka-wsrod-kandydatow-na",
+    "dim": "S",
+    "sec": [],
+    "title": "Polka wśród kandydatów na wysokie stanowisko w Unii Europejskiej. Jedna rzecz może w tym przeszkodzić",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:23 a 11:45. Inne nagłówki: „Trwa wyścig o ważne stanowisko w UE. Polka wśród faworytów” (Interia Fakty); „Polka z szansą na jedno z najważniejszych stanowisk w Unii Europejskiej” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/polka-w-grze-o-wazne-stanowisko-w-ue-decyzja-nalezy-do-jednego-czlowieka/29z34ss",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-trwa-wyscig-o-wazne-stanowisko-w-ue-polka-wsrod-faworytow,nId,23594765",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/polka-z-szansa-na-jedno-z-najwazniejszych-stanowisk-w-unii-europejskiej-9244781.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "tak-konczymy-rok-2026",
+    "dim": "E",
+    "sec": [],
+    "title": "Tak kończymy rok 2026 pod względem inflacji. GUS publikuje dane o wzroście cen",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:30 a 10:05. Inne nagłówki: „Jaka inflacja w grudniu? GUS podał najnowsze dane” (RMF24); „\"Czy to inflacyjny alarm?\" Tak rosły ceny w grudniu” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/ekonomia/news-jaka-inflacja-w-grudniu-gus-podal-najnowsze-dane,nIdn,1032351",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/pieniadze/inflacja-w-polsce-w-grudniu-2026-roku-szybki-szacunek-gus-st9411650",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/tyle-wyniosla-inflacja-w-polsce-w-grudniu-i-calym-2026-r-najnowsze-dane-gus/zk27tkd",
+      "PL"
+     ]
+    ],
+    "date": "31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "atak-bez-celu-ekspertka",
+    "dim": "E",
+    "sec": [],
+    "title": "Atak bez celu? Ekspertka ostrzega ws. konsekwencji amerykańskiej polityki wobec Kuby",
+    "summary": "Temat zgłoszony przez 3 kanały między 20:00 a 08:48. Inne nagłówki: „Koniec hossy na polskiej giełdzie? Ekspert ostrzega przed 2027 r.” (Money.pl); „Trump traci cierpliwość do Kuby. Padło poważne ostrzeżenie” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Money.pl",
+      "https://www.money.pl/gielda/koniec-hossy-na-polskiej-gieldzie-ekspert-ostrzega-przed-2027-r-7367479290472864a.html",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-atak-bez-celu-ekspertka-ostrzega-ws-konsekwencji-amerykanski,nIdn,1032325",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/geopolityka/trump-traci-cierpliwosc-do-kuby-padlo-powazne-ostrzezenie",
+      "PL"
+     ]
+    ],
+    "date": "30.12–31.12",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2026-12-30",
   "win": "29.12.2026 14:08 – 30.12.2026 14:08 CET",
   "stop": "30 grudnia 2026, 14:08 CET",
