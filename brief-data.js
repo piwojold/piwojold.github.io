@@ -1,5 +1,867 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2027-01-01",
+  "win": "31.12.2026 14:56 – 1.01.2027 14:56 CET",
+  "stop": "1 stycznia 2027, 14:56 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 27, i zebrał 368 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 265 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: społeczeństwo: 9, wojsko i bezpieczeństwo: 8, gospodarka: 5, polityka: 2, infrastruktura: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 2 kanałów: PAP Biznes, 300gospodarka."
+  ],
+  "events": [
+   {
+    "id": "zderzyly-sie-dwa-auta",
+    "dim": "S",
+    "sec": [],
+    "title": "Zderzyły się dwa auta. Zginęli kierowcy, 10-letni chłopiec trafił do szpitala",
+    "summary": "Temat zgłoszony przez 5 kanałów między 19:34 a 13:56. Inne nagłówki: „Wybuch w domu w Wielkopolsce. Pięć osób jest rannych, w tym strażak” (Onet Wiadomości); „Wybuch w budynku wielorodzinnym. Pięć osób zostało rannych” (Interia Fakty); „Groźny wypadek na Podhalu w sylwestrową noc. Dziewięć osób rannych” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 11 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/eksplozja-podczas-sylwestra-we-francji-szesc-osob-w-stanie-krytycznym/rve1yc6",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/malopolskie/news-zderzenie-trzech-aut-na-podhalu-wielu-rannych-ponad-30-straz,nId,23595084",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/lubuskie/dabroszyn-tragiczny-wypadek-na-dw132-nie-zyja-dwie-osoby-st9412778",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2027-01-01/wypadek-w-noc-sylwestrowa-na-podhalu-dziewiec-osob-rannych/",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Onet Wiadomości, Interia Fakty, TVN24, Polsat News."
+   },
+   {
+    "id": "wybuch-podczas-sylwestrowego-spotkania",
+    "dim": "S",
+    "sec": [],
+    "title": "Wybuch podczas sylwestrowego spotkania we Francji. Ranne 23 osoby, sześć ciężko",
+    "summary": "Temat zgłoszony przez 5 kanałów między 20:29 a 14:02. Inne nagłówki: „Byli zatrudniani w urzędzie, pracowali w klubie żużlowym. Trzy osoby oskarżone” (TVN24); „Awantura domowa w Policach. Trzy osoby ranne, jedna ciężko” (TVN24); „Karetka jechała do pacjenta, doszło do wypadku. Trzy osoby w szpitalu” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/katowice/myslowice-karetka-jechala-do-pacjenta-doszlo-do-zderzenia-trzy-osoby-w-szpitalu-st9413020",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/wypadki/art45705921-wybuch-podczas-sylwestrowego-spotkania-we-francji-ranne-23-osoby-szesc-ciezko",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-31/tragedia-w-sylwestra-nie-zyja-dwie-osoby-10-latek-w-szpitalu/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/lubuskie/news-tragedia-w-sylwestrowy-wieczor-sa-ofiary-10-latek-w-szpitalu,nId,23594903",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Rzeczpospolita, Polsat News, Interia Fakty."
+   },
+   {
+    "id": "niemiecka-policja-szuka-23",
+    "dim": "M",
+    "sec": [],
+    "title": "Niemiecka policja szuka 23-letniej Rosjanki. Pomagała grupie atakującej Polskę",
+    "summary": "Temat zgłoszony przez 5 kanałów między 17:06 a 11:37. Inne nagłówki: „Ponad 5700 naruszeń rozejmu. Rosjanie nadal atakują” (Defence24); „Rosja atakuje mimo rozejmu. Ukraińskie wojsko: zginęło sześć osób” (TVN24); „Nowe zasady dla Ukraińców w Polsce. Tyle osób usłyszało odmowę wjazdu” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/armia-i-sluzby/niemiecka-policja-szuka-23-letniej-rosjanki-pomagala-grupie-atakujacej-polske",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/atak-na-charkow-mimo-rozejmu-rosyjski-dron-zabil-dziecko",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/wojna-w-ukrainie-rosja-atakuje-mimo-rozejmu-ukrainskie-wojsko-zginelo-szesc-osob-st9412839",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-tak-wedlug-rosjan-wyglada-rozejm-nie-zyje-dziecko-tysiace-pr,nId,23594874",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: CyberDefence24, Defence24, TVN24, Interia Fakty."
+   },
+   {
+    "id": "noworoczne-oredzie-karola-nawrockiego",
+    "dim": "P",
+    "sec": [],
+    "title": "Noworoczne orędzie Karola Nawrockiego, prezydent z apelem do Sejmu. \"Bez licytacji\"",
+    "summary": "Temat zgłoszony przez 5 kanałów między 20:00 a 09:24. Inne nagłówki: „Noworoczne orędzie Wołodymyra Zełenskiego” (TVN24); „Nawrocki uderza w rząd w noworocznym orędziu. Mówi o długu i sądach” (Bankier.pl); „Orędzie Karola Nawrockiego. „Nie mogę przemilczeć poważnego zagrożenia”” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 6 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/polska/prezydent-karol-nawrocki-wyglosil-oredzie-noworoczne-st9412779",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/nawrocki-uderza-w-rzad-w-noworocznym-oredziu-mowi-o-dlugu-i-sadach-9244926.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polityka/news-oredzie-karola-nawrockiego-nie-moge-przemilczec-powaznego-za,nIdn,1032400",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-noworoczne-oredzie-prezydenta-wazny-rok-dla-polski,nId,23594899",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: TVN24, Bankier.pl, RMF24, Interia Fakty."
+   },
+   {
+    "id": "od-2027-r-rosnie",
+    "dim": "E",
+    "sec": [],
+    "title": "Od 2027 r. rośnie nie tylko pensja minimalna. Sprawdź, co się zmieni dla pracowników",
+    "summary": "Temat zgłoszony przez 4 kanały między 07:33 a 13:41. Inne nagłówki: „Pensja minimalna w górę. Od stycznia wynosi 4950 złotych brutto” (OKO.press); „Płaca minimalna rośnie do 4950 zł brutto. Ile naprawdę trafi na konto” (Bankier.pl); „Minimalna krajowa 2027 już obowiązuje. Sprawdź, ile wynosi wynagrodzenie „na rękę”” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/prawo/rok-2027-zmieni-zasady-pracy-sprawdz-co-cie-czeka/gbv2qh7",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/pensja-minimalna-w-gore-od-stycznia-wynosi-4950-zlotych-brutto",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/placa-minimalna-rosnie-do-4950-zl-brutto-ile-naprawde-trafi-na-konto-9244930.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/ekonomia/news-minimalna-krajowa-2027-juz-obowiazuje-sprawdz-ile-wynosi-wyn,nIdn,1032411",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: Business Insider Polska, OKO.press, Bankier.pl, RMF24."
+   },
+   {
+    "id": "tragiczny-pozar-w-sylwestrowa",
+    "dim": "S",
+    "sec": [],
+    "title": "Tragiczny pożar w sylwestrową noc. Dwie osoby zginęły w Katowicach",
+    "summary": "Temat zgłoszony przez 4 kanały między 08:22 a 10:04. Inne nagłówki: „Pożar podczas sylwestrowej nocy. Dwie osoby zginęły w Katowicach” (Polsat News); „Pożar w noc sylwestrową, nie żyją dwie osoby” (TVN24); „Tragiczny sylwester. Dwie osoby nie żyją po pożarze w Katowicach” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2027-01-01/pozar-podczas-sylwestrowej-nocy-dwie-osoby-zginely-w-katowicach/",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/katowice/katowice-pozar-w-noc-sylwestrowa-nie-zyja-dwie-osoby-st9412986",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-tragiczny-sylwester-dwie-osoby-nie-zyja-po-pozarze-w-katowic,nIdn,1032418",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-tragiczny-pozar-w-sylwestrowa-noc-dwie-osoby-zginely-w-katow,nId,23594944",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "śląskie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "śląskie"
+    ],
+    "pts": [
+     [
+      50.26,
+      19.02,
+      "Katowic"
+     ]
+    ]
+   },
+   {
+    "id": "co-dalej-z-polskimi",
+    "dim": "M",
+    "sec": [],
+    "title": "Co dalej z polskimi żołnierzami w Libanie? Prezydent Karol Nawrocki zdecydował",
+    "summary": "Temat zgłoszony przez 4 kanały między 15:59 a 09:30. Inne nagłówki: „Prezydent zdystansował rywali w 2026 roku. Tusk dopiero piąty” (Bankier.pl); „Tusk i Nawrocki rozmawiali z prezydentem Finlandii Alexandrem Stubbem” (OKO.press); „\"Pilny\" telefon w sylwestra. Nawrocki i Tusk rozmawiali z sojusznikiem” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/prezydent-zdystansowal-rywali-w-2026-roku-tusk-dopiero-piaty-9244931.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/tusk-i-nawrocki-rozmawiali-z-prezydentem-finlandii-alexandrem-stubbem",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-pilny-telefon-w-sylwestra-nawrocki-i-tusk-rozmawiali-z-sojus,nId,23594856",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-31/polscy-zolnierze-zostana-w-libanie-nawrocki-zdecydowal/",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "awanse-stanowiska-i-nagrody",
+    "dim": "M",
+    "sec": [],
+    "title": "Awanse, stanowiska i nagrody w Służbie Więziennej. Były wiceminister i szefowie formacji oskarżeni",
+    "summary": "Temat zgłoszony przez 4 kanały między 15:04 a 15:50. Inne nagłówki: „Nieprawidłowości w więziennictwie. Poseł PiS wśród oskarżonych” (RMF24); „Były wiceminister oskarżony. Prokuratura Krajowa informuje o zarzutach” (Polsat News); „Akt oskarżenia wobec byłego wiceministra. Poinformowano o zarzutach” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-nieprawidlowosci-w-wieziennictwie-posel-pis-wsrod-oskarzonyc,nIdn,1032381",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/sluzby-mundurowe/sluzba-wiezienna/awanse-stanowiska-i-nagrody-w-sluzbie-wieziennej-byly-wiceminister-i-szefowie-formacji-oskarzeni",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-31/byly-wiceminister-oskarzony-prokuratura-krajowa-informuje-o-zarzutach/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-akt-oskarzenia-wobec-bylego-wiceministra-poinformowano-o-zar,nId,23594850",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "trump-nie-wyklucza-wyslania",
+    "dim": "P",
+    "sec": [],
+    "title": "Trump nie wyklucza wysłania żołnierzy na Kubę. \"Wszystkie opcje są otwarte\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 00:02 a 14:46. Inne nagłówki: „Donald Trump wskrzesza ustawę z czasów Zimnej Wojny. Chodzi o Kubę” (TVN24); „USA wracają do przepisów z czasów zimnej wojny. Trump wydał rozkaz” (Interia Fakty); „Nowy ambasador USA przy ONZ. Donald Trump ogłasza” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/donald-trump-o-kolejnym-kroku-usa-na-kubie-wszystkie-opcje-sa-otwarte/j5q52b5",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/swiat/atak-usa-na-kube-donald-trump-wskrzesza-ustawe-z-czasow-zimnej-wojny-st9412913",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-nowy-ambasador-usa-przy-onz-donald-trump-oglasza,nId,23594914",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "w-tej-czesci-polski",
+    "dim": "X",
+    "sec": [],
+    "title": "W tej części Polski znów zrobi się biało. IMGW ostrzega również przed wichurami",
+    "summary": "Temat zgłoszony przez 3 kanały między 08:22 a 14:40. Inne nagłówki: „Alert RCB na południu Polski. \"Możliwe przerwy w dostawie prądu\"” (Interia Fakty); „Alert RCB. Silny wiatr w Polsce. \"Możliwe przerwy w dostawie prądu\"” (TVN24); „Silny wiatr, śnieg i deszcz. Ostrzeżenie IMGW trzeciego stopnia” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-alert-rcb-na-poludniu-polski-mozliwe-przerwy-w-dostawie-prad,nId,23595127",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnmeteo/prognoza/ostrzezenia-imgw-silny-wiatr-snieg-i-deszcz-jest-alarm-trzeciego-stopnia-st9410400",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-w-tej-czesci-polski-znow-zrobi-sie-bialo-imgw-ostrzega-rowni,nIdn,1032415",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "te-podatki-rosna-od",
+    "dim": "E",
+    "sec": [],
+    "title": "Te podatki rosną od 1 stycznia 2027 r. Miliony osób i firm zapłacą więcej",
+    "summary": "Temat zgłoszony przez 3 kanały między 07:01 a 14:52. Inne nagłówki: „Nowości w podatkach dla firm. Oto co się zmienia w 2027 roku” (Money.pl); „Za podatki w 2027 r. zapłacimy więcej. Długa lista zmian” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Money.pl",
+      "https://www.money.pl/biznes/malgorzata-samborska/nowosci-w-podatkach-dla-firm-oto-co-sie-zmienia-w-2027-roku-7367914988157344a.html",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/prawo/podatki/wyzsze-podatki-od-1-stycznia-2027-r-etatowcy-firmy-palacze-zaplaca/egbjtbp",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/rynki/za-podatki-w-2027-r-zaplacimy-wiecej-akcyza-w-gore-drozsze-nieruchomosci-znikaja-ulgi,1131593.html",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nie-zyje-ks-mieczyslaw",
+    "dim": "S",
+    "sec": [],
+    "title": "Nie żyje ks. Mieczysław Polak. Brat prymasa Polski zmarł nagle. Miał 60 lat",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:48 a 14:26. Inne nagłówki: „Ksiądz Mieczysław Polak nie żyje. Był dziekanem i bratem prymasa Polski” (TVN24); „Zmarł ks. Mieczysław Polak. Był bratem prymasa Polski” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/poznan/ksiadz-mieczyslaw-polak-nie-zyje-byl-dziekanem-uam-w-poznaniu-i-bratem-prymasa-polski-st9413380",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/poznan/news-zmarl-ks-mieczyslaw-polak-byl-bratem-prymasa-polski,nIdn,1032398",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-31/nie-zyje-ks-mieczyslaw-polak-brat-prymasa-polski-zmarl-dzien-po-swoich-urodzinach/",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wazne-zmiany-nie-tylko",
+    "dim": "E",
+    "sec": [],
+    "title": "Ważne zmiany nie tylko dla podatników. Te przepisy weszły w życie 1 stycznia",
+    "summary": "Temat zgłoszony przez 3 kanały między 10:00 a 14:03. Inne nagłówki: „Inwestowanie bez podatku Belki. Nowe przepisy od 1 stycznia” (TVN24); „Nowy sposób na uniknięcie podatku Belki. Od dziś można zakładać OKI” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/pieniadze/inwestowanie-bez-podatku-belki-zmiany-od-1-stycznia-st9413356",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/prawo-w-polsce/art45704711-wazne-zmiany-nie-tylko-dla-podatnikow-te-przepisy-weszly-w-zycie-1-stycznia",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/nowy-sposob-na-unikniecie-podatku-belki-od-dzis-mozna-zakladac-oki-9244946.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "ukraina-i-rosja-oskarzaja",
+    "dim": "M",
+    "sec": [],
+    "title": "Ukraina i Rosja oskarżają się o tysiące naruszeń noworocznego rozejmu. Zginęli cywile",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:02 a 13:14. Inne nagłówki: „Tysiące naruszeń zawieszenia broni. Strony przerzucają się oskarżeniami” (Interia Fakty); „OSW - Świąteczne zawieszenie broni. 1771. dzień wojny” (ZBiAM). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-moskwa-i-kijow-przerzucaja-sie-oskarzeniami-stosuja-ten-sam,nId,23595108",
+      "PL"
+     ],
+     [
+      "ZBiAM",
+      "https://zbiam.pl/osw-swiateczne-zawieszenie-broni-1771-dzien-wojny/",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45705141-ukraina-i-rosja-oskarzaja-sie-o-tysiace-naruszen-noworocznego-rozejmu-zgineli-cywile",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zjazd-mafii-ktorego-moze",
+    "dim": "S",
+    "sec": [],
+    "title": "Zjazd mafii, którego może nie było. Co naprawdę wydarzyło się w Hawanie w 1946 r.",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:05 a 13:06. Inne nagłówki: „Toksyczny mit Darcy'ego: czy on naprawdę może się zmienić?” (OKO.press); „Kuba jak Szwajcaria. Amerykańska inwazja na wyspę może zmienić się w koszmar” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/zjazd-mafii-ktorego-moze-nie-bylo-co-wydarzylo-sie-w-hawanie-w-1946-r/l1cczfk",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/toksyczny-mit-darcyego-czy-on-naprawde-moze-sie-zmienic",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/bezpieczenstwo/kuba-jak-szwajcaria-amerykanska-inwazja-na-wyspe-moze-zmienic-sie-w-koszmar,1134470.html",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nowa-gmina-na-mapie",
+    "dim": "S",
+    "sec": [],
+    "title": "Nowa gmina na mapie Polski. Obudzili się w zupełnie innym miejscu",
+    "summary": "Temat zgłoszony przez 3 kanały między 08:10 a 13:03. Inne nagłówki: „Nowe miasta na mapie Polski” (TVN24); „Rewolucja na mapie Polski. Koniec z tymi nazwami” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/z-kraju/nowe-miasta-na-mapie-polski-st9413004",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2027-01-01/nowa-gmina-na-mapie-polski-obudzili-sie-w-zupelnie-innym-miejscu/",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-rewolucja-na-mapie-polski-koniec-z-tymi-nazwami,nIdn,1032416",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "sad-oglosil-upadlosc-chinskiego",
+    "dim": "E",
+    "sec": [],
+    "title": "Sąd ogłosił upadłość chińskiego giganta. To symbol kryzysu na rynku nieruchomości",
+    "summary": "Temat zgłoszony przez 3 kanały między 12:42 a 13:01. Inne nagłówki: „Chiński gigant nieruchomości upada. Sąd przypieczętował los spółki Evergrande” (Rzeczpospolita); „Chiński gigant upadł. Był najbardziej zadłużoną firmą w państwie” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/sad-oglosil-upadlosc-chinskiego-giganta-zalozyciel-skazany-na-dozywocie/kpmxfqe",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/rynek-nieruchomosci/art45706101-chinski-gigant-nieruchomosci-upada-sad-przypieczetowal-los-spolki-evergrande",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/budownictwo/chinski-gigant-upadl-byl-najbardziej-zadluzona-firma-w-panstwie,1134948.html",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nie-zyje-marcin-rozal",
+    "dim": "M",
+    "sec": [],
+    "title": "Nie żyje Marcin \"Różal\" Różalski. Prokuratura bada okoliczności śmierci zawodnika MMA",
+    "summary": "Temat zgłoszony przez 3 kanały między 08:42 a 11:40. Inne nagłówki: „Marcin Różalski nie żyje” (TVN24); „Nie żyje Marcin „Różal” Różalski. Miał 48 lat” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://eurosport.tvn24.pl/sporty-walki/marcin-rozalski-nie-zyje.-byly-mistrz-ksw-mial-48-lat_sto23368789/story.shtml",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/nie-zyje/news-nie-zyje-marcin-rozal-rozalski-mial-48-lat,nIdn,1032419",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2027-01-01/nie-zyje-marcin-rozalski-prokuratura-bada-okolicznosci-smierci-zawodnika-mma/",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "ceny-miedzi-ostro-w",
+    "dim": "E",
+    "sec": [],
+    "title": "Ceny miedzi ostro w górę po cłach USA. Decyzja Trumpa najmocniej zaboli Chiny?",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:37 a 11:28. Inne nagłówki: „Ostatni moment na tańsze tankowanie. Ceny paliw pójdą w górę” (Business Insider Polska); „Ceny paliw. Stawki w nowym roku” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/nowe-limity-cen-paliw-na-stacjach-w-polsce-od-stycznia-wchodzi-nowy-pakiet-cpn/hg85dz9",
+      "PL"
+     ],
+     [
+      "TVN24",
+      "https://tvn24.pl/biznes/pieniadze/ceny-paliw-1-stycznia-2027-stawki-w-nowym-roku-st9412980",
+      "PL"
+     ],
+     [
+      "Energetyka24",
+      "https://energetyka24.com/surowce/miedz/ceny-miedzi-ostro-w-gore-po-clach-usa-decyzja-trumpa-najmocniej-zaboli-chiny",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "msz-reaguje-na-dzialania",
+    "dim": "M",
+    "sec": [],
+    "title": "MSZ reaguje na działania Rosji, przekazano notę protestacyjną. \"Stanowczo potępiamy\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 18:44 a 11:01. Inne nagłówki: „Brudne rosyjskie pieniądze i przestępczy układ na uczelniach. Ujawniamy kulisy” (OKO.press); „Rosyjski dron w polskiej przestrzeni. MSZ przekazało notę protestacyjną” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/brudne-rosyjskie-pieniadze-przestepczy-uklad-na-uczelniach-tylko-w-oko-press-2",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wiadomosci/rosyjski-dron-w-polskiej-przestrzeni-msz-przekazalo-note-protestacyjna",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2026-12-31/msz-reaguje-na-dzialania-rosji-przekazano-note-protestacyjna-stanowczo-potepiamy/",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "zelenski-ujawnia-taktyke-putina",
+    "dim": "S",
+    "sec": [],
+    "title": "Zełenski ujawnia taktykę Putina. Wyjaśnił, dlaczego Rosja atakuje w przerwach rozejmu",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:07 a 10:00. Inne nagłówki: „\"Zagrywka dla Trumpa\". Zełenski ocenił strategię Putina w kluczowych dniach” (Interia Fakty); „Gorzkie słowa Zełenskiego. Mówi o fortelu Putina i zdradzie niektórych sojuszników” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/zelenski-ujawnia-taktyke-putina-wyjasnil-dlaczego-rosja-atakuje-w-przerwach-rozejmu-9244935.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-zagrywka-dla-trumpa-zelenski-ocenil-strategie-putina-w-klucz,nId,23594917",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-gorzkie-slowa-zelenskiego-mowi-o-fortelu-putina-i-zdradzie-n,nIdn,1032410",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wszystkie-piec-najwiekszych-rafinerii",
+    "dim": "M",
+    "sec": [],
+    "title": "Wszystkie pięć największych rafinerii i samolot A-50. Tak Ukraina uderzała w rosyjską machinę wojenną",
+    "summary": "Temat zgłoszony przez 2 kanały między 15:45 a 12:00. Inne nagłówki: „Dziurawe niebo nad stolicą. Drony obnażyły słabość rosyjskich Pancyrów” (Defence24); „Ukraiński F-16 pojawił się na radarach. W rejonie leciały rosyjskie drony” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/ukrainski-f-16-pojawil-sie-na-radarach-w-rejonie-lecialy-rosyjskie-drony",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/wszystkie-piec-najwiekszych-rafinerii-i-samolot-a-50-tak-ukraina-uderzala-w-rosyjska-machine-wojenna-9244904.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "31.12–1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "policjanci-beda-nosic-bron",
+    "dim": "M",
+    "sec": [],
+    "title": "Policjanci będą nosić broń na co dzień. To rozwiązanie było w Norwegii wyjątkiem",
+    "summary": "Temat zgłoszony przez 2 kanały między 12:00 a 14:50. Inne nagłówki: „Od 1 stycznia policjanci mają stale przy sobie broń” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/za-granica/policjanci-beda-nosic-bron-na-co-dzien-to-rozwiazanie-bylo-w-norwegii-wyjatkiem",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/od-1-stycznia-policjanci-maja-stale-przy-sobie-bron-9244956.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "rekordzistka-na-mapie-polski",
+    "dim": "S",
+    "sec": [],
+    "title": "Rekordzistka na mapie Polski. Ta wieś jest większa niż niektóre państwa Europy razem wzięte",
+    "summary": "Temat zgłoszony przez 2 kanały między 09:14 a 13:58. Inne nagłówki: „Zmiany na mapie regionu. Mazowieckie ma nowe miasto i wieś” (TVN24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/tvnwarszawa/okolice/mazowieckie-z-mapy-znika-29-nazw-miejscowosci-sa-tez-nowe-miasto-i-wies-st9413192",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/zakopane/news-rekordzistka-na-mapie-polski-ta-wies-jest-wieksza-niz-niekto,nIdn,1031971",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ]
+   },
+   {
+    "id": "tragiczny-final-sylwestrowej-klotni",
+    "dim": "S",
+    "sec": [],
+    "title": "Tragiczny finał sylwestrowej kłótni. Nie żyje 32-latek",
+    "summary": "Temat zgłoszony przez 2 kanały między 11:48 a 13:00. Inne nagłówki: „Tragiczny wypadek pod Warszawą. Nie żyje 17-latka” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "TVN24",
+      "https://tvn24.pl/lublin/lublin-domowe-spotkanie-zakonczone-tragedia-zatrzymano-33-latka-st9413324",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/warszawa/tragiczny-wypadek-w-dabrowce-samochod-dachowal-nie-zyje-17-letnia-pasazerka/h5de1w6",
+      "PL"
+     ]
+    ],
+    "date": "1.01.",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.23,
+      21.01,
+      "Warszawa",
+      "l"
+     ]
+    ]
+   }
+  ]
+ },
+ {
   "date": "2026-12-31",
   "win": "30.12.2026 14:28 – 31.12.2026 14:28 CET",
   "stop": "31 grudnia 2026, 14:28 CET",
