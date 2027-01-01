@@ -4,10 +4,10 @@ permissions: {contents: write}
 jobs:
   linki:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - run: python3 lc/c.py
       - run: |
           git config user.name linki; git config user.email linki@users.noreply.github.com
-          git add lc/wynik.json; git commit -qm wynik; git push -q
+          git add lc; git commit -qm wynik; git push -q
