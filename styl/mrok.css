@@ -1,17 +1,21 @@
 /* Wspólna oprawa witryny: nocny pokój operacyjny, lata 70.-90. Bursztynowy monitor, pasy, terminal, wypukłe przyciski.
    Ładowana po stylach strony, tylko na ekran (wydruk bez zmian).
    <html data-m="..."> wybiera poprawki dla konkretnej strony. */
-@font-face{font-family:Retro70;src:url(retro.woff2) format("woff2");font-weight:100 900;size-adjust:76%;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
-@font-face{font-family:Retro70;src:url(retro-ext.woff2) format("woff2");font-weight:100 900;size-adjust:76%;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Piksel;src:url(piksel.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Piksel;src:url(piksel-ext.woff2) format("woff2");font-weight:100 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Maszyna;src:url(maszyna-400.woff2) format("woff2");font-weight:100 500;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Maszyna;src:url(maszyna-400-ext.woff2) format("woff2");font-weight:100 500;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
+@font-face{font-family:Maszyna;src:url(maszyna-700.woff2) format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Maszyna;src:url(maszyna-700-ext.woff2) format("woff2");font-weight:600 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
 @font-face{font-family:Terminal90;src:url(terminal.woff2) format("woff2");font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
 @font-face{font-family:Terminal90;src:url(terminal-ext.woff2) format("woff2");font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F}
 html:root:root{
   color-scheme:dark;
-  --bg:#0f0b08;--panel:#1b140f;--panel2:#271d15;--ink:#f1e4c8;--muted:#b8a587;--line:#4d3b2b;
+  --bg:#0f0b08;--panel:#1b140f;--panel2:#271d15;--ink:#f1e4c8;--muted:#c9b797;--line:#4d3b2b;
   --accent:#ffb02e;--accent-ink:#0f0b08;--bad:#ff7a63;--err:#ff7a63;--ok:#8fae7c;
   --tool:#ffb02e;--course:#f07a3c;--training:#6fb8ad;
   --text:#f1e4c8;--border:#4d3b2b;--card:#1b140f;--surface:#1b140f;
-  --got:Retro70,Righteous,"Arial Rounded MT Bold",sans-serif;--term:Terminal90,VT323,ui-monospace,Consolas,monospace}
+  --got:Piksel,"Jersey 10",VT323,monospace;--masz:Maszyna,"Courier Prime","Courier New",monospace;--term:Terminal90,VT323,ui-monospace,Consolas,monospace}
 html{background:#0f0b08;scrollbar-color:#8a5a1c #0f0b08}
 ::selection{background:#b8741a;color:#fff6df}
 html body :focus-visible{outline-color:#f1e4c8}
@@ -27,7 +31,7 @@ html body :focus-visible{outline-color:#f1e4c8}
 
 /* główna */
 .monitor{display:block;image-rendering:pixelated;width:288px;height:274px}
-[data-m=dom] .hero{position:relative;padding:34px 0 0;border-bottom:3px double var(--line);background:url(pasy.svg) 100% 100%/2000px 1100px no-repeat}
+[data-m=dom] .hero{position:relative;padding:34px 0 0;border-bottom:3px double var(--line);background:url(pasy.png) 100% 100%/2000px 1100px no-repeat}
 [data-m=dom] .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 576px;grid-template-rows:auto auto auto 1fr;gap:0 30px}
 [data-m=dom] .hero .monitor{grid-column:2;grid-row:1/5;width:576px;height:548px;align-self:end;margin-bottom:10px}
 [data-m=dom] .hello{font-size:24px;margin-top:56px}
@@ -160,5 +164,67 @@ html[data-m=kon]:root:root{--noc:#0d0a09;--plyta:#1a1310;--lad:#261b17;--kreska:
 :is([data-m=dom] .tile,[data-m=kat] .card,[data-m=dom] .q,[data-m=bram] .box,[data-m=bram] form:not(.box form)){border:2px outset #7d6344}
 :is([data-m=kat] .search,[data-m=bram] input[type=password]){border:2px inset #7d6344}
 [data-m=man] .nav{flex-wrap:wrap}[data-m=man] .mod-title{min-width:0}
-[data-m=oco] .app a{color:#ffc36b}[data-m=oco] .links a{color:var(--ink)}
+[data-m=oco] .app a:not(.leaflet-container a){color:#ffc36b}[data-m=oco] .links a{color:var(--ink)}
 @media(max-width:700px){[data-m=met] table{display:block;max-width:100%;overflow-x:auto}}
+
+/* ==================== głębiej w lata 80. ==================== */
+/* kineskop: linie, przyciemnione rogi */
+html::after{content:"";position:fixed;inset:0;z-index:2147483000;pointer-events:none;background:repeating-linear-gradient(#0000 0 2px,#00000047 2px 4px),radial-gradient(120% 120% at 50% 50%,#0000 62%,#000000a6)}
+html[data-m=oco]::after,html[data-m=kon]::after{background:repeating-linear-gradient(#0000 0 2px,#0000001f 2px 4px)}
+.hero,.monitor{image-rendering:pixelated}
+:is([data-m=dom],[data-m=kat],[data-m=str],[data-m=met],[data-m=kurs],[data-m=rep],[data-m=brief]) h1{font-weight:400;text-shadow:.032em .032em #a8342a,.064em .064em #d9652b,.096em .096em #2f6f6a}
+:is([data-m=dom],[data-m=kat],[data-m=bram],[data-m=str]) :is(h2,h3,.mono,.brand,.kind,.chip){font-weight:400;text-shadow:0 0 9px color-mix(in srgb,currentColor 45%,#0000)}
+/* ekran terminala */
+:is([data-m=dom],[data-m=kat],[data-m=bram],[data-m=str]) :is(body,p,li,a,input,label,button){font-family:var(--term);letter-spacing:.01em}
+:is([data-m=dom],[data-m=kat],[data-m=str],[data-m=bram]) p{font-size:21px;line-height:1.25}
+/* maszynopis w długich tekstach */
+:is([data-m=met],[data-m=kurs],[data-m=man],[data-m=rep],[data-m=brief]) :is(body,p,li,td,th,summary,.sbody,.step-text,.tip-text,.check-item,.overview,.box,.ldesc){font-family:var(--masz)}
+:is([data-m=met],[data-m=rep],[data-m=brief]) main :is(p,li){line-height:1.55}
+
+@keyframes wlacz{0%{transform:scale(1,.004);filter:brightness(6)}45%{transform:scale(1,.004);filter:brightness(6)}100%{transform:none;filter:none}}
+@keyframes kursor{50%{opacity:0}}
+@media(prefers-reduced-motion:no-preference){[data-m=dom] .hero .monitor{animation:wlacz .55s cubic-bezier(.2,.8,.3,1)}}
+[data-m=dom] .hello{font-size:27px;color:var(--accent)}
+[data-m=dom] .hello::after{content:"";display:inline-block;width:.55em;height:.85em;margin-left:.15em;vertical-align:-.08em;background:var(--accent);animation:kursor 1.1s steps(1) infinite}
+@media(prefers-reduced-motion:reduce){[data-m=dom] .hello::after{animation:none}}
+[data-m=dom] h1{font-size:clamp(150px,23.300vw,326px);line-height:.66;margin:26px -60px 52px -.01em;letter-spacing:0}
+[data-m=dom] .lead{font-size:25px;line-height:1.2}[data-m=dom] .facts li{font-size:23px;letter-spacing:0}
+[data-m=dom] .sec-h{font-size:52px}[data-m=dom] :is(.brand,.nav ul a){font-size:23px}
+/* panele jak w dawnych menedżerach plików: podwójna ramka z tytułem na krawędzi */
+[data-m=dom] .tiles{gap:34px 22px}
+[data-m=dom] .tile{position:relative;border:6px double var(--kind)!important;background:var(--bg);padding:34px 0 0;display:flex;flex-direction:column;height:100%}
+[data-m=dom] .tile:hover{background:var(--bg);border-color:var(--kind)}
+[data-m=dom] :is(.tile-top,.go){display:none}
+[data-m=dom] .tile h2{position:absolute;top:-25px;left:50%;transform:translateX(-50%);margin:0;padding:0 14px;background:var(--bg);font-size:46px;line-height:1;white-space:nowrap}
+[data-m=dom] .tile p:not(.count){padding:0 18px;margin:0 0 14px;order:0}
+[data-m=dom] .items{order:1;margin:0;padding:0;border-top:2px solid color-mix(in srgb,var(--kind) 55%,#0000);flex:1}
+[data-m=dom] .items li{border:0}[data-m=dom] .items a{display:block;font-size:22px;line-height:1.15;padding:10px 18px;color:var(--ink);text-decoration:none}[data-m=dom] .items a::before{content:none}
+[data-m=dom] .items a:is(:hover,:focus-visible){background:var(--kind);color:#0f0b08;text-shadow:none}
+[data-m=dom] .count{order:2;margin:0;padding:8px 18px;border-top:2px solid color-mix(in srgb,var(--kind) 55%,#0000);color:var(--kind);font-size:21px}
+[data-m=dom] .q,[data-m=kat] .card{border:6px double #8a6d47!important;background:var(--bg)}
+[data-m=dom] .q h3{font-size:38px;line-height:.95}[data-m=dom] .q p{font-size:20px}[data-m=dom] .q .kind{font-size:20px}
+@media(hover:hover){[data-m=dom] .q:hover,[data-m=kat] .card:hover{background:#ffb02e;border-color:#ffb02e!important}:is([data-m=dom] .q,[data-m=kat] .card):hover *{text-shadow:none!important}}
+[data-m=dom] .all{font-size:25px}[data-m=dom] footer .wrap{font-size:21px}
+/* pasek klawiszy na dole */
+.klawisze{display:none}
+@media(min-width:900px){.klawisze{position:sticky;bottom:0;z-index:30;display:flex;gap:2px;background:#0f0b08;border-top:2px solid #0f0b08}.klawisze a{flex:1;display:flex;color:#0f0b08;background:#ffb02e;text-decoration:none;font:400 23px/36px var(--term);padding-right:8px;white-space:nowrap}.klawisze a b{font-weight:400;background:#0f0b08;color:#f1e4c8;padding:0 7px 0 10px;margin-right:8px}.klawisze a:hover{background:#f1e4c8}}
+/* katalog, bramki, Strażnica */
+[data-m=kat] h1{font-size:clamp(70px,12vw,132px);line-height:.78;margin-bottom:26px}[data-m=kat] header .lead{font-size:24px;line-height:1.2}
+[data-m=kat] .card h2{font-size:42px;line-height:.92}[data-m=kat] .card p{font-size:21px}[data-m=kat] .search{font-size:22px}[data-m=kat] .chip{font-size:22px}[data-m=kat] .tags li{font-size:18px}[data-m=kat] :is(.back,.brand,.kind,.go,.count){font-size:22px}
+[data-m=bram] :is(.box,form:not(.box form)){border:6px double #c9902f!important;background:var(--bg)}[data-m=bram] h1{font-size:54px;line-height:.9;font-weight:400}[data-m=bram] :is(label,.brand,.foot,.rem,.rem label){font-size:21px}[data-m=bram] input[type=password]{font-size:26px;color:#ffb02e}[data-m=bram] button{font-size:27px}
+[data-m=str] h1{font-size:clamp(84px,21vw,270px);line-height:.68;margin-bottom:.16em}[data-m=str] .lead{font-size:25px;line-height:1.2}[data-m=str] h2{font-size:clamp(42px,5vw,58px)}[data-m=str] .nav ul a{font-size:22px}
+/* długie strony */
+[data-m=met] header h1{font-size:clamp(64px,10.500vw,136px);line-height:.78}[data-m=met] main h1{font-size:clamp(48px,6vw,74px)}[data-m=met] main h2{font-size:clamp(40px,5vw,54px)}[data-m=met] main h3{font-size:36px}[data-m=met] main h4{font-size:29px}[data-m=met] main :is(h2,h3,h4,h1){font-weight:400;text-shadow:none}
+[data-m=kurs] h1{font-size:clamp(70px,12vw,160px);line-height:.76}[data-m=kurs] :is(.sec-title){font-size:clamp(50px,6.500vw,80px);font-weight:400}[data-m=kurs] :is(.ltitle,.ov-card h3){font-size:33px;font-weight:400}[data-m=kurs] :is(.flogo,.nav-logo){font-size:29px;font-weight:400}
+[data-m=man] .mod-title{font-size:52px;font-weight:400}[data-m=man] .lesson-title{font-size:30px;font-weight:400;line-height:.95}[data-m=man] .step-title{font-size:27px;font-weight:400}[data-m=man] .logo-name{font-size:32px;font-weight:400}
+[data-m=rep] h1{font-size:clamp(50px,7.500vw,80px);line-height:.85}[data-m=rep] h2{font-size:46px;font-weight:400}[data-m=rep] :is(.unitcard .t){font-size:32px;font-weight:400}[data-m=rep] header .brand{font-size:32px;font-weight:400}
+[data-m=brief] h1{font-size:clamp(56px,10vw,108px);line-height:.8}[data-m=brief] h2{font-size:48px;font-weight:400}[data-m=brief] h3{font-size:32px;font-weight:400}
+[data-m=oco] .brand h1{font-size:50px;font-weight:400}[data-m=oco] :is(.cat-h h2,.section h3,.help h3){font-size:29px;font-weight:400}
+[data-m=kon] .nz{font-size:33px;font-weight:400}[data-m=kon] .st h1{font-size:38px;font-weight:400;line-height:.8}
+@media(max-width:680px){[data-m=dom] h1{font-size:47vw;margin:8px 0 34px}[data-m=dom] .lead{font-size:23px}[data-m=dom] .sec-h{font-size:42px}}
+@media(max-width:700px){[data-m=met] main table{display:block!important;max-width:100%;overflow-x:auto}}
+/* przy długim czytaniu linie kineskopu są delikatniejsze */
+html:is([data-m=met],[data-m=kurs],[data-m=man],[data-m=rep],[data-m=brief])::after{background:repeating-linear-gradient(#0000 0 2px,#00000024 2px 4px),radial-gradient(120% 120% at 50% 50%,#0000 66%,#00000080)}
+[data-m=met] pre{overflow-x:auto;max-width:100%}
+[data-m=brief] nav a{font-family:var(--term);font-size:18px;letter-spacing:0}
+html[data-m=met],[data-m=met] body{overflow-x:clip}

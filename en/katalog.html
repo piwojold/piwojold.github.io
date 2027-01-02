@@ -117,8 +117,8 @@ function rysuj(){
   grid.replaceChildren(...lista.map(m => {
     const li = el("li"), a = el("a", "card");
     a.href = m.plik; a.style.setProperty("--kind", KOLORY[m.rodzaj] || "var(--accent)");
-    a.append(el("span", "kind", m.rodzaj + (m.pl ? " · in Polish" : "") + (m.haslo ? " · 🔒" : "")), el("h2", "", m.tytul), el("p", "", m.opis));
-    const t = el("ul", "tags"); (m.tagi || []).forEach(x => t.appendChild(el("li", "", x))); if(m.haslo) t.appendChild(el("li", "", "🔒 password")); a.appendChild(t);
+    a.append(el("span", "kind", m.rodzaj + (m.pl ? " · in Polish" : "") + (m.haslo ? " · [password]" : "")), el("h2", "", m.tytul), el("p", "", m.opis));
+    const t = el("ul", "tags"); (m.tagi || []).forEach(x => t.appendChild(el("li", "", x))); if(m.haslo) t.appendChild(el("li", "", "[password] password")); a.appendChild(t);
     a.appendChild(el("span", "go", "Open →"));
     li.appendChild(a); return li;
   }));

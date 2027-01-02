@@ -98,7 +98,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;p
 
 <header class="hero"><div class="wrap">
   <img class="monitor" src="../styl/monitor.png" width="288" height="274" alt="">
-  <p class="hello mono">Welcome</p>
+  <p class="hello mono">C:\OSINT&gt;</p>
   <h1>OSINT</h1>
   <p class="lead">Tools, courses and training in open-source intelligence. Everything runs in the browser, with no installation and no login. Choose where to start.</p>
   <ul class="facts mono" id="facts"></ul>
@@ -127,7 +127,7 @@ const IKONY = {
 };
 function el(tag, cls, text){ const e = document.createElement(tag); if(cls) e.className = cls; if(text != null) e.textContent = text; return e; }
 function odmiana(n, f1, f2, f5){ const d = n % 10, s = n % 100; return n === 1 ? f1 : (d >= 2 && d <= 4 && (s < 12 || s > 14)) ? f2 : f5; }
-const zamek = m => (m.haslo ? "  🔒" : "") + (m.pl ? " (PL)" : "");
+const zamek = m => (m.haslo ? "  [password]" : "") + (m.pl ? " (PL)" : "");
 
 const rodzaje = Object.keys(RODZAJE).filter(r => MATERIALY.some(m => m.rodzaj === r));
 
@@ -158,9 +158,17 @@ rodzaje.forEach((r, i) => {
 const quick = document.getElementById("quick");
 MATERIALY.filter(m => m.polecany).forEach(m => {
   const li = el("li"), a = el("a", "q"); a.href = m.plik; a.style.setProperty("--kind", (RODZAJE[m.rodzaj] || {}).kolor || "var(--accent)");
-  a.append(el("span", "kind mono", m.rodzaj + (m.pl ? " · in Polish" : "") + (m.haslo ? " · 🔒" : "")), el("h3", "", m.krotko || m.tytul), el("p", "", m.skrot || ""));
+  a.append(el("span", "kind mono", m.rodzaj + (m.pl ? " · in Polish" : "") + (m.haslo ? " · [password]" : "")), el("h3", "", m.krotko || m.tytul), el("p", "", m.skrot || ""));
   li.appendChild(a); quick.appendChild(li);
 });
+// pasek klawiszy: cyfry otwierają kolejne działy
+(() => {
+  const bar = el("nav", "klawisze"); bar.setAttribute("aria-label", "Shortcuts");
+  const cele = [...document.querySelectorAll("#navlinks a"), document.querySelector("footer a")];
+  cele.forEach((a, i) => { const k = el("a", "", a.textContent.replace(/^github.*/, "GitHub")); k.href = a.href; k.prepend(el("b", "", String(i + 1))); bar.appendChild(k); });
+  document.body.appendChild(bar);
+  addEventListener("keydown", e => { if (e.ctrlKey || e.altKey || e.metaKey || e.target.closest("input,textarea,select") || getComputedStyle(bar).display === "none") return; const a = bar.children[+e.key - 1]; if (a) a.click(); });
+})();
 </script>
 </body>
 </html>
