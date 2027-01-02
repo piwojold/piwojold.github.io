@@ -51,3 +51,23 @@ test('nie generuje nieobsłużonych błędów JS podczas startu', async ({ page 
   await page.waitForTimeout(1500);
   expect(errors).toEqual([]);
 });
+
+test('na telefonie przeciągnięcie palcem zaznacza rejon, a strona się nie przewija', async ({ browser, baseURL }) => {
+  const ctx = await browser.newContext({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+  const page = await ctx.newPage();
+  if (process.env.BW_KLUCZ) {
+    await page.addInitScript(k => { try { sessionStorage.setItem('bw_klucz_witryny', k); } catch (e) {} }, process.env.BW_KLUCZ);
+  }
+  await page.goto(process.env.OCOKA_URL || baseURL);
+  await page.locator('#wStart').tap();
+  const cdp = await ctx.newCDPSession(page);
+  const dotyk = (type, x, y) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x, y }] });
+  await dotyk('touchStart', 110, 420);
+  for (let i = 1; i <= 12; i++) { await dotyk('touchMove', 110 + i * 12, 420 - i * 13); await page.waitForTimeout(16); }
+  const box = await page.locator('.leaflet-overlay-pane path').last().boundingBox();
+  expect(box.width).toBeGreaterThan(120);
+  expect(box.height).toBeGreaterThan(130);
+  expect(await page.evaluate(() => scrollY)).toBe(0);
+  await dotyk('touchEnd');
+  await ctx.close();
+});
