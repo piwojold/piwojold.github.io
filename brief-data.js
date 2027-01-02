@@ -1,5 +1,818 @@
 window.BRIEF_EDITIONS = [
  {
+  "date": "2027-01-02",
+  "win": "1.01.2027 13:37 – 2.01.2027 13:37 CET",
+  "stop": "2 stycznia 2027, 13:37 CET",
+  "kind": "auto",
+  "note": "Wydanie automatyczne: zgrupowane nagłówki z kanałów RSS, bez analizy i bez redakcji człowieka.",
+  "obraz": [
+   "To wydanie powstało automatycznie. Skrypt odpytał 29 kanałów RSS, odpowiedziało 28, i zebrał 281 pozycji opublikowanych w ciągu ostatnich 24 godzin. Powtarzające się tematy zostały połączone w 199 wątków, z których w wydaniu znalazło się 25 najszerzej relacjonowanych.",
+   "Rozkład wątków po przypisaniu słowami kluczowymi: wojsko i bezpieczeństwo: 10, społeczeństwo: 7, polityka: 4, infrastruktura: 2, informacja i cyber: 1, gospodarka: 1. Przypisanie wymiaru PMESII i regionu jest mechaniczne i bywa błędne, a kolejność wątków odzwierciedla tylko liczbę kanałów, które podały temat, a nie jego wagę.",
+   "Czego tu nie ma: zbiorczej oceny sytuacji, weryfikacji informacji, wskazania rozbieżności między źródłami ani wniosków analitycznych. Każdy wpis to zestaw nagłówków z linkami, które trzeba otworzyć i ocenić samodzielnie. W tym przebiegu nie odpowiedziało 1 kanałów: TVN24."
+  ],
+  "events": [
+   {
+    "id": "premier-tusk-w-noworocznym",
+    "dim": "P",
+    "sec": [],
+    "title": "Premier Tusk w noworocznym orędziu: To będzie krytyczny czas. Pierwszy taki od roku 1989",
+    "summary": "Temat zgłoszony przez 6 kanałów między 15:57 a 12:19. Inne nagłówki: „Amerykanie wycofują wsparcie dla statków. Chodzi o cieśninę Ormuz” (Interia Fakty); „Siły amerykańskie zawiesiły ochronę żeglugi w cieśninie Ormuz. Ryzyko dla dostaw ropy” (Business Insider Polska); „Iran zapowiada ataki. Nieoficjalnie: USA zawieszają ochronę tankowców w cieśninie Ormuz” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 12 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-chcialbym-do-bolu-szczerze-przedstawic-oredzie-premiera-tusk,nId,23595193",
+      "PL"
+     ],
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/finanse/handel/wielka-brytania-zakazala-sprzedazy-papierosow-te-roczniki-juz-nie-kupia-legalnie/53897nj",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/iran-odpowiada-na-ataki-twierdzi-ze-zniszczyl-obiekty-floty-usa-w-bahrajnie/n0pn8wb",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/sport/news-szwajcar-wygrywa-noworoczny-konkurs-w-ga-pa-najlepszy-z-pola,nIdn,1032443",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 1,
+    "lead": "Zgłoszone przez 4 kanały: Interia Fakty, Business Insider Polska, Onet Wiadomości, RMF24."
+   },
+   {
+    "id": "bliski-wschod-znow-stanal",
+    "dim": "M",
+    "sec": [],
+    "title": "Bliski Wschód znów stanął w ogniu. Trump użył \"matki wszystkich bomb\" przeciwko Iranowi. Kulisy ataku",
+    "summary": "Temat zgłoszony przez 6 kanałów między 03:39 a 13:15. Inne nagłówki: „Ataki na Bliskim Wschodzie paraliżują branżę lotniczą. Apel do pasażerów” (Business Insider Polska); „Irańskie drony zaatakowały ambasady USA na Bliskim Wschodzie [WIDEO]” (Onet Wiadomości); „\"Matka wszystkich bomb\" użyta w Iranie. Celem strategiczna wyspa” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 7 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/bliski-wschod-pograzony-w-chaosie-lot-odwoluje-loty-msz-apeluje-do-pasazerow/k30xr49",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/iranskie-drony-zaatakowaly-ambasady-usa-na-bliskim-wschodzie-wideo/b85sk82",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/bliski-wschod/news-matka-wszystkich-bomb-uzyta-w-iranie-celem-strategiczna-wysp,nId,23595368",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/amerykanie-zrzucili-na-iran-matke-wszystkich-bomb",
+      "PL"
+     ]
+    ],
+    "date": "2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 2,
+    "lead": "Zgłoszone przez 4 kanały: Business Insider Polska, Onet Wiadomości, Interia Fakty, Defence24."
+   },
+   {
+    "id": "halny-osiagnal-243-km",
+    "dim": "X",
+    "sec": [],
+    "title": "Halny osiągnął 243 km/h nad Morskim Okiem. 5 tysięcy osób w Zakopanem i Kościelisku nie ma prądu",
+    "summary": "Temat zgłoszony przez 5 kanałów między 14:40 a 11:28. Inne nagłówki: „Wichura na południu południu Polski. Są zniszczenia, tysiące odbiorców bez prądu” (OKO.press); „Tysiące osób bez prądu, dziesiątki uszkodzonych aut. Wichura na południu Polski” (Rzeczpospolita); „Huraganowy wiatr na Podhalu, kilkaset interwencji. Nad Morskim Okiem wiało 243 km/h” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/wichura-na-poludniu-poludniu-polski-sa-zniszczenia-tysiace-odbiorcow-bez-pradu",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/spoleczenstwo/art45707321-tysiace-osob-bez-pradu-dziesiatki-uszkodzonych-aut-wichura-na-poludniu-polski",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/halny-osiagnal-243-kmh-nad-morskim-okiem-5-tysiecy-osob-w-zakopanem-i-koscielisku-nie-ma-pradu-9245005.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/zakopane/news-huraganowy-wiatr-na-podhalu-kilkaset-interwencji-nad-morskim,nIdn,1032466",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 3,
+    "lead": "Zgłoszone przez 4 kanały: OKO.press, Rzeczpospolita, Bankier.pl, RMF24."
+   },
+   {
+    "id": "sprzeczne-doniesienia-o-przywodcy",
+    "dim": "S",
+    "sec": [],
+    "title": "Sprzeczne doniesienia o przywódcy Iranu. Izraelskie media: Modżtaba Chamenei nie żyje",
+    "summary": "Temat zgłoszony przez 4 kanały między 09:06 a 13:27. Inne nagłówki: „Iran twierdzi, że ich przywódca Chamenei żyje” (OKO.press); „Co się stało z Modżtabą Chamenei? Nieznany los najwyższego przywódcy Iranu” (RMF24); „USA i Izrael ponownie uderzyły na Iran. Nieznany los Chameneiego” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/iran-twierdzi-ze-ich-przywodca-chamenei-zyje",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45707551-sprzeczne-doniesienia-o-przywodcy-iranu-izraelskie-media-modztaba-chamenei-nie-zyje",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-co-sie-stalo-z-modztaba-chamenei-nieznany-los-najwyzszego-pr,nIdn,1032480",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/usa-i-izrael-ponownie-uderzyly-na-iran-nieznany-los-chameneiego",
+      "PL"
+     ]
+    ],
+    "date": "2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 4,
+    "lead": "Zgłoszone przez 4 kanały: OKO.press, Rzeczpospolita, RMF24, Defence24."
+   },
+   {
+    "id": "michal-szuldrzynski-noworoczne-oredzia",
+    "dim": "M",
+    "sec": [],
+    "title": "Michał Szułdrzyński: Noworoczne orędzia – Tusk ostrzega przed Rosją, Nawrocki broni wet. Czy prezydent boi się przegranej?",
+    "summary": "Temat zgłoszony przez 4 kanały między 14:02 a 11:30. Inne nagłówki: „Rosja naruszyła noworoczne zawieszenie broni ponad 9 tysięcy razy, zabiła 16 osób” (OKO.press); „Koniec zawieszenia broni między Ukrainą a Rosją. Alarmy ogłoszono od razu” (Interia Fakty); „Rosja informuje ws. Holandii. „Zbliżyła się maksymalnie do statusu strony konfliktu w Ukrainie”” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 4 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/opinie-polityczno-spoleczne/art45707441-michal-szuldrzynski-noworoczne-oredzia-tusk-ostrzega-przed-rosja-nawrocki-broni-wet-czy-prezydent-boi-sie-przegranej",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/rosja-naruszyla-noworoczne-zawieszenie-broni-ponad-9-tysiecy-razy-zabila-16-osob",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/ukraina-rosja/news-koniec-zawieszenia-broni-miedzy-ukraina-a-rosja-alarmy-oglos,nId,23595329",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-rosja-informuje-ws-holandii-zblizyla-sie-maksymalnie-do-stat,nIdn,1032435",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj",
+    "top": 5,
+    "lead": "Zgłoszone przez 4 kanały: Rzeczpospolita, OKO.press, Interia Fakty, RMF24."
+   },
+   {
+    "id": "usa-i-izrael-wznowily",
+    "dim": "M",
+    "sec": [],
+    "title": "USA i Izrael wznowiły ataki. Irańskie media: Zginął wysokiej rangi urzędnik",
+    "summary": "Temat zgłoszony przez 3 kanały między 00:57 a 13:02. Inne nagłówki: „Irańskie rakiety wywołały alarm na Cyprze. Grecja wysyła fregatę” (Rzeczpospolita); „Alarm na Cyprze. Media: Irańskie rakiety zmierzały w kierunku wyspy” (Interia Fakty); „Z patrolowca w fregatę rakietową. Jak widmo wojny zmienia włoską flotę” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45707631-iranskie-rakiety-wywolaly-alarm-na-cyprze-grecja-wysyla-fregate",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/bliski-wschod/news-iranskie-ataki-odwetowe-na-izrael-media-slychac-eksplozje-i,nId,23595331",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/z-patrolowca-w-fregate-rakietowa-jak-widmo-wojny-zmienia-wloska-flote",
+      "PL"
+     ]
+    ],
+    "date": "2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "twoje-dane-trafily-do",
+    "dim": "I",
+    "sec": [],
+    "title": "Twoje dane trafiły do sieci? Prawnik wskazuje, czego nie wyrzucać po wycieku",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:50 a 12:10. Inne nagłówki: „Wyciekły dane klientów GUESS. Zhakowano dostawcę” (CyberDefence24); „Potężny cyberatak na Litwę. Wyciekły dane prawie 3 mln osób i 200 tys. firm” (RMF24); „Parkujesz przy lotnisku? Wyciekły dane klientów sieci parkingów” (CyberDefence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 5 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "CyberDefence24",
+      "https://cyberdefence24.pl/cyberbezpieczenstwo/wycieki-danych/parkujesz-przy-lotnisku-wyciekly-dane-klientow-sieci-parkingow",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-potezny-cyberatak-na-litwe-wyciekly-dane-prawie-3-mln-osob-i,nIdn,1032483",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/goscie-tych-hoteli-sa-na-celowniku-oszustow-wyciekly-dane-rezerwacji-9244962.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "bialy-dom-ujawnia-tajna",
+    "dim": "M",
+    "sec": [],
+    "title": "Biały Dom ujawnia tajną „listę celów” Iranu. Kolejne casus belli zmasowanych nalotów USA i Izraela",
+    "summary": "Temat zgłoszony przez 3 kanały między 16:47 a 12:59. Inne nagłówki: „Tajna broń Iranu? Wywiad USA ujawnia, co miało powstać w kilka miesięcy” (InfoSecurity24); „Zełenski ujawnia problemy ze Starlinkiem i wywiadem” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-bialy-dom-ujawnia-tajna-liste-celow-iranu-kolejne-casus-bell,nIdn,1032486",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/za-granica/tajna-bron-iranu-wywiad-usa-ujawnia-co-mialo-powstac-w-kilka-miesiecy",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/zelenski-ujawnia-problemy-ze-starlinkiem-i-wywiadem",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "nowe-miasto-na-mapie",
+    "dim": "P",
+    "sec": [],
+    "title": "Nowe miasto na mapie Polski. Od 1 stycznia zmiany pod Warszawą, zniknęło 29 nazw",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:07 a 12:51. Inne nagłówki: „USA i Izrael zaatakowały Iran. Rzecznik polskiego rządu wydał komunikat” (Polsat News); „ZUS wydał komunikat. Od stycznia istotne zmiany w zasiłkach” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2027-01-02/usa-i-izrael-zaatakowaly-iran-rzecznik-polskiego-rzadu-wydal-komunikat/",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/kraj/news-zus-wydal-komunikat-od-stycznia-istotne-zmiany-w-zasilkach,nId,23594425",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/polska/news-nowe-miasto-na-mapie-polski-od-1-stycznia-zmiany-pod-warszaw,nIdn,1032447",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "mazowieckie",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [
+     "mazowieckie"
+    ],
+    "pts": [
+     [
+      52.23,
+      21.01,
+      "Warszawa",
+      "l"
+     ]
+    ]
+   },
+   {
+    "id": "po-ataku-na-iran",
+    "dim": "X",
+    "sec": [],
+    "title": "Po ataku na Iran. Odwołane loty, MSZ apeluje do Polaków o kontakt z przewoźnikami",
+    "summary": "Temat zgłoszony przez 3 kanały między 05:08 a 12:48. Inne nagłówki: „Eksplozje w Dubaju, odwołane loty. MSZ ostrzega podróżnych” (Interia Fakty); „Niepokój na lotnisku w Dubaju. Zawieszono odprawy, loty są odwoływane” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://turystyka.rp.pl/zanim-wyjedziesz/art45707611-po-ataku-na-iran-odwolane-loty-msz-apeluje-do-polakow-o-kontakt-z-przewoznikami",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/bliski-wschod/news-eksplozje-w-dubaju-odwolane-loty-msz-ostrzega-podroznych,nId,23595344",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/niepokoj-na-lotnisku-w-dubaju-zawieszono-odprawy-loty-sa-odwolywane-9245014.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "wojna-z-iranem-moze",
+    "dim": "M",
+    "sec": [],
+    "title": "Wojna z Iranem może wpłynąć na bezpieczeństwo Polski. Gen. Polko wskazuje dwa zagrożenia",
+    "summary": "Temat zgłoszony przez 3 kanały między 14:30 a 12:39. Inne nagłówki: „Rosyjska ropa w opałach. Nawet wojna z Iranem nie pomogła Putinowi” (Rzeczpospolita); „USA mają poważny problem w Europie. Wojna z Iranem zabiera pieniądze i sprzęt” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/wojsko/art45707541-wojna-z-iranem-moze-wplynac-na-bezpieczenstwo-polski-gen-polko-wskazuje-dwa-zagrozenia",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://energia.rp.pl/ropa/art45702491-rosyjska-ropa-w-opalach-nawet-wojna-z-iranem-nie-pomogla-putinowi",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/usa-maja-powazny-problem-w-europie-wojna-z-iranem-zabiera-pieniadze-i-sprzet",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "6-stycznia-w-hiszpanii",
+    "dim": "S",
+    "sec": [],
+    "title": "6 stycznia w Hiszpanii rozdadzą ponad 700 mln euro. W tej loterii może zagrać każdy",
+    "summary": "Temat zgłoszony przez 3 kanały między 17:00 a 12:08. Inne nagłówki: „Nawet ponad 100 tys. zł za m kw. W Polsce może wyrosnąć rynek ultraluksusowy” (Business Insider Polska); „Droższe bilety, mniej połączeń. Rynek lotniczy w Polsce czeka trudny rok” (WNP.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/gospodarka/rok-polaryzacji-cenowej-oto-co-nas-czeka-w-nieruchomosciach/yp3fek5",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-6-stycznia-w-hiszpanii-rozdadza-ponad-700-mln-euro-w-tej-lot,nIdn,1032011",
+      "PL"
+     ],
+     [
+      "WNP.pl",
+      "https://www.wnp.pl/logistyka/drozsze-bilety-mniej-polaczen-polski-rynek-lotniczy-wchodzi-w-trudny-2027-rok,1132859.html",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "iran-zapowiada-odwet-na",
+    "dim": "P",
+    "sec": [],
+    "title": "Iran zapowiada odwet na USA i Izraelu. \"Pożałują swojej brutalnej agresji\"",
+    "summary": "Temat zgłoszony przez 3 kanały między 09:40 a 11:45. Inne nagłówki: „Prezydent Iranu zapowiada odwet wobec USA i Izraela” (Defence24); „Iran zapowiada odwet. Prezydent oskarża USA i Izrael” (Rzeczpospolita). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/prezydent-iranu-zapowiada-odwet-wobec-usa-i-izraela",
+      "PL"
+     ],
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/iran-zapowiada-odwet-na-usa-i-izraelu-odpowiedz-bedzie-miazdzaca/9qkkk3x",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45707311-iran-zapowiada-odwet-prezydent-oskarza-usa-i-izrael",
+      "PL"
+     ]
+    ],
+    "date": "2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "panstwowa-agencja-atomistyki-o",
+    "dim": "S",
+    "sec": [],
+    "title": "Państwowa Agencja Atomistyki o sytuacji w Polsce po amerykańskich atakach na Iran",
+    "summary": "Temat zgłoszony przez 3 kanały między 06:00 a 09:44. Inne nagłówki: „USA i Izrael uderzyły w Iran. Co wiadomo o atakach i sytuacji w regionie” (Rzeczpospolita); „Cztery radary na jednym samolocie. Amerykanie proponują Polsce trzy maszyny” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Business Insider Polska",
+      "https://businessinsider.com.pl/wiadomosci/iran-pod-ostrzalem-fordo-celem-ataku-polskie-sluzby-nie-wykrywaja-zagrozenia/3745x4b",
+      "PL"
+     ],
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45707251-usa-i-izrael-uderzyly-w-iran-co-wiadomo-o-atakach-i-sytuacji-w-regionie",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/cztery-radary-na-jednym-samolocie-amerykanie-proponuja-polsce-trzy-maszyny",
+      "PL"
+     ]
+    ],
+    "date": "2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "trump-rozwaza-kolejna-interwencje",
+    "dim": "S",
+    "sec": [],
+    "title": "Trump \"rozważa kolejną interwencję\"? Doniesienia z amerykańskich kręgów",
+    "summary": "Temat zgłoszony przez 3 kanały między 19:50 a 09:20. Inne nagłówki: „Kuba pod presją USA. Trump nie wyklucza kolejnych ataków” (Bankier.pl); „Trump do Amerykanów: 2027 rok będzie najlepszym w historii USA” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/kuba-pod-presja-usa-trump-nie-wyklucza-kolejnych-atakow-9245011.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/bliski-wschod/news-trump-rozwaza-kolejna-interwencje-nowe-doniesienia-i-pilna-r,nId,23595312",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-trump-do-amerykanow-2027-rok-bedzie-najlepszym-w-historii-us,nIdn,1032453",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "marsze-ku-czci-bandery",
+    "dim": "S",
+    "sec": [],
+    "title": "Marsze ku czci Bandery w Kijowie i Lwowie. Świętowali rocznicę urodzin przywódcy OUN",
+    "summary": "Temat zgłoszony przez 3 kanały między 20:40 a 22:38. Inne nagłówki: „Marsze we Lwowie i Kijowie. Uczcili urodziny Bandery” (Interia Fakty); „We Lwowie i Kijowie uczczono 118. rocznicę urodzin Stepana Bandery” (Bankier.pl). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/zagranica/news-marsze-we-lwowie-i-kijowie-uczcili-urodziny-bandery,nId,23595323",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-marsze-ku-czci-bandery-w-kijowie-i-lwowie-swietowali-rocznic,nIdn,1032456",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/we-lwowie-i-kijowie-uczczono-118-rocznice-urodzin-stepana-bandery-9244986.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Wysoka",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "radoslaw-sikorski-zabral-glos",
+    "dim": "P",
+    "sec": [],
+    "title": "Radosław Sikorski zabrał głos po ataku USA na Iran. \"Przypominam o stanowczym apelu\"",
+    "summary": "Temat zgłoszony przez 2 kanały między 06:25 a 12:06. Inne nagłówki: „Donald Tusk utrzyma stanowisko po wyborach? Polacy zabrali głos [SONDAŻ]” (Onet Wiadomości); „\"Nie wolno nam się zgodzić\". Premier Izraela zabrał głos po ataku na Iran” (Interia Fakty). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/radoslaw-sikorski-zabral-glos-po-ataku-usa-na-iran-przypominam-o-apelu/kl0z10l",
+      "PL"
+     ],
+     [
+      "Interia Fakty",
+      "https://wydarzenia.interia.pl/bliski-wschod/news-nie-wolno-nam-sie-zgodzic-premier-izraela-zabral-glos-po-ata,nId,23595334",
+      "PL"
+     ]
+    ],
+    "date": "2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "8-osob-rannych-w",
+    "dim": "E",
+    "sec": [],
+    "title": "8 osób rannych w wybuchu ciężarówki w Nowym Jorku. Mieszkał w niej 60-letni mężczyzna",
+    "summary": "Temat zgłoszony przez 2 kanały między 13:44 a 21:51. Inne nagłówki: „Wybuch w domu wielorodzinnym. Pięć osób poszkodowanych, akcja służb” (Polsat News); „Eksplozja butli z gazem w bloku w Kaźmierzu. Kilka osób poszkodowanych” (RMF24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 3 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "RMF24",
+      "https://www.rmf24.pl/regiony/poznan/news-eksplozja-butli-z-gazem-w-bloku-w-kazmierzu-kilka-osob-poszk,nIdn,1032437",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2027-01-01/wybuch-w-domu-wielorodzinnym-piec-osob-poszkodowanych-akcja-sluzb/",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Poza Polską",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "zagr"
+   },
+   {
+    "id": "atakujac-iran-trump-wskazal",
+    "dim": "M",
+    "sec": [],
+    "title": "Atakując Iran, Trump wskazał swoje priorytety. To ważny sygnał dla Polski",
+    "summary": "Temat zgłoszony przez 2 kanały między 19:30 a 13:35. Inne nagłówki: „Ukraina otrzyma kolejne wsparcie od Polski. Wskazano priorytet” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/swiat/trump-pokazal-jakie-ma-priorytety-to-wazny-sygnal-dla-polski/2zscl4m",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/wojna-na-ukrainie-raport-specjalny-defence24/ukraina-otrzyma-kolejne-wsparcie-od-polski-wskazano-priorytet",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "iran-prezy-muskuly-zniszczylismy",
+    "dim": "M",
+    "sec": [],
+    "title": "Iran pręży muskuły. \"Zniszczyliśmy infrastrukturę V Floty USA w Bahrajnie\"",
+    "summary": "Temat zgłoszony przez 2 kanały między 08:40 a 13:20. Inne nagłówki: „Irański atak na amerykańską infrastrukturę wojskowa w Bahrajnie?” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/iranski-atak-na-amerykanska-infrastrukture-wojskowa-w-bahrajnie",
+      "PL"
+     ],
+     [
+      "Bankier.pl",
+      "https://www.bankier.pl/wiadomosc/iran-prezy-muskuly-zniszczylismy-infrastrukture-v-floty-usa-w-bahrajnie-9245009.html?utm_source=RSS&utm_medium=RSS&utm_campaign=Wiadomosci",
+      "PL"
+     ]
+    ],
+    "date": "2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "uszkodzone-budynki-polamane-drzewa",
+    "dim": "S",
+    "sec": [],
+    "title": "Uszkodzone budynki, połamane drzewa. Potężny żywioł siał zniszczenie w Małopolsce",
+    "summary": "Temat zgłoszony przez 2 kanały między 10:16 a 12:49. Inne nagłówki: „Potężne wichury na Podhalu. Drzewa przewracały się na szlakach. Są nagrania” (Onet Wiadomości). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Onet Wiadomości",
+      "https://wiadomosci.onet.pl/krakow/potezne-wichury-na-podhalu-drzewa-przewracaly-sie-na-szlakach-tpn-apeluje/1mfs7kf",
+      "PL"
+     ],
+     [
+      "Polsat News",
+      "https://www.polsatnews.pl/wiadomosc/2027-01-02/uszkodzone-budynki-polamane-drzewa-potezny-zywiol-sial-zniszczenie-w-malopolsce/",
+      "PL"
+     ]
+    ],
+    "date": "2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "przestrzen-powietrzna-nad-izraelem",
+    "dim": "M",
+    "sec": [],
+    "title": "Przestrzeń powietrzna nad Izraelem zamknięta. Lotnisko w Tel Awiwie zamknięte",
+    "summary": "Temat zgłoszony przez 2 kanały między 12:15 a 12:41. Inne nagłówki: „Irak zamyka przestrzeń powietrzną po ataku na bazę wojskową” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Rzeczpospolita",
+      "https://www.rp.pl/konflikty-zbrojne/art45707581-przestrzen-powietrzna-nad-izraelem-zamknieta-lotnisko-w-tel-awiwie-zamkniete",
+      "PL"
+     ],
+     [
+      "Defence24",
+      "https://defence24.pl/sily-zbrojne/irak-zamyka-przestrzen-powietrzna-po-ataku-na-baze-wojskowa",
+      "PL"
+     ]
+    ],
+    "date": "2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "rosnie-tragiczny-bilans-lawiny",
+    "dim": "S",
+    "sec": [],
+    "title": "Rośnie tragiczny bilans lawiny w Kaszmirze. Podano liczbę ofiar",
+    "summary": "Temat zgłoszony przez 2 kanały między 22:50 a 12:21. Inne nagłówki: „Wzrosła liczba ofiar w Kaszmirze” (OKO.press). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/wzrosla-liczba-ofiar-w-kaszmirze",
+      "PL"
+     ],
+     [
+      "RMF24",
+      "https://www.rmf24.pl/fakty/swiat/news-rosnie-tragiczny-bilans-lawiny-w-kaszmirze-podano-liczbe-ofi,nIdn,1032463",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "premier-w-noworocznym-oredziu",
+    "dim": "M",
+    "sec": [],
+    "title": "Premier w noworocznym orędziu o sytuacji na wschodzie: granica jest szczelna i kontrolowana",
+    "summary": "Temat zgłoszony przez 2 kanały między 20:24 a 12:00. Inne nagłówki: „Zęby smoka czy bagna? Dylemat wokół fortyfikacji na wschodniej granicy” (Defence24). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "Defence24",
+      "https://defence24.pl/polityka-obronna/zeby-smoka-czy-bagna-dylemat-wokol-fortyfikacji-na-wschodniej-granicy",
+      "PL"
+     ],
+     [
+      "InfoSecurity24",
+      "https://infosecurity24.pl/bezpieczenstwo-wewnetrzne/premier-w-noworocznym-oredziu-o-sytuacji-na-wschodzie-granica-jest-szczelna-i-kontrolowana",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   },
+   {
+    "id": "koniec-z-rosyjskim-lng",
+    "dim": "M",
+    "sec": [],
+    "title": "Koniec z rosyjskim LNG w UE. Europa odcina kolejne źródło finansowania wojny Putina",
+    "summary": "Temat zgłoszony przez 2 kanały między 13:44 a 11:00. Inne nagłówki: „Rostech dostarczył kolejne Su-35S Federacji Rosyjskiej” (ZBiAM). Treść wpisu to nagłówki kanałów, nie streszczenie artykułów. Szczegóły w źródłach.",
+    "prov": "Wpis zbudowany automatycznie: zgrupowane nagłówki 2 pozycji RSS. Wymiar PMESII i region przypisane po słowach kluczowych, więc mogą być nietrafione. Brak oceny wiarygodności i znaczenia.",
+    "sources": [
+     [
+      "ZBiAM",
+      "https://zbiam.pl/rostech-dostarczyl-kolejne-su-35s-federacji-rosyjskiej/",
+      "PL"
+     ],
+     [
+      "OKO.press",
+      "https://oko.press/na-zywo/na-zywo-relacja/koniec-z-rosyjskim-lng-w-ue-europa-odcina-kolejne-zrodlo-finansowania-wojny-putina",
+      "PL"
+     ]
+    ],
+    "date": "1.01.–2.01.",
+    "region": "Polska, bez przypisanego regionu",
+    "label": "Doniesienie medialne",
+    "rel": "Średnia",
+    "follow": false,
+    "woj": [],
+    "scope": "kraj"
+   }
+  ]
+ },
+ {
   "date": "2027-01-01",
   "win": "31.12.2026 14:56 – 1.01.2027 14:56 CET",
   "stop": "1 stycznia 2027, 14:56 CET",
