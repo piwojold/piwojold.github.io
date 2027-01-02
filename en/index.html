@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-m="dom">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -88,6 +88,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;p
 }
 @media (prefers-reduced-motion: reduce){.tile,.q{transition:none}.tile:hover,.q:hover{transform:none}}
 </style>
+<link rel="stylesheet" href="../styl/mrok.css" media="screen">
 </head>
 <body>
 <nav class="nav" aria-label="Main"><div class="wrap">
@@ -96,7 +97,8 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;p
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <p class="hello mono">// Welcome</p>
+  <img class="monitor" src="../styl/monitor.png" width="288" height="274" alt="">
+  <p class="hello mono">Welcome</p>
   <h1>OSINT</h1>
   <p class="lead">Tools, courses and training in open-source intelligence. Everything runs in the browser, with no installation and no login. Choose where to start.</p>
   <ul class="facts mono" id="facts"></ul>

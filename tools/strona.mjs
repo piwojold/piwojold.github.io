@@ -71,7 +71,7 @@ const ladunek = html => (html.match(/,PAYLOAD="([^"]+)"/) || [])[1];
 
 function bramka(payloadB64, dane) {
   return `<!doctype html>
-<html lang="pl">
+<html lang="pl" data-m="bram">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -94,6 +94,7 @@ button:disabled{opacity:.6;cursor:wait}
 #err{display:none;color:var(--err);font-size:14px;margin:12px 0 0}
 :focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 </style>
+<link rel="stylesheet" href="styl/mrok.css" media="screen">
 </head>
 <body class="${ZNACZNIK}">
 <form id="f" autocomplete="on">
